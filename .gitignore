@@ -1,0 +1,50 @@
+# Python
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Workspace runtime/cache
+.cache/
+.tmp/
+
+# Raw / derived scientific data
+data/raw/
+data/staged/
+data/canonical/
+
+# Large model artifacts
+checkpoints/
+artifacts/**/checkpoints/
+artifacts/**/large_outputs/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Runtime tools
+wandb/
+runs/
+tensorboard/
+
+# Local evidence databases
+warehouse/*.duckdb.wal
+warehouse/*.duckdb.tmp
+
+# Secrets
+.env
+.env.*
+.secrets/
+*.pem
+*.key
+
+# Logs
+*.log
+!logs/.gitkeep
+
+bootstrap/local_environment.json
