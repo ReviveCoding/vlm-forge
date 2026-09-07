@@ -1,0 +1,175 @@
+{
+  "checkpoint_gate": "V32-CP04_UTILITY_GATE_VALID",
+  "evidence_class": "MEASURED",
+  "full_m13_authorized": false,
+  "gate": {
+    "evaluation_examples": 64,
+    "features": [
+      "student_entropy",
+      "student_margin",
+      "teacher_entropy",
+      "teacher_margin",
+      "student_teacher_jsd",
+      "first_token_agreement",
+      "completion_length",
+      "question_token_length",
+      "task_family",
+      "difficulty"
+    ],
+    "gate_id": "G-U3-random-forest-regressor-v1",
+    "information_class": "G-U3_teacher_informed_post_query",
+    "metrics": {
+      "harmful_false_accept_rate": 0.46153846153846156,
+      "harmful_update_rejection": 0.5384615384615384,
+      "mae": 0.37297890930530386,
+      "materially_harmful_evaluation_examples": 13,
+      "materially_positive_evaluation_examples": 44,
+      "pearson": 0.6996359625652447,
+      "rmse": 0.480355459935885,
+      "sign_accuracy": 0.796875,
+      "spearman": 0.656043956043956,
+      "top_quartile_materially_positive_precision": 1.0,
+      "utility_bin_calibration": [
+        {
+          "bin": 0,
+          "count": 16,
+          "mean_actual": -0.13799674285110086,
+          "mean_predicted": -0.19678045510107656
+        },
+        {
+          "bin": 1,
+          "count": 16,
+          "mean_actual": 0.3128082510520471,
+          "mean_predicted": 0.19452938461634695
+        },
+        {
+          "bin": 2,
+          "count": 16,
+          "mean_actual": 0.5180535158724524,
+          "mean_predicted": 0.48317915060366823
+        },
+        {
+          "bin": 3,
+          "count": 16,
+          "mean_actual": 0.9800143502652645,
+          "mean_predicted": 0.8512944793433896
+        }
+      ]
+    },
+    "model_path": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5/gate/G_U3_random_forest.joblib",
+    "model_sha256": "de4b7cffc4a358c73419b81831abb36108ee42f4da26b50c133f2ee5812c1e40",
+    "predictions_path": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.2/gate/gate_calibration_predictions.csv",
+    "predictions_sha256": "583d9132359a149664f58bfb77d52b5c897261883c8fcdc018d673003df8284d",
+    "prohibited_features_used": [],
+    "train_examples": 160
+  },
+  "gate_contract_sha256": "03ee9ae00dcc596ec87f8a8dfd504bf94cacc11c96bab44800ff4d6c23d86f29",
+  "gpu_hours_total": 0.07059771072861114,
+  "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T174014-2329.csv",
+  "m1": {
+    "adapter_hash": "d09b7c3895a53983c0c64a6032e76f5c91362826fded5f74379375f995e58ef2",
+    "adapter_path": "/home/bjw-0/vlm-forge-heavy/v3.2/runs/V32-M1-BRIDGE-32032/final_adapter",
+    "data_order_hash": "e2d60b56b3c9d1995d086b38201c98c2b091888ea5fe3f26b2e1f23e2abe7050",
+    "elapsed_seconds": 10.264707495000039,
+    "evidence_class": "MEASURED",
+    "experiment_id": "V32-M1-BRIDGE-32032",
+    "gpu_hours": 0.0028513076375000107,
+    "gradient_norm_trajectory": [
+      130.1798858642578,
+      31.576797485351562,
+      10.504755973815918,
+      38.521820068359375,
+      58.22856140136719,
+      35.609458923339844,
+      26.467702865600586,
+      57.96540832519531,
+      3.9390995502471924,
+      31.11077880859375,
+      0.003988306038081646,
+      15.93978500366211,
+      4.598855495452881,
+      0.00013200916873756796,
+      13.30038070678711,
+      16.969667434692383
+    ],
+    "loss_trajectory": [
+      18.25,
+      5.003719806671143,
+      0.9413896799087524,
+      7.39525842666626,
+      0.7283220291137695,
+      2.9274215698242188,
+      3.3571534156799316,
+      11.42976188659668,
+      0.023247776553034782,
+      0.28861096501350403,
+      9.083335316972807e-05,
+      2.843552350997925,
+      1.154726266860962,
+      4.887569048150908e-06,
+      2.2094714641571045,
+      2.3522512912750244
+    ],
+    "method": "M1_bridge_SFT",
+    "optimizer_steps": 16,
+    "protected_data_used": false,
+    "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+    "schema_version": 1,
+    "seed": 32032
+  },
+  "m1_config_sha256": "d28ddb50c1c0ac3b62cd3b858b139e7021b23d5d4b8d502edc51bdb8d2029e34",
+  "one_step_validation": {
+    "examples": 32,
+    "false_positive_harmful_update_rate": 0.5789473684210527,
+    "observed_improvement_max": 0.08650779724121094,
+    "observed_improvement_min": -0.37766027450561523,
+    "sign_agreement": 0.46875,
+    "spearman": -0.03262463343108504
+  },
+  "protected_data_used": false,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "raw_utility_evidence": {
+    "elapsed_seconds": 243.88705112800005,
+    "gpu_hours": 0.06774640309111113,
+    "path": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5/utility/gradient_utility.jsonl",
+    "peak_allocated_bytes": 7692636672,
+    "peak_reserved_bytes": 7782531072,
+    "sha256": "b7028ffb5b8798004e318e11b505b2a765c24a3e89d5da6e45a29da323fae949"
+  },
+  "schema_version": 1,
+  "status": "ITERATE",
+  "timestamp_end": "2026-09-07T21:45:05.788608+00:00",
+  "timestamp_start": "2026-09-07T21:40:20.501988+00:00",
+  "utility_config_sha256": "c7ad4b9bee70aab3d1804e0423e6fa2ed99a59e841d08c2ae7bbc5ab5186043c",
+  "utility_contract_sha256": "3402bb5adc6f24ee3211f70bfa83115bb33530cb44927f6f72830b3ce66f8cb7",
+  "utility_examples": 256,
+  "utility_summary": {
+    "informative_counts": {
+      "absolute_utility_at_least_0_10": 231,
+      "utility_at_least_0_10": 159,
+      "utility_at_most_minus_0_10": 72
+    },
+    "maximum": 0.9999448657035828,
+    "mean": 0.29561220241976116,
+    "minimum": -0.9999250769615173,
+    "standard_deviation": 0.7194082186621856
+  },
+  "utility_target": "adapter-gradient-alignment-v1",
+  "validity": {
+    "exact_utility_subset_complete": true,
+    "gate_harmful_false_accept_rate": true,
+    "gate_harmful_rejection": true,
+    "gate_sign_accuracy": true,
+    "gate_spearman": true,
+    "gate_top_quartile_precision": true,
+    "informative_absolute_utility": true,
+    "m13_information_class_declared": true,
+    "materially_negative_utility": true,
+    "materially_positive_utility": true,
+    "no_ground_truth_gate_features": true,
+    "one_step_false_positive_rate": false,
+    "one_step_sign_agreement": false,
+    "one_step_spearman": false,
+    "protected_data_not_used": true
+  }
+}

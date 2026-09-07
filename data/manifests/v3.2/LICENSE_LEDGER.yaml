@@ -1,0 +1,12 @@
+schema_version: 1
+policy: UNKNOWN is fail-closed
+records:
+  - {license_id: forgemm-v32-code-data, asset: forgemm_v3_2_synth, state: VERIFIED_ALLOWED, source: local, training: true, evaluation: true, redistribution: true, notes: Project-generated code, text, and raster primitives without third-party media}
+  - {license_id: qwen3-vl-2b-weights, asset: Qwen/Qwen3-VL-2B-Instruct, state: VERIFIED_ALLOWED, source: exact V3.1 verified revision 89644892e4d85e24eaac8bacfd4f463576704203, training: true, evaluation: true, redistribution: true, notes: Apache-2.0 model-card metadata; reverified separately from code license}
+  - {license_id: qwen3-vl-4b-weights, asset: Qwen/Qwen3-VL-4B-Instruct, state: VERIFIED_ALLOWED, source: exact V3.1 verified revision ebb281ec70b05090aa6165b016eac8ec08e71b17, training: true, evaluation: true, redistribution: true, notes: Apache-2.0 model-card metadata; reverified separately from code license}
+  - {license_id: mathvision, asset: MathVision, state: VERIFIED_EVAL_ONLY, source: revision 2837ddb3f13abaf6b3997c12d80753e5470bd46a, training: false, evaluation: true, redistribution: false, notes: Evaluation-only by project policy}
+  - {license_id: mmlu, asset: MMLU, state: VERIFIED_EVAL_ONLY, source: mirror revision c30699e8356da336a370243923dbaf21066bb9fe, training: false, evaluation: true, redistribution: false, notes: Evaluation-only; no rows used for V3.2 evaluator qualification}
+  - {license_id: arc, asset: ARC-Challenge, state: VERIFIED_EVAL_ONLY, source: revision 210d026faf9955653af8916fad021475a3f00453, training: false, evaluation: true, redistribution: false, notes: CC-BY-SA-4.0 metadata; evaluation-only}
+excluded_unknown_assets:
+  - {asset: We-Math 2.0, state: UNKNOWN, training: false, evaluation: false, redistribution: false}
+

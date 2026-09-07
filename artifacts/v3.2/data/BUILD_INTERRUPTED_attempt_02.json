@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "status": "INTERRUPTED",
+  "timestamp": "2026-09-07T16:29:42-04:00",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.2/data/forgemm/122aecc7cec9e109",
+  "partial_png_files": 404,
+  "manifest_written": false,
+  "canonical_rows_written": false,
+  "reason": "Per-file PNG optimization remained needlessly I/O-bound after font caching.",
+  "disposition": "Retained as invalid partial evidence; only lossless PNG encoder optimization was disabled for the next attempt."
+}

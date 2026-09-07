@@ -1,0 +1,52 @@
+schema_version: 1
+project: VLM-Forge
+version: 3.2.0
+protocol_status: DEVELOPMENT_PRE_FREEZE
+research_question: >-
+  Can a utility-calibrated, student-observable reliability gate predict whether a
+  teacher distillation gradient is useful and improve the multimodal quality/compute
+  frontier over uniform strict on-policy distillation while preserving general capabilities?
+historical_baseline:
+  version: 3.1.0
+  terminal_state: COMPLETE_RETAIN_BASELINE
+  protocol_id: cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e
+  archive_commit: 9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971
+  archive_tag: vlm-forge-v3.1.0
+primary_comparison: V3.2 M3 versus V3.2 M13
+hard_gates:
+  training_allowed_after: V32-CP01_EVAL_CONTRACT_VALID
+  full_m13_allowed_after: V32-CP04_UTILITY_GATE_VALID
+  protected_generation_allowed_after: V32-CP06_FROZEN
+evidence_classes: [MEASURED, DERIVED, RESCORED, PROJECTED, PENDING, UNSUPPORTED]
+scientific_integrity:
+  fail_closed: true
+  protected_tuning_forbidden: true
+  omit_valid_negative_seeds_forbidden: true
+  cpu_fallback_for_heavy_model_work_forbidden: true
+  gpu_wrapper: bootstrap/vlmforge-gpu-run.sh
+backend_candidate:
+  student: Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203
+  teacher: Qwen/Qwen3-VL-4B-Instruct@ebb281ec70b05090aa6165b016eac8ec08e71b17
+  selection_basis: V3.1 engineering qualification only; requalification required
+namespaces:
+  repository: artifacts/v3.2
+  checkpoints: artifacts/v3.2/checkpoints
+  heavy: /home/bjw-0/vlm-forge-heavy/v3.2
+  evidence: /home/bjw-0/vlm-forge-heavy/v3.2/evidence
+  protected: /home/bjw-0/vlm-forge-heavy/v3.2/protected
+seeds:
+  development: 32032
+  stochastic_pilots: [1729, 2718]
+  confirmatory_candidates: [1729, 2718, 3141, 5772, 8119]
+checkpoint_spine:
+  - V32-CP00_BASELINE_ARCHIVED
+  - V32-CP01_EVAL_CONTRACT_VALID
+  - V32-CP02_DATA_UTILITY_READY
+  - V32-CP03_STOCHASTIC_TRAINING_VALID
+  - V32-CP04_UTILITY_GATE_VALID
+  - V32-CP05_LONG_HORIZON_READY
+  - V32-CP06_FROZEN
+  - V32-CP07_CONFIRMATORY_DONE
+  - V32-CP08_PROTECTED_DONE
+  - V32-CP09_ANALYSIS_RELEASE_DONE
+

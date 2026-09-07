@@ -1,0 +1,52 @@
+schema_version: 1
+gate_id: G-U3-random-forest-regressor-v1
+status: PREVALIDATION_FROZEN
+information_class: G-U3_teacher_informed_post_query
+m13_information_class: G-U3_teacher_informed_post_query
+teacher_query_saving_claim_allowed: false
+target: adapter-gradient-alignment-v1
+exact_utility_subset:
+  total: 256
+  gate_train: 160
+  gate_calibration_dev: 64
+  one_step_validation: 32
+  selection: outcome-blind stratification by role, task family, and difficulty
+features:
+  allowed:
+    - student_entropy
+    - student_margin
+    - teacher_entropy
+    - teacher_margin
+    - student_teacher_jsd
+    - first_token_agreement
+    - completion_length
+    - question_token_length
+    - task_family
+    - difficulty
+  prohibited:
+    - ground_truth_answer
+    - correctness
+    - verifier_result
+    - observed_one_step_utility
+model:
+  estimator: sklearn_random_forest_regressor
+  n_estimators: 200
+  max_depth: 6
+  min_samples_leaf: 5
+  random_state: 32032
+  categorical_encoding: frozen_one_hot_from_train
+decision_policy:
+  apply_kd_update_when_predicted_utility_at_least: 0.0
+  weighting: binary
+qualification_minimums:
+  gate_spearman: 0.20
+  gate_sign_accuracy: 0.60
+  harmful_update_rejection: 0.50
+  top_quartile_materially_positive_precision: 0.50
+  maximum_harmful_false_accept_rate: 0.50
+one_step_update:
+  optimizer: normalized_gradient_descent
+  adapter_parameter_step_l2_norm: 0.001
+  matched_objective: same-example machine-verifiable answer cross-entropy
+failure_policy: retain negative mechanistic result and prohibit full M13
+

@@ -1,0 +1,53 @@
+{
+  "answer_length_characters": {
+    "25%": 1.0,
+    "50%": 2.0,
+    "75%": 4.0,
+    "count": 10000.0,
+    "max": 7.0,
+    "mean": 2.7814,
+    "min": 1.0,
+    "std": 1.6747819348956883
+  },
+  "answer_types": {
+    "integer": 5851,
+    "label": 2898,
+    "string": 1251
+  },
+  "difficulty": {
+    "easy": 3192,
+    "hard": 3008,
+    "medium": 3800
+  },
+  "evidence_class": "DERIVED",
+  "protected_accessed": false,
+  "question_length_words": {
+    "25%": 6.0,
+    "50%": 8.0,
+    "75%": 11.0,
+    "count": 10000.0,
+    "max": 14.0,
+    "mean": 8.4797,
+    "min": 3.0,
+    "std": 3.0491175152430867
+  },
+  "roles": {
+    "bridge_sft": 4000,
+    "gate_calibration_dev": 500,
+    "gate_train": 1000,
+    "opd_development": 2000,
+    "policy_freeze": 500,
+    "utility_mining": 2000
+  },
+  "rows": 10000,
+  "task_families": {
+    "charts": 1251,
+    "counting": 1249,
+    "diagram_reasoning": 1249,
+    "geometry": 1251,
+    "ocr": 1251,
+    "spatial_relations": 1249,
+    "tables": 1251,
+    "transformations": 1249
+  }
+}

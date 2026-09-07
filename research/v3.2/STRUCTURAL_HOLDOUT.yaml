@@ -1,0 +1,17 @@
+schema_version: 1
+status: PREDECLARED_NOT_GENERATED
+generation_allowed_after: V32-CP06_FROZEN
+seed: 8675320
+rows: 512
+rows_per_family: 64
+generation_independent_of_model_outputs: true
+families:
+  geometry: {template_family: composite_polygon_v3, renderer_family: blueprint_v3, composition_family: three_panel}
+  charts: {template_family: stacked_horizontal_v3, renderer_family: monochrome_grid_v3, parameter_regime: fractional}
+  tables: {template_family: relational_join_v3, layout_family: split_table, parameter_regime: signed_integer}
+  ocr: {template_family: rotated_invoice_v3, renderer_family: low_contrast_v3, composition_family: multi_field}
+  counting: {template_family: overlapping_shapes_v3, composition_family: nested_groups, difficulty_regime: hard}
+  spatial_relations: {template_family: two_dimensional_chain_v3, layout_family: irregular_grid, composition_family: distractors}
+  transformations: {template_family: reflect_then_rotate_v3, renderer_family: coordinate_plane_v3, difficulty_regime: hard}
+  diagram_reasoning: {template_family: cyclic_paths_v3, layout_family: radial, composition_family: distractor_edges}
+

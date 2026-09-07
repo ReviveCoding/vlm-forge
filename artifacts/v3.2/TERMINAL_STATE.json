@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "project": "VLM-Forge 3.2",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "evidence_class": "DERIVED",
+  "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "checkpoint_outcomes": {
+    "V32-CP00": "PASS",
+    "V32-CP01": "PASS",
+    "V32-CP02": "PASS",
+    "V32-CP03": "PASS",
+    "V32-CP04": "SCIENTIFICALLY_VALID_NEGATIVE_NOT_PASSED",
+    "V32-CP05": "SCIENTIFICALLY_INAPPLICABLE",
+    "V32-CP06": "SCIENTIFICALLY_INAPPLICABLE",
+    "V32-CP07": "SCIENTIFICALLY_INAPPLICABLE",
+    "V32-CP08": "SCIENTIFICALLY_INAPPLICABLE",
+    "V32-CP09": "TERMINAL_ANALYSIS_RELEASE_DONE"
+  },
+  "central_result": {
+    "utility_distribution_informative": true,
+    "g_u3_gate_fit_proxy": true,
+    "one_step_spearman": -0.03262463343108504,
+    "one_step_sign_agreement": 0.46875,
+    "one_step_harmful_false_positive_rate": 0.5789473684210527,
+    "one_step_validation_pass": false,
+    "full_m13_authorized": false
+  },
+  "protected_v3_2_generated_or_accessed": false,
+  "local_release": {
+    "path": "/home/bjw-0/vlm-forge-heavy/releases/vlmforge-3.2.0-68b5d9b8-negative-attempt03",
+    "manifest_sha256": "b1ebcd825552d0ca99fd2be76b5c9a8618dee8f96062582ba9a4d54e6843a88a",
+    "checksums_sha256": "f28523963a33851156c7fed74ba61028bf5523439cc7ffeed2c8e2079055b6c8",
+    "remote_publication": false
+  },
+  "v3_1_archive": {
+    "commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+    "tag": "vlm-forge-v3.1.0"
+  }
+}

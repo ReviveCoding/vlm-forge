@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "status": "PRELIMINARY_VALID",
+  "path": "/home/bjw-0/vlm-forge-heavy/releases/vlmforge-3.2.0-68b5d9b8-negative-attempt02",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "files": 95,
+  "bytes": 299934,
+  "manifest_sha256": "c9836e795ecb7f92933affea29c421a48959e7dfc1bc254d11f3148f403daac8",
+  "checksums_sha256": "59d6f9e7214d0ad3583af64ee41d8c4530688e15d98c644b39cbd7de581dc7e0",
+  "audit_violations": [],
+  "local_only": true,
+  "superseded_reason": "The terminal bundle excludes repository-side release receipts to avoid embedding a necessarily stale self-reference."
+}

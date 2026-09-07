@@ -1,0 +1,14 @@
+{
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_2.md": "5d2902ffeff7e5c905fd3d93fbf0f826a62bb47a9beb25fbf8ce2eea6fcaa980",
+    "research/v3.2/EVAL_CONTRACT.yaml": "d91f4b4dd96e99edd90a6d7f94ca7b566631ce497ade914c286dc7e2e12d6908",
+    "research/v3.2/eval_fixtures.json": "8e98fa1109ca45407879e9959d8cd96444b7ca9ab4530f87c3b49edcfeff73a0",
+    "research/v3.2/protocol.yaml": "6a966c06a51ec1209542e9beb6dba07604d8ea5e095b415cabb560e03a531864"
+  },
+  "project": "VLM-Forge 3.2",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "schema_version": 1,
+  "v3_1_archive_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "v3_1_archive_tag": "vlm-forge-v3.1.0",
+  "v3_1_protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e"
+}

@@ -1,0 +1,149 @@
+{
+  "cross_role_exact_image_hashes": 1,
+  "difficulty_by_role": {
+    "bridge_sft": {
+      "easy": 2000,
+      "hard": 600,
+      "medium": 1400
+    },
+    "gate_calibration_dev": {
+      "easy": 100,
+      "hard": 200,
+      "medium": 200
+    },
+    "gate_train": {
+      "easy": 200,
+      "hard": 400,
+      "medium": 400
+    },
+    "opd_development": {
+      "easy": 496,
+      "hard": 704,
+      "medium": 800
+    },
+    "policy_freeze": {
+      "easy": 100,
+      "hard": 200,
+      "medium": 200
+    },
+    "utility_mining": {
+      "easy": 296,
+      "hard": 904,
+      "medium": 800
+    }
+  },
+  "evidence_class": "MEASURED",
+  "exact_full_row_duplicates": 0,
+  "family_by_role": {
+    "bridge_sft": {
+      "charts": 500,
+      "counting": 500,
+      "diagram_reasoning": 500,
+      "geometry": 500,
+      "ocr": 500,
+      "spatial_relations": 500,
+      "tables": 500,
+      "transformations": 500
+    },
+    "gate_calibration_dev": {
+      "charts": 63,
+      "counting": 62,
+      "diagram_reasoning": 62,
+      "geometry": 63,
+      "ocr": 63,
+      "spatial_relations": 62,
+      "tables": 63,
+      "transformations": 62
+    },
+    "gate_train": {
+      "charts": 125,
+      "counting": 125,
+      "diagram_reasoning": 125,
+      "geometry": 125,
+      "ocr": 125,
+      "spatial_relations": 125,
+      "tables": 125,
+      "transformations": 125
+    },
+    "opd_development": {
+      "charts": 250,
+      "counting": 250,
+      "diagram_reasoning": 250,
+      "geometry": 250,
+      "ocr": 250,
+      "spatial_relations": 250,
+      "tables": 250,
+      "transformations": 250
+    },
+    "policy_freeze": {
+      "charts": 63,
+      "counting": 62,
+      "diagram_reasoning": 62,
+      "geometry": 63,
+      "ocr": 63,
+      "spatial_relations": 62,
+      "tables": 63,
+      "transformations": 62
+    },
+    "utility_mining": {
+      "charts": 250,
+      "counting": 250,
+      "diagram_reasoning": 250,
+      "geometry": 250,
+      "ocr": 250,
+      "spatial_relations": 250,
+      "tables": 250,
+      "transformations": 250
+    }
+  },
+  "image_hash_failures": [],
+  "missing_images": [],
+  "protected_files_present": [],
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "repeated_question_templates": 9945,
+  "role_counts": {
+    "bridge_sft": 4000,
+    "gate_calibration_dev": 500,
+    "gate_train": 1000,
+    "opd_development": 2000,
+    "policy_freeze": 500,
+    "utility_mining": 2000
+  },
+  "rows": 10000,
+  "rows_sha256": "27c5093035e013138361c94b5a33d97542422c4f6d2a435671121154fdff6839",
+  "schema_version": 1,
+  "status": "ITERATE",
+  "unique_image_hashes": 9999,
+  "utility_informativeness": "PENDING_MEASUREMENT_AT_V32_CP04",
+  "utility_informativeness_minimum": {
+    "assessment_checkpoint": "V32-CP04_UTILITY_GATE_VALID",
+    "materially_negative": {
+      "minimum_examples": 50,
+      "threshold": -0.1
+    },
+    "materially_positive": {
+      "minimum_examples": 50,
+      "threshold": 0.1
+    },
+    "nontrivial_absolute_utility": {
+      "minimum_examples": 150,
+      "threshold": 0.1
+    }
+  },
+  "utility_pool_hard_rows": 904,
+  "utility_pool_rows": 2000,
+  "validity": {
+    "all_difficulties_present_each_role": true,
+    "all_families_present_each_role": true,
+    "all_image_hashes_match": true,
+    "all_images_present": true,
+    "no_cross_role_exact_image_overlap": false,
+    "no_exact_full_row_duplicates": true,
+    "protected_not_generated": true,
+    "role_counts": true,
+    "row_count": true,
+    "unique_example_ids": true,
+    "unknown_licenses_fail_closed": true,
+    "utility_gate_freeze_roles_disjoint": true
+  }
+}

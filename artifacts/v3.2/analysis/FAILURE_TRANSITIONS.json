@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "evidence_class": "DERIVED",
+  "transitions": [
+    {
+      "from": "V32-CP03_PASS",
+      "to": "V32-CP04_MEASUREMENT_INTERRUPTED",
+      "classification": "OPERATIONAL",
+      "disposition": "Seven rows preserved as UNSUPPORTED; complete measurement restarted from validated M1"
+    },
+    {
+      "from": "V32-CP04_MEASUREMENT_COMPLETE",
+      "to": "V32-CP04_ITERATE",
+      "classification": "SCIENTIFIC_NEGATIVE",
+      "disposition": "One-step validity failed; M13 authorization remained false"
+    },
+    {
+      "from": "V32-CP04_ITERATE",
+      "to": "COMPLETE_ITERATE_NEW_PROTOCOL",
+      "classification": "FAIL_CLOSED_TERMINAL",
+      "disposition": "CP05-CP08 not entered; terminal analysis and local release only"
+    }
+  ]
+}

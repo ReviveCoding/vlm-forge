@@ -1,0 +1,8 @@
+schema_version: 1
+classes: [E0, E1, E2, E3, UNKNOWN]
+records:
+  - {dataset_id: forgemm_v3_2_synth, class: E0, basis: newly generated after model pretraining dates}
+  - {dataset_id: MathVision, class: E3, basis: known public evaluation exposure possible}
+  - {dataset_id: MMLU, class: E3, basis: known public evaluation exposure possible}
+  - {dataset_id: ARC-Challenge, class: E3, basis: known public evaluation exposure possible}
+

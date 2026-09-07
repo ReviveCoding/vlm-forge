@@ -1,8 +1,16 @@
-# VLM-Forge 3.1
+# VLM-Forge 3.2
+
+VLM-Forge 3.2 is a negative-but-valid follow-up to the immutable V3.1 baseline. V3.1 remains archived at local tag `vlm-forge-v3.1.0`; its scientific results are unchanged.
+
+## V3.2 result
+
+V3.2 concludes **COMPLETE_ITERATE_NEW_PROTOCOL** at its CP04 hard gate. The parser-independent multiple-choice likelihood contract passed, the gradient-utility distribution was informative, and the teacher-informed G-U3 gate fit held-out gradient alignment. However, gradient alignment did not predict the matched one-step KD effect: Spearman was −0.0326, sign agreement 0.4688, and the harmful false-positive rate 0.5789. Full M13 was therefore prohibited, and no V3.2 protected examples were generated or accessed.
+
+See the [V3.2 technical report](reports/v3.2/VLM_FORGE_TECHNICAL_REPORT.md), [claim ledger](reports/v3.2/CLAIM_LEDGER.md), and [checkpoint status](reports/v3.2/CHECKPOINT_STATUS.md).
+
+## V3.1 archived result
 
 VLM-Forge is an evidence-first study of reliability-gated on-policy distillation (RG-OPD) for compact vision-language models. The frozen Tier-1 comparison is uniform strict OPD (M3) versus learned deployable RG-OPD with text replay (M7).
-
-## Result
 
 Tier-1 concludes **COMPLETE_RETAIN_BASELINE**. On the frozen equal-weight MathVision/structural-ForgeMM endpoint, M7 − M3 was **−0.0078125** accuracy (95% hierarchical bootstrap CI **[−0.03125, +0.01302]**). Seed effects were +0.01172, −0.00781, and −0.02734. M7 used 16.3% fewer teacher-scored tokens, but added replay tokens, used more training GPU time, and did not improve quality.
 
@@ -19,7 +27,7 @@ python -m vlmforge.controller run-all --resume
 pytest
 ```
 
-GPU commands must use reviewed escalation through `bootstrap/vlmforge-gpu-run.sh`. Protected artifacts are immutable and protocol-bound. See [the technical report](reports/final/VLM_FORGE_TECHNICAL_REPORT.md), [reproducibility guide](reports/final/REPRODUCIBILITY.md), and [claim ledger](reports/final/CLAIM_LEDGER.md).
+GPU commands must use reviewed escalation through `bootstrap/vlmforge-gpu-run.sh`. Protected artifacts are immutable and protocol-bound. The archived V3.1 materials remain in `reports/final/`.
 
 ## Evidence layout
 

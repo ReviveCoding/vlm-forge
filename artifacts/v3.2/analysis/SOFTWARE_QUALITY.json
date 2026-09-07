@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "scope": "VLM-Forge repository with V3.2 terminalization",
+  "final_results": {
+    "ruff_format": "PASS_43_FILES",
+    "ruff_check": "PASS",
+    "mypy_strict_v32": "PASS_12_SOURCE_AND_TEST_MODULES",
+    "pytest": "PASS_27_TESTS",
+    "coverage_total_percent": 19,
+    "package_sdist": "PASS",
+    "package_wheel": "PASS",
+    "clean_wheel_install_no_deps": "PASS",
+    "clean_import_smoke": "PASS_VERSION_3.2.0"
+  },
+  "package_artifacts": {
+    "wheel_path": "/home/bjw-0/vlm-forge-heavy/v3.2/package-build-final/vlmforge-3.2.0-py3-none-any.whl",
+    "wheel_sha256": "1c9b0ebfc3f9e6c06e5f383d5b69410845c58b3898db190e594b6738d8ac3a10",
+    "sdist_path": "/home/bjw-0/vlm-forge-heavy/v3.2/package-build-final/vlmforge-3.2.0.tar.gz",
+    "sdist_sha256": "c5839ca3f665c52c506d436cc703cdd4263d1dbf44bbaedbec20ea8c651248df"
+  },
+  "corrected_pre_release_findings": {
+    "initial_mypy_findings": 31,
+    "initial_pytest_collection_error": "duplicate test_data module basename",
+    "initial_release_audit_error": "credential scanner self-matched its own contiguous deny literal; no bundle was retained",
+    "scientific_artifacts_changed": false,
+    "resolution": "Type annotations/stub boundaries and test filename only; final matrix rerun from scratch"
+  },
+  "limitations": {
+    "whole_pipeline_coverage_claim_allowed": false,
+    "reason": "Overall statement coverage is 19%; heavy GPU paths are evidenced by reviewed measured runs, not comprehensive unit coverage."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "aggregate_rescored": true,
+  "artifact_hashes": {
+    "artifacts/v3.2/stochastic_training/qualification.json": "12c8cae4ccc5b10e0e251ff06ef1462d865fa7e77711f80b38cfa6f02798604a",
+    "configs/v3.2/train/stochastic_pilot.yaml": "169da1d66f9ba74839c45c855b622c977df729cf752f2d5e772ae3e8490cf5d4"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "V32-CP03_STOCHASTIC_TRAINING_VALID",
+  "completed_phases": [
+    "backend_requalification",
+    "strict_opd_stochastic_pilots"
+  ],
+  "critical_metrics_available": [
+    "data_order_hash_diversity",
+    "rng_diversity",
+    "adapter_and_trajectory_diversity",
+    "deterministic_evaluation",
+    "adapter_reload_equality"
+  ],
+  "decision": "PASS",
+  "decision_reason": "Two strict current-policy OPD pilots used seed-dependent data order and nonzero LoRA dropout, produced distinct RNG/order/adapter and trajectory evidence, and retained deterministic evaluation and adapter reload equality. Aggregate requirement polarity was transparently corrected without changing measured pilot evidence.",
+  "evidence_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "failed_phases": [],
+  "git_branch": "v3.2-followup",
+  "git_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "gpu_hours_total": 0.0024351915327780363,
+  "heavy_free_gib": 817.664,
+  "next_checkpoint": "V32-CP04_UTILITY_GATE_VALID",
+  "project": "VLM-Forge 3.2",
+  "protected_data_used": false,
+  "protected_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "raw_evidence_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/v3.2/runs/STOCHASTIC-OPD-1729/rollouts.jsonl": "f47a4f9173e2e2ace95c9b2298798ebceeb2d5679f1281acc761c27f64164ef8",
+    "/home/bjw-0/vlm-forge-heavy/v3.2/runs/STOCHASTIC-OPD-2718/rollouts.jsonl": "cad90c1f95aa13515ff7345647d6543b8d7224a008e9c53dfce61edffe8b1c7c"
+  },
+  "schema_version": 1,
+  "storage_floors_pass": true,
+  "timestamp_end": "2026-09-07T20:51:54.834520+00:00",
+  "timestamp_start": "2026-09-07T20:51:54.834520+00:00",
+  "windows_free_gib": 72.96,
+  "working_tree_status": "?? artifacts/v3.2/\n?? configs/v3.2/\n?? data/manifests/v3.2/\n?? reports/v3.2/\n?? research/v3.2/\n?? src/vlmforge/v32/\n?? tests/v3_2/\n"
+}

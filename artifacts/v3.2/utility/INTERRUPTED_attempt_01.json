@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "evidence_class": "UNSUPPORTED",
+  "status": "INTERRUPTED",
+  "valid_for_scientific_analysis": false,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "phase": "V32-CP04 utility measurement",
+  "gpu_job_start": "2026-09-07T17:12:58-04:00",
+  "interruption_confirmed": "2026-09-07T17:38:30-04:00",
+  "wrapper_exit_record_present": false,
+  "process_alive_at_recovery": false,
+  "gpu_state_at_recovery": {
+    "compute_processes": 0,
+    "memory_used_mib": 0,
+    "memory_total_mib": 16376,
+    "utilization_percent": 0
+  },
+  "m1_reused": {
+    "experiment_id": "V32-M1-BRIDGE-32032",
+    "result_path": "/home/bjw-0/vlm-forge-heavy/v3.2/runs/V32-M1-BRIDGE-32032/result.json",
+    "result_sha256": "1a7ab478abd118329d645d79668566f523a18b58f3f82bc131ae6b6d806a9eee",
+    "recorded_adapter_hash": "d09b7c3895a53983c0c64a6032e76f5c91362826fded5f74379375f995e58ef2",
+    "replayed_adapter_hash": "d09b7c3895a53983c0c64a6032e76f5c91362826fded5f74379375f995e58ef2",
+    "adapter_hash_match": true,
+    "adapter_reload_reached_utility_measurement": true
+  },
+  "partial_raw_evidence": {
+    "path": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5/utility/interrupted_attempts/gradient_utility_attempt_01_INTERRUPTED.jsonl",
+    "sha256": "c46455299d83396dfa7fe241563d659671715a69b38f1151adeb0b891a03820b",
+    "rows": 7,
+    "unique_examples": 7,
+    "exact_frozen_order_prefix": true,
+    "duplicate_examples": [],
+    "subset": "gate_train",
+    "student_state_hash": "4f0b2c14c87f0f520298d05b37a0d2727f2d3bad76ed7594ec92ce5c1b096e3f"
+  },
+  "gpu_telemetry": {
+    "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T171258-79216.csv",
+    "sha256": "7fbb6d1e56df4c31b998326e1916719af812f9a3464374d49a71d03213b1f7f8",
+    "rows_including_header": 103,
+    "last_timestamp": "2026-09-07T17:16:33-04:00",
+    "last_memory_used_mib": 16024,
+    "last_utilization_percent": 100
+  },
+  "checkpoint_manifest_present": false,
+  "recovery_decision": "Preserve the partial file as interrupted and invalid; rerun only the complete CP04 utility measurement from the hash-validated M1 adapter because deterministic transactional partial resume was not implemented and tested before interruption.",
+  "scientific_configuration_changed": false,
+  "protected_data_used": false
+}

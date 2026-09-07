@@ -1,0 +1,13 @@
+schema_version: 1
+experiment_id: V32-M1-BRIDGE-32032
+method: M1_bridge_SFT
+seed: 32032
+dataset_role: bridge_sft
+candidate_rows: 128
+optimizer_steps: 16
+learning_rate: 0.0001
+image_max_pixels: 50176
+max_answer_tokens: 16
+lora: {r: 8, alpha: 16, dropout: 0.10, targets: [q_proj, v_proj]}
+protected_data_used: false
+

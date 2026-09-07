@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "scope": "development-only synthetic benchmark-shaped evaluator qualification",
+  "contains_v3_1_protected_outputs": false,
+  "fixtures": [
+    {
+      "fixture_id": "mmlu_shape_arithmetic",
+      "dataset_shape": "MMLU",
+      "question": "What is 2 + 2?",
+      "options": ["3", "4", "5", "6"],
+      "correct_index": 1
+    },
+    {
+      "fixture_id": "mmlu_shape_geography",
+      "dataset_shape": "MMLU",
+      "question": "What is the capital city of France?",
+      "options": ["Berlin", "Madrid", "Paris", "Rome"],
+      "correct_index": 2
+    },
+    {
+      "fixture_id": "arc_shape_science",
+      "dataset_shape": "ARC-Challenge",
+      "question": "Which formula represents water?",
+      "options": ["CO2", "H2O", "NaCl", "O2"],
+      "correct_index": 1
+    },
+    {
+      "fixture_id": "arc_shape_classification",
+      "dataset_shape": "ARC-Challenge",
+      "question": "Which number is odd?",
+      "options": ["2", "4", "7", "8"],
+      "correct_index": 2
+    }
+  ]
+}
+

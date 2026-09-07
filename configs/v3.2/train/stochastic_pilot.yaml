@@ -1,0 +1,34 @@
+schema_version: 1
+experiment_id: V32-STOCHASTIC-OPD-PILOT
+method_scope: shared_M3_M13_training_mechanics
+seeds: [1729, 2718]
+dataset_role: opd_development
+candidate_rows: 8
+optimizer_steps: 2
+learning_rate: 0.0001
+max_completion_tokens: 4
+image_max_pixels: 50176
+student_dtype: bfloat16
+teacher_quantization: {bits: 4, type: nf4, compute_dtype: bfloat16}
+distillation: {loss: JSD, beta: 0.5}
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.10
+  targets: [q_proj, v_proj]
+stochasticity:
+  seed_dependent_data_order: true
+  seed_dependent_minibatches: true
+  nonzero_lora_dropout: true
+  rollout_sampling: false
+evaluation:
+  deterministic: true
+  repeat_generations: 2
+pass_requirements:
+  different_data_order_hashes: true
+  different_initial_rng_hashes: true
+  different_adapter_hashes_or_trajectories: true
+  deterministic_evaluation_per_checkpoint: true
+  current_policy_refresh_every_step: true
+  finite_nonzero_gradients: true
+

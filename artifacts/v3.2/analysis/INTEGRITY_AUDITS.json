@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "checkpoint_hash_replay": {
+    "status": "PASS",
+    "validated_attempts": 5,
+    "failures": []
+  },
+  "cp04_evidence_replay": {
+    "status": "PASS",
+    "completed_rows": 256,
+    "completed_sha256": "b7028ffb5b8798004e318e11b505b2a765c24a3e89d5da6e45a29da323fae949",
+    "interrupted_rows": 7,
+    "interrupted_sha256": "c46455299d83396dfa7fe241563d659671715a69b38f1151adeb0b891a03820b",
+    "separate_paths": true,
+    "exact_frozen_order": true,
+    "unique_completed_examples": 256,
+    "nonfinite_numeric_rows": 0
+  },
+  "license_audit": {
+    "status": "PASS_FAIL_CLOSED",
+    "redistributable_project_generated_data": "VERIFIED_ALLOWED",
+    "evaluation_only_data_in_release": false,
+    "unknown_asset": "We-Math 2.0",
+    "unknown_asset_used": false,
+    "unknown_asset_redistributed": false
+  },
+  "exposure_audit": {
+    "status": "PASS_WITH_DECLARED_CLASSES",
+    "forgemm_v3_2": "E0",
+    "mathvision_mmlu_arc": "E3_NOT_ACCESSED_FOR_CP04"
+  },
+  "leakage_audit": {
+    "status": "PASS",
+    "cross_role_exact_image_hashes": 0,
+    "exact_full_row_duplicates": 0,
+    "v3_1_protected_outputs_in_eval_fixtures": false,
+    "v3_2_protected_generated_or_accessed": false
+  },
+  "storage_audit": {
+    "status": "PASS",
+    "windows_free_gib_rounded": 73,
+    "heavy_free_gib_rounded": 818,
+    "windows_minimum_gib": 15,
+    "heavy_minimum_gib": 100
+  }
+}

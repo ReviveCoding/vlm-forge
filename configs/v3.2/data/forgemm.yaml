@@ -1,0 +1,35 @@
+schema_version: 1
+dataset_id: forgemm_v3_2
+seed: 32032
+image_size: [384, 384]
+roles:
+  bridge_sft: 4000
+  opd_development: 2000
+  utility_mining: 2000
+  gate_train: 1000
+  gate_calibration_dev: 500
+  policy_freeze: 500
+task_families:
+  - geometry
+  - charts
+  - tables
+  - ocr
+  - counting
+  - spatial_relations
+  - transformations
+  - diagram_reasoning
+difficulty_schedule:
+  bridge_sft: {easy: 0.50, medium: 0.35, hard: 0.15}
+  opd_development: {easy: 0.25, medium: 0.40, hard: 0.35}
+  utility_mining: {easy: 0.15, medium: 0.40, hard: 0.45}
+  gate_train: {easy: 0.20, medium: 0.40, hard: 0.40}
+  gate_calibration_dev: {easy: 0.20, medium: 0.40, hard: 0.40}
+  policy_freeze: {easy: 0.20, medium: 0.40, hard: 0.40}
+utility_informativeness_minimum:
+  nontrivial_absolute_utility: {threshold: 0.10, minimum_examples: 150}
+  materially_positive: {threshold: 0.10, minimum_examples: 50}
+  materially_negative: {threshold: -0.10, minimum_examples: 50}
+  assessment_checkpoint: V32-CP04_UTILITY_GATE_VALID
+protected_rows_target: 512
+protected_generation_allowed_after: V32-CP06_FROZEN
+

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "VLM-Forge 3.2",
+  "version": "3.2.0",
+  "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "v3_1_archive_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "v3_1_archive_tag": "vlm-forge-v3.1.0",
+  "technical_report_sha256": "3dd15308002b047b0645ff3a23ddc0e364cc36d886f81719b1fc84707eb0072f",
+  "claim_ledger_markdown_sha256": "dc0ca8d77e4c398554b6e07b2d2cd6d6fc1b665d248126d67492cbcb77b0b853",
+  "cp04_qualification_sha256": "2b42cee5133c6f46b8ab3f705062cfeb6c78a7e0798afb38f5aeb9842f0c9d40",
+  "cp04_rescored_analysis_sha256": "f7c15fb4fd77a9264dd0f470204732d26ae8308f85449118ea8021c5c773d7b2",
+  "software_quality_sha256": "c69bd45ab2e2a031a8fe9d7c033bb7bb2ae07c85b5bbaa1706e5f6182e34550b",
+  "integrity_audits_sha256": "3f8a3f62b6e0763ea94ef3326d2ed99f4fa92a722399e6280f4ef045380f4079",
+  "raw_utility_sha256": "b7028ffb5b8798004e318e11b505b2a765c24a3e89d5da6e45a29da323fae949",
+  "scientific_backend": "Transformers+PEFT Qwen3-VL on one reviewed CUDA GPU",
+  "exclusions": ["model weights", "adapter weights", "raw datasets", "raw utility rows", "protected data", "credentials", "UNKNOWN-license assets"],
+  "remote_publication": false
+}

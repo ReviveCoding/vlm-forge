@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "evidence_class": "RESCORED",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "terminal_scientific_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "source_qualification_sha256": "2b42cee5133c6f46b8ab3f705062cfeb6c78a7e0798afb38f5aeb9842f0c9d40",
+  "raw_utility_sha256": "b7028ffb5b8798004e318e11b505b2a765c24a3e89d5da6e45a29da323fae949",
+  "raw_integrity": {
+    "rows": 256,
+    "unique_examples": 256,
+    "exact_frozen_order": true,
+    "nonfinite_numeric_rows": 0,
+    "subset_counts": {
+      "gate_train": 160,
+      "gate_calibration_dev": 64,
+      "one_step_validation": 32
+    }
+  },
+  "utility_informativeness": {
+    "absolute_utility_at_least_0_10": 231,
+    "utility_at_least_0_10": 159,
+    "utility_at_most_minus_0_10": 72,
+    "all_predeclared_minimums_pass": true
+  },
+  "deployable_gate": {
+    "information_class": "G-U3_teacher_informed_post_query",
+    "teacher_query_saving_claim_allowed": false,
+    "spearman": 0.656043956043956,
+    "sign_accuracy": 0.796875,
+    "harmful_update_rejection": 0.5384615384615384,
+    "harmful_false_accept_rate": 0.46153846153846156,
+    "top_quartile_materially_positive_precision": 1.0,
+    "all_predeclared_gate_fit_minimums_pass": true,
+    "prohibited_features_used": []
+  },
+  "one_step_validation": {
+    "examples": 32,
+    "spearman": -0.03262463343108504,
+    "minimum_spearman": 0.2,
+    "sign_agreement": 0.46875,
+    "minimum_sign_agreement": 0.6,
+    "false_positive_harmful_update_rate": 0.5789473684210527,
+    "maximum_false_positive_harmful_update_rate": 0.35,
+    "positive_predictions": 19,
+    "harmful_observed_updates": 18,
+    "all_predeclared_one_step_minimums_pass": false,
+    "utility_quartiles": [
+      {"bin": 0, "count": 8, "mean_predicted": -0.8923020884394646, "mean_observed": -0.040541686106621455, "positive_observed_rate": 0.625},
+      {"bin": 1, "count": 8, "mean_predicted": -0.0565933448378928, "mean_observed": -0.04190993309020996, "positive_observed_rate": 0.25},
+      {"bin": 2, "count": 8, "mean_predicted": 0.5938569828867912, "mean_observed": -0.03142472853483014, "positive_observed_rate": 0.5},
+      {"bin": 3, "count": 8, "mean_predicted": 0.9995287880301476, "mean_observed": -0.019388618806281954, "positive_observed_rate": 0.375}
+    ],
+    "exploratory_secondary_spearman": {
+      "first_order_scaled_cosine": -0.0157624633431085,
+      "u_proj": -0.013929618768328446,
+      "kd_gradient_norm": -0.11950146627565982
+    }
+  },
+  "decision": {
+    "cp04_pass": false,
+    "full_m13_authorized": false,
+    "cp05_through_cp08_executed": false,
+    "protected_v3_2_generated_or_accessed": false,
+    "reason": "The predeclared gradient-alignment proxy failed every required one-step predictive-validity threshold. Gate-fit metrics cannot substitute for downstream causal validation."
+  }
+}

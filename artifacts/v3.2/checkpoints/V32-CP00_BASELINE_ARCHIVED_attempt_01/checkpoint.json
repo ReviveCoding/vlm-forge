@@ -1,0 +1,42 @@
+{
+  "artifact_hashes": {
+    "artifacts/v3.2/PROTOCOL_IDENTITY.json": "bb4cca07b35588ed3c3456984e0b959fa3422661f79a95ff8f20e2862ac8cbd3",
+    "artifacts/v3.2/baseline/V3_1_ARCHIVE_REFERENCE.json": "1d1ff3309e789b1412c426647422548bef405d7269c0b802e5b8ee7cc21922e0"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "V32-CP00_BASELINE_ARCHIVED",
+  "completed_phases": [
+    "v3_1_terminal_audit",
+    "archive_tree_audit",
+    "namespace_separation"
+  ],
+  "critical_metrics_available": [
+    "archive_tag_target",
+    "archive_tree_exclusions",
+    "release_checksum_replay",
+    "protected_output_hash_replay"
+  ],
+  "decision": "PASS",
+  "decision_reason": "V3.1 COMPLETE_RETAIN_BASELINE archive commit/tag, sealed hashes, local release, protected raw outputs, exclusions, and storage floors verified without modifying V3.1.",
+  "evidence_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c",
+  "failed_phases": [],
+  "git_branch": "v3.2-followup",
+  "git_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "heavy_free_gib": 817.929,
+  "next_checkpoint": "V32-CP01_EVAL_CONTRACT_VALID",
+  "project": "VLM-Forge 3.2",
+  "protected_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c",
+  "protected_raw_files_verified": 8,
+  "protocol_id": "08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c",
+  "release_files_verified": 229,
+  "schema_version": 1,
+  "storage_floors_pass": true,
+  "timestamp_end": "2026-09-07T19:55:53.988852+00:00",
+  "timestamp_start": "2026-09-07T19:55:53.988852+00:00",
+  "v3_1_archive_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "v3_1_archive_tag": "vlm-forge-v3.1.0",
+  "v3_1_protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "windows_free_gib": 69.307,
+  "working_tree_status": "?? artifacts/v3.2/\n?? research/v3.2/\n?? src/vlmforge/v32/\n"
+}

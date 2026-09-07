@@ -1,0 +1,38 @@
+{
+  "config_sha256": "0402c27da35e95256137925ebb3945df62009fa4bee5ab27ed9b47eef63ffae1",
+  "created_at": "2026-09-07T20:40:59.107793+00:00",
+  "dataset_id": "forgemm_v3_2_synth",
+  "dataset_revision": "3a0b8aa4d8a86fb4c15ca67be53252a626ca38d09ac69ad15ed597818e5dbfb6",
+  "difficulty_counts": {
+    "easy": 3192,
+    "hard": 3008,
+    "medium": 3800
+  },
+  "evidence_class": "MEASURED",
+  "family_counts": {
+    "charts": 1251,
+    "counting": 1249,
+    "diagram_reasoning": 1249,
+    "geometry": 1251,
+    "ocr": 1251,
+    "spatial_relations": 1249,
+    "tables": 1251,
+    "transformations": 1249
+  },
+  "generator_code_sha256": "f8e7d4b6546b4a7952ac1b3ac9a6a52fd1ad638eaad05d8ae783a29ac9effb8d",
+  "index_sha256": "97fc086b8c131f7d3f2afd477b5e4de07ae8f76150143b510e18353ec8ff673f",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.2/data/forgemm/3a0b8aa4d8a86fb4/development",
+  "protected_rows_generated": false,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "role_counts": {
+    "bridge_sft": 4000,
+    "gate_calibration_dev": 500,
+    "gate_train": 1000,
+    "opd_development": 2000,
+    "policy_freeze": 500,
+    "utility_mining": 2000
+  },
+  "row_count": 10000,
+  "rows_sha256": "27c5093035e013138361c94b5a33d97542422c4f6d2a435671121154fdff6839",
+  "schema_version": 1
+}

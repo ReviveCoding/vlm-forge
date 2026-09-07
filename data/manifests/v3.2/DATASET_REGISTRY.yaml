@@ -1,0 +1,7 @@
+schema_version: 1
+datasets:
+  - {dataset_id: forgemm_v3_2_synth, revision: protocol-code-config-hash-at-build, license_state: VERIFIED_ALLOWED, training_permission: true, evaluation_permission: true, redistribution_permission: true, base_model_exposure_class: E0}
+  - {dataset_id: MathVision, revision: 2837ddb3f13abaf6b3997c12d80753e5470bd46a, license_state: VERIFIED_EVAL_ONLY, training_permission: false, evaluation_permission: true, redistribution_permission: false, base_model_exposure_class: E3}
+  - {dataset_id: MMLU, revision: c30699e8356da336a370243923dbaf21066bb9fe, license_state: VERIFIED_EVAL_ONLY, training_permission: false, evaluation_permission: true, redistribution_permission: false, base_model_exposure_class: E3}
+  - {dataset_id: ARC-Challenge, revision: 210d026faf9955653af8916fad021475a3f00453, license_state: VERIFIED_EVAL_ONLY, training_permission: false, evaluation_permission: true, redistribution_permission: false, base_model_exposure_class: E3}
+

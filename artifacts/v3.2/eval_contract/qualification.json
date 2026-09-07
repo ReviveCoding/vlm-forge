@@ -1,0 +1,57 @@
+{
+  "checkpoint_gate": "V32-CP01_EVAL_CONTRACT_VALID",
+  "choice_order_semantic_agreement": 1.0,
+  "contract_id": "v32-mc-conditional-loglikelihood-v1",
+  "contract_sha256": "d91f4b4dd96e99edd90a6d7f94ca7b566631ce497ade914c286dc7e2e12d6908",
+  "cpu_gpu_parity": {
+    "cpu_values": [
+      -0.40699949860572815,
+      -0.9245234131813049
+    ],
+    "gpu_values": [
+      -0.40699949860572815,
+      -0.9245234131813049
+    ],
+    "maximum_absolute_difference": 0.0,
+    "method": "synthetic_float32_log_softmax_gather"
+  },
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "elapsed_seconds": 6.657143742995686,
+  "evidence_class": "MEASURED",
+  "fixtures": 4,
+  "fixtures_sha256": "8e98fa1109ca45407879e9959d8cd96444b7ca9ab4530f87c3b49edcfeff73a0",
+  "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T161043-70846.csv",
+  "known_fixture_accuracy_original_and_reversed": 1.0,
+  "leakage_failures": [],
+  "maximum_batch_score_difference": 2.86102294921875e-05,
+  "maximum_repeat_score_difference": 0.0,
+  "model_manifest_sha256": "7ea671c50b809fcb57bf26b6c2dfd19043f4ded3952a44dd583f51017ede5471",
+  "model_path": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-2B-Instruct-89644892",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "parser_invocations": 0,
+  "peak_allocated_bytes": 8795786752,
+  "peak_reserved_bytes": 8841592832,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "raw_scores_path": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5/eval_contract/raw_scores.jsonl",
+  "raw_scores_sha256": "8723dee1e7870d8e1bf530088a6228061dc51d3f5f185649b242ff70841d2d8c",
+  "schema_version": 1,
+  "scientific_interpretation": "The contract validates deterministic likelihood-based selection on bounded development fixtures. It does not establish MMLU or ARC model capability.",
+  "status": "PASS",
+  "timestamp_end": "2026-09-07T20:11:07.226475+00:00",
+  "timestamp_start": "2026-09-07T20:10:53.890870+00:00",
+  "torch": "2.14.0+cu130",
+  "transformers": "5.16.1",
+  "validity": {
+    "all_scores_finite": true,
+    "batch_size_invariance": true,
+    "choice_order_behavior": true,
+    "cpu_gpu_scoring_kernel_parity": true,
+    "cuda_model_execution": true,
+    "deterministic_repeatability": true,
+    "known_fixture_sanity": true,
+    "no_answer_leakage": true,
+    "parser_independence": true,
+    "v3_1_protected_outputs_not_used": true
+  }
+}

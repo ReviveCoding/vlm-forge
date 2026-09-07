@@ -1,0 +1,51 @@
+{
+  "artifact_hashes": {
+    "artifacts/v3.2/data/DATA_AUDIT.json": "e527a6d433b85bdaebe720f36b37c575b576805c13b3bcf2dd4f27f6f3ad7d02",
+    "artifacts/v3.2/data/DATA_PROFILE.json": "ea382e0b06ad2f7f417d25e6a395504a906dd8dc6ed01cea8baeccb267d64ac5",
+    "artifacts/v3.2/data/FORGEMM_DEVELOPMENT_BUILD.json": "9378fb3719d925f11d381baeaed3fcbce1131d970cc01427a9fdd52740bbffbd",
+    "configs/v3.2/data/forgemm.yaml": "0402c27da35e95256137925ebb3945df62009fa4bee5ab27ed9b47eef63ffae1",
+    "data/manifests/v3.2/BASE_MODEL_EXPOSURE_LEDGER.yaml": "77d54005a6be5aa2201bd9ad0cf3540cb1b83e4e779d1f2b3c5a7a7e77f3448c",
+    "data/manifests/v3.2/DATASET_REGISTRY.yaml": "3e90e86b3e06175fe3a96f49555e3e4fecfbb123e6a3f29cf50f85dfae2de515",
+    "data/manifests/v3.2/LICENSE_LEDGER.yaml": "36ca600dc1a73deabdcae4ea50478efcfd20deeecb2315d4a24b74e43703a816",
+    "reports/v3.2/data/EDA.md": "d907e925da7171a56cc9dd40b0603a6956ccb63a244b5e31d57f251ec8f070b5",
+    "research/v3.2/STRUCTURAL_HOLDOUT.yaml": "673e34a1ba10106c5e29e9aa21daadb4eeda2fa3c94ce0d456e5353f95a8dcd5",
+    "research/v3.2/UTILITY_TARGET.yaml": "3402bb5adc6f24ee3211f70bfa83115bb33530cb44927f6f72830b3ce66f8cb7"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "V32-CP02_DATA_UTILITY_READY",
+  "completed_phases": [
+    "data_governance",
+    "forgemm_v32_development",
+    "data_audit",
+    "difficulty_eda"
+  ],
+  "critical_metrics_available": [
+    "development_rows",
+    "utility_pool_rows",
+    "role_disjointness",
+    "duplicate_audit"
+  ],
+  "dataset_rows_sha256": "271790b39a627a358fa9db985efa6200f1393dd0c717a8e1ba86e7cae23ddc15",
+  "decision": "PASS",
+  "decision_reason": "V3.2 license/exposure registries, 10,000-row development build, 2,000-row outcome-blind utility pool, structural holdout specification, duplicate audit, difficulty diagnostics, and protected lock passed. Utility magnitude targets remain explicitly pending measurement at CP04.",
+  "development_rows": 10000,
+  "evidence_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "failed_phases": [],
+  "git_branch": "v3.2-followup",
+  "git_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "heavy_free_gib": 817.679,
+  "model_training_performed": false,
+  "next_checkpoint": "V32-CP03_STOCHASTIC_TRAINING_VALID",
+  "project": "VLM-Forge 3.2",
+  "protected_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "protected_rows_generated": false,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "schema_version": 1,
+  "storage_floors_pass": true,
+  "timestamp_end": "2026-09-07T20:42:47.170763+00:00",
+  "timestamp_start": "2026-09-07T20:42:47.170763+00:00",
+  "utility_pool_rows": 2000,
+  "windows_free_gib": 72.971,
+  "working_tree_status": "?? artifacts/v3.2/\n?? configs/v3.2/\n?? data/manifests/v3.2/\n?? reports/v3.2/\n?? research/v3.2/\n?? src/vlmforge/v32/\n?? tests/v3_2/\n"
+}

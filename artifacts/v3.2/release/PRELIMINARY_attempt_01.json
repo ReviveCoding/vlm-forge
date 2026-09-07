@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "status": "PRELIMINARY_VALID",
+  "path": "/home/bjw-0/vlm-forge-heavy/releases/vlmforge-3.2.0-68b5d9b8-negative-attempt01",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "files": 93,
+  "bytes": 298238,
+  "manifest_sha256": "9993d51a7d51df9f7c0be5331d69eb6f22a3898e279b7031f76a4e7b68f05de2",
+  "checksums_sha256": "8e9bdb4d98d17769c8bf05a3669a2e3451b4656ff8c84ad3ca86b0c2acd92fda",
+  "audit_violations": [],
+  "local_only": true,
+  "superseded_reason": "A final bundle was rebuilt after release metadata and quality evidence were finalized."
+}

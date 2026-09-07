@@ -1,0 +1,142 @@
+{
+  "backend_requalification": {
+    "lora_forward_backward_update": true,
+    "multimodal_current_policy_rollout": true,
+    "save_reload": true,
+    "student_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "teacher_full_distribution_scoring": true,
+    "teacher_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "token_state_alignment": true
+  },
+  "checkpoint_gate": "V32-CP03_STOCHASTIC_TRAINING_VALID",
+  "config_sha256": "169da1d66f9ba74839c45c855b622c977df729cf752f2d5e772ae3e8490cf5d4",
+  "evidence_class": "MEASURED",
+  "gpu_hours_total": 0.0024351915327780363,
+  "peak_reserved_bytes": 7772045312,
+  "pilot_results": [
+    {
+      "adapter_hash": "d47154a932a9bb1a15b4b7b3703f61b46301549dc23fcee2046b1f99b112e4e1",
+      "adapter_path": "/home/bjw-0/vlm-forge-heavy/v3.2/runs/STOCHASTIC-OPD-1729/final_adapter",
+      "adapter_reload_generation_equal": true,
+      "cpu_fallback": false,
+      "current_policy_refresh_every_step": true,
+      "data_order_hash": "3be1f8ea4e1df81ba073aab7ba7854242f13dec88f4f14619276667898b6ec5f",
+      "data_order_ids": [
+        "v32-opd_development-spatial_relations-00000",
+        "v32-opd_development-transformations-00000",
+        "v32-opd_development-diagram_reasoning-00000",
+        "v32-opd_development-counting-00000",
+        "v32-opd_development-tables-00000",
+        "v32-opd_development-ocr-00000",
+        "v32-opd_development-geometry-00000",
+        "v32-opd_development-charts-00000"
+      ],
+      "deterministic_evaluation": true,
+      "distinct_policy_hashes": 2,
+      "elapsed_seconds": 5.920331804998568,
+      "evaluation_token_ids": [
+        362,
+        151645
+      ],
+      "evidence_class": "MEASURED",
+      "experiment_id": "V32-STOCHASTIC-OPD-PILOT",
+      "final_rng_hash": "a00cb6426bf35f1ca13b325b36ae496f1ba6de2198157d826d4f5740947d98c7",
+      "gpu_hours": 0.0016445366124996023,
+      "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T164954-75444.csv",
+      "gradient_norm_trajectory": [
+        3.1993982791900635,
+        3.469057321548462
+      ],
+      "initial_rng_hash": "8e91d2dec0e9296ef03b665b468563abf07b8cfe2dc6c2dafeed3ccd2d2e0d01",
+      "loss_trajectory": [
+        0.32743847370147705,
+        0.2852218747138977
+      ],
+      "method_scope": "shared_M3_M13_training_mechanics",
+      "optimizer_steps": 2,
+      "peak_allocated_bytes": 7671638528,
+      "peak_reserved_bytes": 7772045312,
+      "policy_hashes": [
+        "b08246388b35857961a41f17fa0df33a6ab2a0f8786501cae673bdbe7485e0a5",
+        "69d3fa6d6e84d3c42dcacec49580511e7fa1497a564f7f3df74b94e885b6674a"
+      ],
+      "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+      "rollouts_sha256": "f47a4f9173e2e2ace95c9b2298798ebceeb2d5679f1281acc761c27f64164ef8",
+      "schema_version": 1,
+      "seed": 1729
+    },
+    {
+      "adapter_hash": "186187c9fb13199056e3420e6ab31c1712918882e4e39755a48e2fcccbb6d69a",
+      "adapter_path": "/home/bjw-0/vlm-forge-heavy/v3.2/runs/STOCHASTIC-OPD-2718/final_adapter",
+      "adapter_reload_generation_equal": true,
+      "cpu_fallback": false,
+      "current_policy_refresh_every_step": true,
+      "data_order_hash": "9f766a569d28a93f1ab882461121635bc7929be52d1c20bd9fb4273ded9350d5",
+      "data_order_ids": [
+        "v32-opd_development-transformations-00000",
+        "v32-opd_development-ocr-00000",
+        "v32-opd_development-tables-00000",
+        "v32-opd_development-counting-00000",
+        "v32-opd_development-spatial_relations-00000",
+        "v32-opd_development-diagram_reasoning-00000",
+        "v32-opd_development-charts-00000",
+        "v32-opd_development-geometry-00000"
+      ],
+      "deterministic_evaluation": true,
+      "distinct_policy_hashes": 2,
+      "elapsed_seconds": 2.8463577130023623,
+      "evaluation_token_ids": [
+        362,
+        151645
+      ],
+      "evidence_class": "MEASURED",
+      "experiment_id": "V32-STOCHASTIC-OPD-PILOT",
+      "final_rng_hash": "67f826a839dd347597b83e102b22ecfd579183b0961f90365b0e54916ecb2d5f",
+      "gpu_hours": 0.000790654920278434,
+      "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T164954-75444.csv",
+      "gradient_norm_trajectory": [
+        3.1332387924194336,
+        0.016037192195653915
+      ],
+      "initial_rng_hash": "d991ab90c35de81279136be00115d0aa5cea82aa05939bc2ce4ef4f297c0c09f",
+      "loss_trajectory": [
+        0.21186184883117676,
+        0.00017892057076096535
+      ],
+      "method_scope": "shared_M3_M13_training_mechanics",
+      "optimizer_steps": 2,
+      "peak_allocated_bytes": 7671638528,
+      "peak_reserved_bytes": 7772045312,
+      "policy_hashes": [
+        "a7e4d799c0b888b1b1a1a42047bdb5e4abb3b33b1ad9be3fdbd5b5bb0d76d679",
+        "e055b3534b7f2af22f63487a4c1e10a083c01de395ecc879db1d11f4c8a2582e"
+      ],
+      "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+      "rollouts_sha256": "cad90c1f95aa13515ff7345647d6543b8d7224a008e9c53dfce61edffe8b1c7c",
+      "schema_version": 1,
+      "seed": 2718
+    }
+  ],
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "schema_version": 1,
+  "seeds": [
+    1729,
+    2718
+  ],
+  "status": "ITERATE",
+  "timestamp_end": "2026-09-07T20:50:36.389677+00:00",
+  "timestamp_start": "2026-09-07T20:49:57.681107+00:00",
+  "validity": {
+    "adapter_save_reload_equal": true,
+    "current_policy_refresh_every_step": true,
+    "deterministic_evaluation_per_checkpoint": true,
+    "different_data_order_hashes": true,
+    "different_initial_rng_hashes": true,
+    "finite_nonzero_gradients": true,
+    "no_accidental_seed_override": true,
+    "nonidentical_adapters_or_trajectories": true,
+    "nonzero_lora_dropout": true,
+    "protected_data_used": false,
+    "two_pilots_complete": true
+  }
+}

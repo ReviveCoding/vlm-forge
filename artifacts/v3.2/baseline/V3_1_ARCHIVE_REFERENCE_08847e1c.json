@@ -1,0 +1,64 @@
+{
+  "created_at": "2026-09-07T19:55:52.367577+00:00",
+  "evidence_class": "DERIVED",
+  "reference_identity": "fd0b15f63ba9d6150cf99b3a9a7080bc44ac62e0ae87b3d262d9d0e94741cf7b",
+  "schema_version": 1,
+  "v3_1": {
+    "archive_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+    "archive_largest_blob_bytes": 571523,
+    "archive_tag": "vlm-forge-v3.1.0",
+    "archive_tag_target_verified": true,
+    "archive_time_inventory": {
+      "checkpoint_directories": 28,
+      "training_recovery_manifests": 24
+    },
+    "archive_tree_files": 341,
+    "artifact_hashes": {
+      "artifacts/analysis/confirmatory_statistics.json": "2ea1ce00a353fd1cfa393488b61a8eafa75874222715ff1525a108e7dddf740d",
+      "artifacts/evaluation/PROTECTED_CONTAMINATION_AUDIT.json": "45130198f7005e57088fc9538eb54028c0f5d7d3dfcf98299482454bb702e83c",
+      "artifacts/evaluation/PROTECTED_SELECTION.json": "a9cd79e9606e34cdc83e70aa5de718b01869de783fc0ff07c989a9459dda6347",
+      "artifacts/frozen/FREEZE_MANIFEST.json": "424f9438e806a98a497e428e709b317231b4fcb4fd14e41f89ed0dde7f5ee482",
+      "artifacts/frozen/FREEZE_SHA256.txt": "c6289ae7227bd2eefba79c687dff4fc2e590788ad24202b3c337b0abe11ed0eb",
+      "artifacts/qualification/integrity_audits.json": "17dd54aee03dc85f46d5f68d423dd30004c19dc0a39875a6958cff23c1777987",
+      "reports/final/CLAIM_LEDGER.json": "5a5db882ec69544f8cc890b2fcf9cb694669edf15be714954d4568270219a6c6",
+      "reports/final/CLAIM_LEDGER.md": "c7492cf80efb6fe52cb15bd7029df0b09fe4b06e8112c4c59da28c09a05cdf6b",
+      "reports/final/RELEASE_METADATA.json": "696408f7bf62ac3c37525b2db355c3d6f1b87b16faca9703ca29d023dbab28ad",
+      "reports/final/VLM_FORGE_TECHNICAL_REPORT.md": "84ed670553034f74558afb72ea6f7c73f5db321760417309ccbf9b3e599d1c56"
+    },
+    "credential_signature_hits": [],
+    "decision": "RETAIN_BASELINE",
+    "git_snapshot_dirty_inventory": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? dist/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+    "inventory_note": "Archive-time inventory includes one later CP00 attempt and the retained M8 pilot recovery manifest. Sealed CP09 counts and scientific outcomes were not rewritten.",
+    "limitations": [
+      "V3.1 gate ranking quality did not translate to downstream improvement.",
+      "Helpful gate targets were sparse.",
+      "Confirmatory horizon was 16 steps per seed.",
+      "M7 seeds produced identical adapters and trajectories.",
+      "Teacher and effective token budgets were not matched.",
+      "MMLU and ARC retention were unsupported due free-form answer-contract failure.",
+      "Robustness and grounding were small one-seed diagnostics.",
+      "M8 GRPO had zero within-group reward variance.",
+      "Only one primary backend was studied."
+    ],
+    "prohibited_archive_paths": [],
+    "protected_raw_files_verified": 8,
+    "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+    "release_files_verified": 229,
+    "release_path": "/home/bjw-0/vlm-forge-heavy/releases/vlmforge-3.1.0-cde8636f-attempt03",
+    "sealed_inventory": {
+      "checkpoint_directories": 27,
+      "training_recovery_manifests": 23
+    },
+    "terminal_state": "COMPLETE_RETAIN_BASELINE",
+    "unknown_license_assets_fail_closed": [
+      "We-Math 2.0"
+    ],
+    "version": "3.1.0"
+  },
+  "v3_2_namespaces": {
+    "evidence": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c",
+    "protected": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c",
+    "repository": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.2"
+  },
+  "v3_2_protocol_id": "08847e1c2ba5a6ea90f65e37a89d6e519d8cb6e16200d957acaad9fb7473ed3c"
+}

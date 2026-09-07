@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "status": "INTERRUPTED",
+  "timestamp": "2026-09-07T16:27:56-04:00",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.2/data/forgemm/dad8c93338177d4d",
+  "partial_png_files": 2375,
+  "manifest_written": false,
+  "canonical_rows_written": false,
+  "reason": "Repeated uncached font-file loading made the deterministic CPU renderer needlessly I/O-bound.",
+  "disposition": "Retained as invalid partial evidence; generator semantics, seed, role counts, and data config were not changed."
+}

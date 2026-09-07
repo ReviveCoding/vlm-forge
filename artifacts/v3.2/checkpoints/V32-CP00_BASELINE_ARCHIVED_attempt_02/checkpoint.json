@@ -1,0 +1,42 @@
+{
+  "artifact_hashes": {
+    "artifacts/v3.2/PROTOCOL_IDENTITY.json": "b0f29e39de2273c6064a4b4ca5c8de732be5ad7eec1f92a60c2f8247eef001c0",
+    "artifacts/v3.2/baseline/V3_1_ARCHIVE_REFERENCE.json": "1e78a15d8172e0711596be44dc8a1b7e9ebe258031d252a1b4eaa7679028dd6b"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 2,
+  "checkpoint_id": "V32-CP00_BASELINE_ARCHIVED",
+  "completed_phases": [
+    "v3_1_terminal_audit",
+    "archive_tree_audit",
+    "namespace_separation"
+  ],
+  "critical_metrics_available": [
+    "archive_tag_target",
+    "archive_tree_exclusions",
+    "release_checksum_replay",
+    "protected_output_hash_replay"
+  ],
+  "decision": "PASS",
+  "decision_reason": "V3.1 COMPLETE_RETAIN_BASELINE archive commit/tag, sealed hashes, local release, protected raw outputs, exclusions, and storage floors verified without modifying V3.1.",
+  "evidence_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "failed_phases": [],
+  "git_branch": "v3.2-followup",
+  "git_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "heavy_free_gib": 817.927,
+  "next_checkpoint": "V32-CP01_EVAL_CONTRACT_VALID",
+  "project": "VLM-Forge 3.2",
+  "protected_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "protected_raw_files_verified": 8,
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "release_files_verified": 229,
+  "schema_version": 1,
+  "storage_floors_pass": true,
+  "timestamp_end": "2026-09-07T20:10:25.931736+00:00",
+  "timestamp_start": "2026-09-07T20:10:25.931736+00:00",
+  "v3_1_archive_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "v3_1_archive_tag": "vlm-forge-v3.1.0",
+  "v3_1_protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "windows_free_gib": 69.32,
+  "working_tree_status": "?? artifacts/v3.2/\n?? research/v3.2/\n?? src/vlmforge/v32/\n?? tests/v3_2/\n"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "evidence_class": "MEASURED",
+  "status": "FAILED_BEFORE_MODEL_LOAD",
+  "timestamp": "2026-09-07T16:48:59-04:00",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "error_type": "RuntimeError",
+  "error": "Invalid device argument at torch.cuda.reset_peak_memory_stats(0)",
+  "optimizer_steps_completed": 0,
+  "training_outputs_written": false,
+  "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T164853-75070.csv",
+  "disposition": "Retained. Initialize the explicit cuda:0 context before resetting allocator counters."
+}

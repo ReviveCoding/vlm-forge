@@ -1,0 +1,55 @@
+{
+  "artifact_hashes": {
+    "artifacts/v3.2/eval_contract/qualification.json": "9d1e54bfb5491eae1841bfa1dbd9937b968bf7e4b712f25ec710f765e4802345",
+    "research/v3.2/EVAL_CONTRACT.yaml": "d91f4b4dd96e99edd90a6d7f94ca7b566631ce497ade914c286dc7e2e12d6908",
+    "research/v3.2/eval_fixtures.json": "8e98fa1109ca45407879e9959d8cd96444b7ca9ab4530f87c3b49edcfeff73a0"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "V32-CP01_EVAL_CONTRACT_VALID",
+  "completed_phases": [
+    "multiple_choice_contract",
+    "cuda_evaluator_qualification"
+  ],
+  "control_plane_recovery": "Checkpoint finalized from hash-verified measured output after a relative-path normalization defect; GPU inference was not rerun.",
+  "critical_metrics_available": [
+    "known_fixture_accuracy",
+    "choice_order_semantic_agreement",
+    "batch_invariance",
+    "parser_independence"
+  ],
+  "decision": "PASS",
+  "decision_reason": "Frozen FP32 conditional option-log-likelihood evaluation passed repeatability, choice-order, leakage, batch-invariance, parser-independence, sanity, finite-score, and bounded CPU/GPU kernel parity requirements.",
+  "evidence_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "failed_phases": [],
+  "finalization_requirements": {
+    "all_validity_checks_pass": true,
+    "contract_hash_matches": true,
+    "cuda_execution_recorded": true,
+    "fixtures_hash_matches": true,
+    "protocol_identity_matches": true,
+    "qualification_pass": true,
+    "raw_evidence_exists": true,
+    "raw_evidence_hash_matches": true,
+    "telemetry_recorded": true
+  },
+  "git_branch": "v3.2-followup",
+  "git_commit": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+  "gpu_hours_total": 0.0018492065952765795,
+  "gpu_telemetry_path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T161043-70846.csv",
+  "heavy_free_gib": 817.922,
+  "model_training_performed": false,
+  "next_checkpoint": "V32-CP02_DATA_UTILITY_READY",
+  "project": "VLM-Forge 3.2",
+  "protected_namespace": "/home/bjw-0/vlm-forge-heavy/v3.2/protected/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "raw_evidence_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/v3.2/evidence/68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5/eval_contract/raw_scores.jsonl": "8723dee1e7870d8e1bf530088a6228061dc51d3f5f185649b242ff70841d2d8c"
+  },
+  "schema_version": 1,
+  "storage_floors_pass": true,
+  "timestamp_end": "2026-09-07T20:13:12.534983+00:00",
+  "timestamp_start": "2026-09-07T20:13:12.534983+00:00",
+  "windows_free_gib": 68.839,
+  "working_tree_status": "?? artifacts/v3.2/\n?? research/v3.2/\n?? src/vlmforge/v32/\n?? tests/v3_2/\n"
+}

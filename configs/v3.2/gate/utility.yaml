@@ -1,0 +1,11 @@
+schema_version: 1
+experiment_id: V32-UTILITY-GATE-32032
+seed: 32032
+max_completion_tokens: 6
+image_max_pixels: 50176
+utility_subset: {gate_train: 160, gate_calibration_dev: 64, utility_mining: 32}
+one_step_parameter_l2_norm: 0.001
+distillation: {loss: JSD, beta: 0.5}
+student_initialization: V32-M1-BRIDGE-32032
+protected_data_used: false
+

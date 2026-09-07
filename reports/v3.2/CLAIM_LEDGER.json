@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "project": "VLM-Forge 3.2",
+  "protocol_id": "68b5d9b827d9b20059020ece8b4c00e1079512a9e934fbece7b876f035167ae5",
+  "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "claims": [
+    {
+      "claim": "The V3.2 likelihood-based multiple-choice contract avoids the V3.1 free-form parser failure on bounded fixtures.",
+      "status": "SUPPORTED",
+      "evidence_class": "MEASURED",
+      "boundary": "Four development fixtures; not absolute MMLU or ARC capability"
+    },
+    {
+      "claim": "Adapter-gradient utility labels met the predeclared informativeness rule.",
+      "status": "SUPPORTED",
+      "evidence_class": "MEASURED",
+      "boundary": "256 frozen development examples"
+    },
+    {
+      "claim": "The G-U3 gate predicted held-out gradient alignment.",
+      "status": "SUPPORTED_WITH_QUALIFICATION",
+      "evidence_class": "MEASURED",
+      "boundary": "Teacher-informed post-query gate; no teacher-query-saving implication"
+    },
+    {
+      "claim": "Gradient-alignment utility validly selects one-step KD updates.",
+      "status": "NOT_SUPPORTED",
+      "evidence_class": "MEASURED",
+      "boundary": "All three predeclared one-step predictive thresholds failed"
+    },
+    {
+      "claim": "M13 improves M3 or preserves capability.",
+      "status": "UNSUPPORTED",
+      "evidence_class": "UNSUPPORTED",
+      "boundary": "Full M13 and protected evaluation were prohibited after CP04"
+    }
+  ],
+  "prohibited_stronger_claims": [
+    "state of the art",
+    "production ready",
+    "deployment readiness",
+    "Apple affiliation or Apple-device performance",
+    "multi-GPU scaling",
+    "long-horizon M13 efficacy",
+    "general safety",
+    "real-user impact"
+  ]
+}

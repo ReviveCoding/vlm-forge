@@ -1,0 +1,31 @@
+schema_version: 1
+target_id: adapter-gradient-alignment-v1
+status: PREDECLARED_PENDING_MEASUREMENT
+parameters: trainable_lora_adapter_only
+kd_gradient:
+  loss: full_distribution_jsd_beta_0_5
+  state: current_student_policy
+  teacher: frozen_qwen3_vl_4b_nf4
+ground_truth_gradient:
+  loss: machine_verifiable_answer_cross_entropy
+  state: same_current_student_policy
+primary_utility: cosine_similarity_g_kd_g_gt
+retain:
+  - kd_gradient_norm
+  - ground_truth_gradient_norm
+  - dot_over_ground_truth_norm
+epsilon: 1.0e-12
+one_step_validation:
+  update: one_small_kd_step_on_cloned_state
+  observed_objective: matched_machine_verifiable_answer_loss_change
+  metrics: [spearman, sign_agreement, utility_bin_calibration, false_positive_harmful_update_rate]
+  minimums:
+    spearman: 0.20
+    sign_agreement: 0.60
+    maximum_false_positive_harmful_update_rate: 0.35
+informative_utility_minimum:
+  absolute_utility_at_least_0_10: 150
+  utility_at_least_0_10: 50
+  utility_at_most_minus_0_10: 50
+failure_policy: V32-CP04 cannot pass and full M13 cannot run
+

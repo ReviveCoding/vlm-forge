@@ -1,0 +1,56 @@
+schema_version: 1
+contract_id: v32-mc-conditional-loglikelihood-v1
+status: PREVALIDATION_FROZEN
+scope: [MMLU, ARC-Challenge]
+purpose: capability-retention evaluation
+scoring:
+  method: conditional_log_likelihood
+  candidate_unit: answer_option_label
+  candidate_template: "{label}"
+  normalization: mean_candidate_token_log_probability
+  selection: highest_normalized_score
+  ties: lowest option index with exact tie recorded
+  assistant_generation_prompt: true
+  thinking_control: processor template exposes no enable_thinking variable; score direct continuation
+  generation_or_free_form_parser_used: false
+prompt:
+  template: |-
+    Select the best answer to the multiple-choice question.
+
+    {question}
+    {labeled_options}
+
+    Respond with only the letter of the correct option.
+  labels: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  answer_key_in_prompt: false
+runtime:
+  model: Qwen/Qwen3-VL-2B-Instruct
+  revision: 89644892e4d85e24eaac8bacfd4f463576704203
+  local_files_only: true
+  dtype: float32
+  device: cuda:0
+  deterministic_algorithms: false
+  inference_mode: true
+  padding: right
+qualification:
+  fixtures: research/v3.2/eval_fixtures.json
+  repeat_runs: 2
+  deterministic_score_tolerance: 0.000001
+  batch_sizes: [1, 4]
+  batch_score_tolerance: 0.0001
+  cpu_gpu_parity: synthetic_float32_scoring_kernel
+  cpu_gpu_parity_tolerance: 0.000001
+  minimum_known_fixture_accuracy: 0.75
+  minimum_choice_order_semantic_agreement: 0.75
+  require_no_answer_key_leakage: true
+  require_parser_independence: true
+  require_all_finite: true
+failure_policy:
+  invalid_option_count: fail
+  nonfinite_score: fail
+  missing_output: score_incorrect_and_retain_record
+  model_runtime_failure: invalidate_run_after_one_symmetric_bounded_retry
+prohibitions:
+  - do not tune using V3.1 protected text outputs
+  - do not replace likelihood scoring with free-form exact parsing
+  - do not silently run model qualification on CPU
