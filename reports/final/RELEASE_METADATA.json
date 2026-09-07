@@ -1,0 +1,16 @@
+{
+  "project": "VLM-Forge 3.1",
+  "version": "3.1.0",
+  "terminal_state": "COMPLETE_RETAIN_BASELINE",
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "source_commit_at_freeze": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "source_state": "documented dirty worktree; exact frozen-file hashes are authoritative",
+  "technical_report_sha256": "84ed670553034f74558afb72ea6f7c73f5db321760417309ccbf9b3e599d1c56",
+  "technical_report_html_sha256": "b2ee4e9e6dced19ff53da877ebab1368341ea72658fe37b8336b93bdef3f5518",
+  "claim_ledger_sha256": "5a5db882ec69544f8cc890b2fcf9cb694669edf15be714954d4568270219a6c6",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203",
+  "teacher": "Qwen/Qwen3-VL-4B-Instruct@ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "exclusions": ["model weights", "adapter weights", "raw datasets", "raw predictions", "private caches", "credentials", "UNKNOWN-license assets"],
+  "remote_publication": false
+}

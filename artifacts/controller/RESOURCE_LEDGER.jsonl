@@ -1,0 +1,5 @@
+{"heavy_free_gib":862.321,"phase":"CP01_PRE_DOWNLOAD","timestamp":"2026-09-07T07:56:28.539542+00:00","windows_free_gib":82.517}
+{"heavy_free_gib":846.871,"phase":"CP01_POST_DOWNLOAD","timestamp":"2026-09-07T08:21:54.053852+00:00","windows_free_gib":86.108}
+{"heavy_free_gib":844.762,"phase":"CP01_QWEN3_PRE_DOWNLOAD","timestamp":"2026-09-07T14:27:35.915879+00:00","windows_free_gib":86.603}
+{"heavy_free_gib":832.509,"phase":"CP01_QWEN3_POST_DOWNLOAD","timestamp":"2026-09-07T14:49:23.406614+00:00","windows_free_gib":76.723}
+{"heavy_free_gib":830.311,"phase":"CP04","timestamp":"2026-09-07T15:37:34.334735+00:00","windows_free_gib":73.725}

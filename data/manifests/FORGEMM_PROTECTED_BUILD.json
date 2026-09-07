@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-09-07T16:38:26.321638+00:00",
+  "dataset_id": "forgemm_synth",
+  "generator_code_hash": "91fd8bca3574c038c124135e1dba7dabe0fc8ed8402dfd509fc8242634af581a",
+  "generator_config_hash": "7f900a659d0662e97eeea517a5a3135b0ab779ac9a8edddd239bb1413bdf6fc8",
+  "path": "/home/bjw-0/vlm-forge-heavy/data/forgemm/05b17322e50afe9f/protected",
+  "profile": "protected",
+  "protected": true,
+  "row_count": 64,
+  "row_file_hash": "88bd6c0a338b5d831a9caff5e8a7c42dad0655f8db8a453256a83f0244b03285",
+  "seed": 8675309
+}

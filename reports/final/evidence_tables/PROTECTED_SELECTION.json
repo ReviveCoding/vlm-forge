@@ -1,0 +1,18 @@
+{
+  "candidate_outputs_accessed": false,
+  "config_sha256": "bfdc48e7bed4b7b9c69dc71e91ea71d4f56ce4cd8d209abbe9a6e40afb46c395",
+  "counts": {
+    "ARC_Challenge": 256,
+    "ForgeMM_structural_holdout": 64,
+    "MMLU": 228,
+    "MathVision_testmini": 128
+  },
+  "evidence_class": "MEASURED",
+  "excluded_pre_freeze_incident_rows": true,
+  "path": "/home/bjw-0/vlm-forge-heavy/protected/cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e/selection/rows.parquet",
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "rows": 676,
+  "rows_sha256": "bf79ab32ec99ebef2c64a55ac50d56b6b9ce3fc274558ace0ff7cd22d2ce79a1",
+  "selected_after_CP05": true,
+  "selection_identity": "0807ecc990633a88ef194812e80bf1015c14335bb23003e2bfb75e979e7ff471"
+}

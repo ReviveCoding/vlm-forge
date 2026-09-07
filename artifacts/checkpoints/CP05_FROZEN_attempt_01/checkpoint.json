@@ -1,0 +1,44 @@
+{
+  "artifact_hashes": {
+    "artifacts/frozen/FREEZE_MANIFEST.json": "424f9438e806a98a497e428e709b317231b4fcb4fd14e41f89ed0dde7f5ee482",
+    "artifacts/frozen/FREEZE_SHA256.txt": "c6289ae7227bd2eefba79c687dff4fc2e590788ad24202b3c337b0abe11ed0eb",
+    "research/PRIMARY_ENDPOINT.yaml": "4bf5636fc26185fc7ff88a8967630ba057fb3ff22d0cef71b89ab0895a5c63fe"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "CP05_FROZEN",
+  "completed_phases": [
+    "scientific_freeze",
+    "endpoint_lock",
+    "config_hash_audit",
+    "dataset_source_hash_audit"
+  ],
+  "critical_metrics_available": [
+    "freeze_hashes",
+    "primary_endpoint",
+    "guardrails"
+  ],
+  "decision": "PASS",
+  "decision_reason": "The M3/M7 methods, three-seed configs, G3 top-quartile gate, inline R1 retention at weight 0.1, prompt/parser, dataset identities, structural protected definition, statistics, guardrails, and promotion rules are hash-sealed before protected access.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.10463562749638995,
+  "latest_training_checkpoints": [],
+  "next_actions": [
+    "Run all frozen M3 and M7 training seeds without outcome-based seed selection"
+  ],
+  "next_checkpoint": "CP06_CONFIRMATORY_DONE",
+  "projected_remaining_gpu_hours": 8.0,
+  "projected_remaining_wall_hours": 18.0,
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T16:28:39.787914+00:00",
+  "timestamp_start": "2026-09-07T16:28:39.787914+00:00",
+  "windows_free_gib": 79.322,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 820.274
+}

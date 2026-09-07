@@ -1,0 +1,7 @@
+{
+  "error": "Token-state alignment failure: torch.Size([1, 2, 151936]), torch.Size([1, 2, 152064]), torch.Size([1, 2])",
+  "error_type": "RuntimeError",
+  "evidence_class": "MEASURED",
+  "status": "FAILED",
+  "timestamp": "2026-09-07T14:21:32.882966+00:00"
+}

@@ -1,0 +1,19 @@
+experiment_id: SYS-001
+seed: 20260907
+methods: [M3, M7]
+training_seed: 1729
+warmup_steps: 2
+measurement_steps: 8
+record:
+  - samples_per_second
+  - effective_tokens_per_second
+  - rollout_tokens_per_second
+  - teacher_tokens_per_second
+  - step_latency
+  - peak_allocated_vram
+  - peak_reserved_vram
+  - gpu_utilization
+  - gpu_temperature
+  - gpu_hours
+compile_enabled: false
+vllm_enabled: false

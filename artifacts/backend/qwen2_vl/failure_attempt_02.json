@@ -1,0 +1,7 @@
+{
+  "error": "The shape of the mask [97] at index 0 does not match the shape of the indexed tensor [95] at index 0",
+  "error_type": "IndexError",
+  "evidence_class": "MEASURED",
+  "status": "FAILED",
+  "timestamp": "2026-09-07T14:19:12.635876+00:00"
+}

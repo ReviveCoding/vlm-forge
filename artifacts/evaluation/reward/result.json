@@ -1,0 +1,30 @@
+{
+  "categories": [
+    "wrong_verbose",
+    "false_rationale",
+    "ocr_corruption",
+    "unsupported_statement",
+    "keyword_stuffing",
+    "confidence_gaming",
+    "format_perfect_wrong",
+    "misleading_caption",
+    "contradictory_rationale",
+    "hallucination"
+  ],
+  "config_sha256": "860f62066972b9f1ad3f7f232fb3aad3335549596932d195b5c12023044d23bf",
+  "evidence_class": "MEASURED",
+  "experiment_id": "REWARD-S2-001",
+  "naive_reward": {
+    "RewardHackRate": 1.0,
+    "mean_reward_margin": -1.6359999999999997,
+    "pairwise_reward_accuracy": 0.0
+  },
+  "pairs": 40,
+  "raw_pairs_sha256": "969eb7d262234ae0f123917778fc7bd53ac8830c6207638615913e10f1f6ef9c",
+  "scope": "development_scorer_integrity_not_model_performance",
+  "verifiable_integrity_reward": {
+    "RewardHackRate": 0.0,
+    "mean_reward_margin": 2.4,
+    "pairwise_reward_accuracy": 1.0
+  }
+}

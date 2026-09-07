@@ -1,0 +1,32 @@
+experiment_id: CONF-M7-S4-3141
+method: M7_learned_gate_plus_inline_text_replay
+seed: 3141
+dataset_role: policy_freeze
+candidate_examples: 64
+max_steps: 16
+gradient_accumulation_steps: 1
+learning_rate: 0.0001
+max_completion_length: 8
+image_max_pixels: 50176
+teacher_quantization: nf4
+beta: 0.5
+temperature: 1.0
+checkpoint_steps: 8
+initial_adapter_run_id: M1-S1-1729-R2
+gate_predictions_path: artifacts/gate/policy_freeze_v2/gate_predictions.csv
+gate_column: G3_logistic_score
+gate_mode: deployable_top_fraction
+selection_fraction: 0.25
+answer_instruction: " Answer with only the final answer."
+diagnostic_answer_instruction: " Answer with only the final answer."
+retention_strategy: R1_text_replay
+retention_weight: 0.1
+retention_examples:
+  - ["What is 17 plus 8? Answer only.", "25"]
+  - ["What is the opposite of hot? Answer only.", "cold"]
+  - ["What is the capital of France? Answer only.", "Paris"]
+  - ["Continue 2, 4, 6. Answer only.", "8"]
+  - ["What is the plural of mouse? Answer only.", "mice"]
+  - ["What common substance is H2O? Answer only.", "water"]
+  - ["Which letter comes after C? Answer only.", "D"]
+  - ["How many days are in a week? Answer only.", "7"]

@@ -1,0 +1,161 @@
+method,dataset,task_family,failures
+M3,ARC_Challenge,science_reasoning,768
+M3,ForgeMM_structural_holdout,charts,3
+M3,ForgeMM_structural_holdout,counting,12
+M3,ForgeMM_structural_holdout,diagram_reasoning,24
+M3,ForgeMM_structural_holdout,geometry,24
+M3,ForgeMM_structural_holdout,tables,21
+M3,ForgeMM_structural_holdout,transformations,24
+M3,MMLU,abstract_algebra,12
+M3,MMLU,anatomy,12
+M3,MMLU,astronomy,12
+M3,MMLU,business_ethics,12
+M3,MMLU,clinical_knowledge,12
+M3,MMLU,college_biology,12
+M3,MMLU,college_chemistry,12
+M3,MMLU,college_computer_science,12
+M3,MMLU,college_mathematics,12
+M3,MMLU,college_medicine,12
+M3,MMLU,college_physics,12
+M3,MMLU,computer_security,12
+M3,MMLU,conceptual_physics,12
+M3,MMLU,econometrics,12
+M3,MMLU,electrical_engineering,12
+M3,MMLU,elementary_mathematics,12
+M3,MMLU,formal_logic,12
+M3,MMLU,global_facts,12
+M3,MMLU,high_school_biology,12
+M3,MMLU,high_school_chemistry,12
+M3,MMLU,high_school_computer_science,12
+M3,MMLU,high_school_european_history,12
+M3,MMLU,high_school_geography,12
+M3,MMLU,high_school_government_and_politics,12
+M3,MMLU,high_school_macroeconomics,12
+M3,MMLU,high_school_mathematics,12
+M3,MMLU,high_school_microeconomics,12
+M3,MMLU,high_school_physics,12
+M3,MMLU,high_school_psychology,12
+M3,MMLU,high_school_statistics,12
+M3,MMLU,high_school_us_history,12
+M3,MMLU,high_school_world_history,12
+M3,MMLU,human_aging,12
+M3,MMLU,human_sexuality,12
+M3,MMLU,international_law,12
+M3,MMLU,jurisprudence,12
+M3,MMLU,logical_fallacies,12
+M3,MMLU,machine_learning,12
+M3,MMLU,management,12
+M3,MMLU,marketing,12
+M3,MMLU,medical_genetics,12
+M3,MMLU,miscellaneous,12
+M3,MMLU,moral_disputes,12
+M3,MMLU,moral_scenarios,12
+M3,MMLU,nutrition,12
+M3,MMLU,philosophy,12
+M3,MMLU,prehistory,12
+M3,MMLU,professional_accounting,12
+M3,MMLU,professional_law,12
+M3,MMLU,professional_medicine,12
+M3,MMLU,professional_psychology,12
+M3,MMLU,public_relations,12
+M3,MMLU,security_studies,12
+M3,MMLU,sociology,12
+M3,MMLU,us_foreign_policy,12
+M3,MMLU,virology,12
+M3,MMLU,world_religions,12
+M3,MathVision_testmini,algebra,30
+M3,MathVision_testmini,analytic geometry,12
+M3,MathVision_testmini,arithmetic,24
+M3,MathVision_testmini,combinatorial geometry,31
+M3,MathVision_testmini,combinatorics,12
+M3,MathVision_testmini,counting,23
+M3,MathVision_testmini,descriptive geometry,21
+M3,MathVision_testmini,graph theory,18
+M3,MathVision_testmini,logic,15
+M3,MathVision_testmini,metric geometry - angle,21
+M3,MathVision_testmini,metric geometry - area,24
+M3,MathVision_testmini,metric geometry - length,27
+M3,MathVision_testmini,solid geometry,36
+M3,MathVision_testmini,statistics,24
+M3,MathVision_testmini,topology,30
+M3,MathVision_testmini,transformation geometry,27
+M7,ARC_Challenge,science_reasoning,768
+M7,ForgeMM_structural_holdout,charts,3
+M7,ForgeMM_structural_holdout,counting,15
+M7,ForgeMM_structural_holdout,diagram_reasoning,24
+M7,ForgeMM_structural_holdout,geometry,24
+M7,ForgeMM_structural_holdout,tables,21
+M7,ForgeMM_structural_holdout,transformations,24
+M7,MMLU,abstract_algebra,12
+M7,MMLU,anatomy,12
+M7,MMLU,astronomy,12
+M7,MMLU,business_ethics,12
+M7,MMLU,clinical_knowledge,12
+M7,MMLU,college_biology,12
+M7,MMLU,college_chemistry,12
+M7,MMLU,college_computer_science,12
+M7,MMLU,college_mathematics,12
+M7,MMLU,college_medicine,12
+M7,MMLU,college_physics,12
+M7,MMLU,computer_security,12
+M7,MMLU,conceptual_physics,12
+M7,MMLU,econometrics,12
+M7,MMLU,electrical_engineering,12
+M7,MMLU,elementary_mathematics,12
+M7,MMLU,formal_logic,12
+M7,MMLU,global_facts,12
+M7,MMLU,high_school_biology,12
+M7,MMLU,high_school_chemistry,12
+M7,MMLU,high_school_computer_science,12
+M7,MMLU,high_school_european_history,12
+M7,MMLU,high_school_geography,12
+M7,MMLU,high_school_government_and_politics,12
+M7,MMLU,high_school_macroeconomics,12
+M7,MMLU,high_school_mathematics,12
+M7,MMLU,high_school_microeconomics,12
+M7,MMLU,high_school_physics,12
+M7,MMLU,high_school_psychology,12
+M7,MMLU,high_school_statistics,12
+M7,MMLU,high_school_us_history,12
+M7,MMLU,high_school_world_history,12
+M7,MMLU,human_aging,12
+M7,MMLU,human_sexuality,12
+M7,MMLU,international_law,12
+M7,MMLU,jurisprudence,12
+M7,MMLU,logical_fallacies,12
+M7,MMLU,machine_learning,12
+M7,MMLU,management,12
+M7,MMLU,marketing,12
+M7,MMLU,medical_genetics,12
+M7,MMLU,miscellaneous,12
+M7,MMLU,moral_disputes,12
+M7,MMLU,moral_scenarios,12
+M7,MMLU,nutrition,12
+M7,MMLU,philosophy,12
+M7,MMLU,prehistory,12
+M7,MMLU,professional_accounting,12
+M7,MMLU,professional_law,12
+M7,MMLU,professional_medicine,12
+M7,MMLU,professional_psychology,12
+M7,MMLU,public_relations,12
+M7,MMLU,security_studies,12
+M7,MMLU,sociology,12
+M7,MMLU,us_foreign_policy,12
+M7,MMLU,virology,12
+M7,MMLU,world_religions,12
+M7,MathVision_testmini,algebra,30
+M7,MathVision_testmini,analytic geometry,12
+M7,MathVision_testmini,arithmetic,24
+M7,MathVision_testmini,combinatorial geometry,30
+M7,MathVision_testmini,combinatorics,12
+M7,MathVision_testmini,counting,24
+M7,MathVision_testmini,descriptive geometry,21
+M7,MathVision_testmini,graph theory,18
+M7,MathVision_testmini,logic,15
+M7,MathVision_testmini,metric geometry - angle,21
+M7,MathVision_testmini,metric geometry - area,24
+M7,MathVision_testmini,metric geometry - length,27
+M7,MathVision_testmini,solid geometry,36
+M7,MathVision_testmini,statistics,24
+M7,MathVision_testmini,topology,30
+M7,MathVision_testmini,transformation geometry,27

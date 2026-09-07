@@ -1,0 +1,56 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/runs/M0-S1-1729/CHECKPOINT_MANIFEST.json": "6c6d81e58ac4ca423058c183c3e752f12822e585da487e1ca38a2d3c5d367944",
+    "/home/bjw-0/vlm-forge-heavy/runs/M0-S1-1729/result.json": "66b79c3693cd4a40f601c0dddac7c5ea256034b85c309e12f8cf561adcc694e0",
+    "/home/bjw-0/vlm-forge-heavy/runs/M1-S1-1729/CHECKPOINT_MANIFEST.json": "cfcca7c22f73826bc7f4c6a3a29e9f087795ea041fa729338c4432ef0bb4eafc",
+    "/home/bjw-0/vlm-forge-heavy/runs/M1-S1-1729/result.json": "8b742fedaf1458727d292da32c92fbdb7b1f326a789efd5a35944fa32241d13b",
+    "/home/bjw-0/vlm-forge-heavy/runs/M2-S1-1729/CHECKPOINT_MANIFEST.json": "781303ce2147ee059f21cfb4ee1118feeab695d8dc2346dabae9c0809a4cb006",
+    "/home/bjw-0/vlm-forge-heavy/runs/M2-S1-1729/result.json": "2aa7379c3fee14b42552def8a3f3ceb830f3641045d225d6cf6254b921fe9016",
+    "/home/bjw-0/vlm-forge-heavy/runs/M3-S1-1729/CHECKPOINT_MANIFEST.json": "d9c021166f16656031f924245a07a4148216713bd037b541abbba0a168c8bdba",
+    "/home/bjw-0/vlm-forge-heavy/runs/M3-S1-1729/result.json": "13fa47572f183c6b448630d6067e55015b583078041ca3e522c9e7fab719fdd1",
+    "artifacts/analysis/cp03_diagnostic.json": "e1ae10d0663d248db19a55ea6133bc8b79c2f5055f89e8254d6321b2720b380b"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "CP03_OPD_HEALTH",
+  "completed_phases": [
+    "M0",
+    "M1",
+    "M2_offline_sequence_KD",
+    "M3_strict_OPD"
+  ],
+  "critical_metrics_available": [
+    "M0_M3_diagnostics",
+    "strict_rollout_provenance",
+    "teacher_token_accounting",
+    "OPD_loss",
+    "peak_vram"
+  ],
+  "decision": "PASS",
+  "decision_reason": "M0, M1, accurately named offline sequence KD M2, and current-policy full-distribution M3 completed. M3 has token-aligned teacher scoring, a new recorded rollout policy hash at every optimizer step, finite losses, real CUDA execution, immutable raw artifacts, and no protected access. PASS concerns pipeline validity, not M3 superiority.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.02283191579111188,
+  "latest_training_checkpoints": [
+    "/home/bjw-0/vlm-forge-heavy/runs/M1-S1-1729/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/M2-S1-1729/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/M3-S1-1729/final_adapter"
+  ],
+  "next_actions": [
+    "Run bounded M4-M7, G0-G4, R0-R3, and reward-integrity development work"
+  ],
+  "next_checkpoint": "CP04_METHOD_READY",
+  "projected_remaining_gpu_hours": 35.0,
+  "projected_remaining_wall_hours": 52.0,
+  "protocol_id": "3c7f016ab39a0b50a1588798eadb52fa425ea3fbad66fb2cbaaf2dec1d1fb83a",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T15:05:10.328282+00:00",
+  "timestamp_start": "2026-09-07T15:05:10.328282+00:00",
+  "windows_free_gib": 75.958,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 832.278
+}

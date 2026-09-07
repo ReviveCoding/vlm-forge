@@ -1,0 +1,47 @@
+{
+  "answer_instruction": "Answer with only the final answer.",
+  "candidate": "M7",
+  "comparator": "M3",
+  "development_diagnostic": {
+    "M3_accuracy": 1.0,
+    "M7_accuracy": 1.0,
+    "not_confirmatory": true
+  },
+  "evidence_class": "DERIVED",
+  "gate_family": "G3_logistic",
+  "gate_limitations": {
+    "G3_threshold_0_5_selection_rate": 0.0,
+    "G4_selected_helpful_precision": 0.0,
+    "evaluation_helpful": 1,
+    "fit_helpful": 1,
+    "policy_freeze_G3_AUROC": 0.9627118644067796,
+    "policy_freeze_G3_PR_AUC": 0.8625
+  },
+  "gate_selection_rate": 0.25,
+  "gate_threshold": 0.002525307441341375,
+  "gate_threshold_policy": "top_policy_freeze_quartile",
+  "known_negative_results": [
+    "Initial M4-M7 development generations clipped at the token limit and scored 0/8.",
+    "Gate targets contain only one HELPFUL row in each disjoint 32-row split.",
+    "G3 selected no rows at its default 0.5 threshold; top-quartile selection is used.",
+    "G4 selected one non-helpful row despite high rank AUROC.",
+    "The naive reward scorer preferred every hacked response pair.",
+    "The bounded M3 and M7 development diagnostics tie and cannot establish efficacy.",
+    "Inline retention weight 1.0 produced a 6.75 replay loss and was not selected."
+  ],
+  "purpose": "pre_freeze_development_selection",
+  "retention_execution": "auxiliary_loss_inside_each_OPD_optimizer_step",
+  "retention_method": "R1_text_replay",
+  "retention_scope": "eight_example_development_proxy_not_MMLU_or_ARC",
+  "retention_weight": 0.1,
+  "reward_scope": "development_scorer_integrity_not_model_performance",
+  "rollout_refresh_optimizer_steps": 1,
+  "teacher_budget": {
+    "M3_calls": 4,
+    "M3_tokens": 8,
+    "M7_source_M6_calls": 4,
+    "M7_source_M6_tokens": 9,
+    "confirmatory_matching_required": true,
+    "development_budget_matched": false
+  }
+}

@@ -1,0 +1,22 @@
+Archive VLM-Forge 3.1 as an immutable negative-but-valid baseline and begin the VLM-Forge 3.2 follow-up.
+
+Read, in order:
+1. AGENTS.md
+2. reports/final/VLM_FORGE_TECHNICAL_REPORT.md
+3. reports/final/CLAIM_LEDGER.md
+4. artifacts/checkpoints/CP09_RELEASE_DONE_attempt_01/checkpoint.json
+5. VLMFORGE_CODEX_MASTER_V3_2.md
+
+First audit the current Git worktree for credentials, large/ignored assets, restricted data, and V3.1 scientific completeness. Do not modify V3.1 scientific results merely to make the worktree clean.
+
+Create a safe local archival V3.1 snapshot and local tag `vlm-forge-v3.1.0` only after verifying the staged set contains no credentials, restricted raw data, or heavyweight model/data artifacts. Do not push anything remotely.
+
+Then create and switch to `v3.2-followup`, create a new V3.2 protocol identity and separate V3.2 checkpoint/evidence namespaces, and execute VLMFORGE_CODEX_MASTER_V3_2.md as the authoritative V3.2 specification.
+
+The first hard gate is V32-CP01 EVAL_CONTRACT_VALID. Do not begin new V3.2 model training until MMLU/ARC multiple-choice evaluation is validated without the V3.1 free-form parser failure.
+
+The second hard gate is V32-CP04 UTILITY_GATE_VALID. Do not full-run M13 until gradient-utility targets and their one-step validation are scientifically defensible.
+
+Use the reviewed WSL GPU wrapper for all heavy CUDA phases and never silently fall back to CPU.
+
+Preserve V3.1 as immutable historical evidence and continue through V32-CP09 unless a genuine external blocker requires user action.

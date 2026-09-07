@@ -1,0 +1,51 @@
+{
+  "current_phase": null,
+  "phases": {
+    "CP00": {
+      "name": "environment",
+      "status": "PASS"
+    },
+    "CP01": {
+      "name": "backend",
+      "status": "PASS"
+    },
+    "CP02": {
+      "name": "data",
+      "status": "PASS"
+    },
+    "CP03": {
+      "name": "opd_health",
+      "status": "PASS"
+    },
+    "CP04": {
+      "name": "method",
+      "status": "PASS"
+    },
+    "CP05": {
+      "name": "freeze",
+      "status": "PASS"
+    },
+    "CP06": {
+      "name": "confirmatory",
+      "status": "PASS"
+    },
+    "CP07": {
+      "name": "protected",
+      "status": "PASS"
+    },
+    "CP08": {
+      "name": "analysis",
+      "status": "PASS"
+    },
+    "CP09": {
+      "name": "release",
+      "status": "PASS"
+    }
+  },
+  "project": "VLM-Forge 3.1",
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "schema_version": 1,
+  "started_at": "2026-09-07T07:43:14.207475+00:00",
+  "status": "COMPLETE_RETAIN_BASELINE",
+  "updated_at": "2026-09-07T18:34:26.952982+00:00"
+}

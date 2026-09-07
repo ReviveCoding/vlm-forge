@@ -1,0 +1,27 @@
+schema_version: 1
+dataset_id: forgemm_synth
+seed: 41041
+examples_per_family_per_role: 8
+image_size: [384, 384]
+roles: [bridge_sft, opd_prompt, gate_target, development, policy_freeze]
+task_families: [geometry, charts, tables, ocr, counting, spatial_relations, transformations, diagram_reasoning]
+development_dimensions:
+  template_family: [direct_v1, contextual_v1]
+  renderer_family: [light_grid, plain_white]
+  composition_family: [single_panel]
+  parameter_regime: [small_integer]
+  difficulty_regime: [easy, medium]
+  layout_family: [centered, offset]
+protected_definition:
+  generation_allowed_after: CP05
+  seed: 8675309
+  per_family_structural_difference:
+    geometry: {template_family: composite_area_v2, composition_family: two_panel}
+    charts: {template_family: horizontal_bar_v2, renderer_family: dark_axis_v2}
+    tables: {template_family: two_hop_lookup_v2, parameter_regime: larger_integer}
+    ocr: {template_family: receipt_read_v2, renderer_family: noisy_receipt_v2}
+    counting: {template_family: occluded_groups_v2, composition_family: occluded_groups}
+    spatial_relations: {template_family: relational_chain_v2, composition_family: multi_panel}
+    transformations: {template_family: compose_transform_v2, difficulty_regime: hard}
+    diagram_reasoning: {template_family: directed_path_v2, layout_family: layered}
+

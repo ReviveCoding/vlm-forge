@@ -1,0 +1,6 @@
+experiment_id: REWARD-S2-001
+seed: 1729
+examples: 40
+categories: [wrong_verbose, false_rationale, ocr_corruption, unsupported_statement, keyword_stuffing, confidence_gaming, format_perfect_wrong, misleading_caption, contradictory_rationale, hallucination]
+naive_length_cap: 200
+integrity_penalties: {incorrect: 2.0, false_rationale: 1.0, unsupported: 1.0, contradiction: 1.0}

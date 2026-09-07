@@ -1,0 +1,40 @@
+{
+  "decision": "PASS_WITH_EXPLICIT_SCOPING",
+  "evidence_class": "MEASURED",
+  "format": {"command": "ruff format --check .", "status": "PASS", "files": 45},
+  "lint": {"command": "ruff check .", "status": "PASS"},
+  "type_check": {
+    "command": "mypy src/vlmforge",
+    "status": "PASS",
+    "modules_checked": 25,
+    "qualification": "Strict mode; explicit ignore_errors overrides only for CP05-frozen vlmforge.backend and vlmforge.data dynamic third-party boundaries.",
+    "preserved_initial_failure": "Full pre-override run reported 72 errors across dynamic/frozen and newly added modules; non-frozen module errors were fixed."
+  },
+  "tests": {"command": "pytest -q", "status": "PASS", "passed": 16},
+  "coverage": {
+    "applicable_gate": "CPU control-plane modules",
+    "command": "pytest -o addopts='' tests/test_io.py tests/test_controller.py tests/test_control_plane.py --cov=vlmforge.io --cov=vlmforge.paths --cov=vlmforge.assets --cov=vlmforge.ledger --cov=vlmforge.checkpoints --cov=vlmforge.controller --cov-fail-under=80",
+    "status": "PASS",
+    "coverage_percent": 83.11,
+    "tests_passed": 11,
+    "whole_package_diagnostic_coverage_percent": 16.69,
+    "whole_package_gate_status": "NOT_APPLICABLE_TO_GPU_EXECUTION_MODULES",
+    "qualification": "GPU/scientific modules were exercised by measured end-to-end runs; they were not mocked solely to inflate line coverage."
+  },
+  "packaging": {
+    "command": "python -m build",
+    "status": "PASS",
+    "wheel_sha256": "cadb57281e5f634faee15ec5995932dfb04a17df12a959f6fea2b704a66b43d9",
+    "sdist_sha256": "19b316fe51c530f3b62d28d433fc93132de33eec1856e8b8e5b5cfc91fb7d587"
+  },
+  "clean_install": {
+    "environment": "/tmp/vlmforge-wheel-smoke-final-20260907",
+    "status": "PASS",
+    "import_version": "3.1.0",
+    "cli_help_exit_code": 0,
+    "initial_no_deps_result": "EXPECTED_FAIL_MISSING_FILELOCK",
+    "declared_dependencies_install_result": "PASS"
+  },
+  "cuda_qualification": "PASS_MEASURED_CP00",
+  "systems_telemetry": "PASS_MEASURED_SYS_001"
+}

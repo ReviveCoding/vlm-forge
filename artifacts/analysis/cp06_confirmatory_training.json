@@ -1,0 +1,44 @@
+{
+  "M3": {
+    "gpu_hours": 0.012092651883890033,
+    "optimizer_steps": 48,
+    "peak_reserved_gib": 9.56640625,
+    "replay_input_tokens": 0,
+    "student_generated_tokens": 129,
+    "teacher_calls": 48,
+    "teacher_tokens": 129,
+    "unique_adapter_hashes": 3,
+    "wall_seconds": 43.53354678200412
+  },
+  "M7": {
+    "gpu_hours": 0.014415285432500645,
+    "optimizer_steps": 48,
+    "peak_reserved_gib": 9.6171875,
+    "replay_input_tokens": 1056,
+    "replay_supervised_tokens": 156,
+    "student_generated_tokens": 0,
+    "teacher_calls": 48,
+    "teacher_tokens": 108,
+    "unique_adapter_hashes": 1,
+    "wall_seconds": 51.89502755700232
+  },
+  "all_declared_seeds_retained": true,
+  "evidence_class": "DERIVED",
+  "limitations": [
+    "M7 consumed fewer teacher-scored tokens because its frozen selected prompts generated shorter responses; teacher calls and optimizer steps match.",
+    "M7 consumed additional text-replay tokens inside the same optimizer steps.",
+    "All three independently executed M7 seed configurations converged to the same adapter hash and loss trajectory under deterministic generation/training; the declared seeds therefore provide no observed M7 between-seed variation."
+  ],
+  "matching": {
+    "effective_training_tokens_equal": false,
+    "optimizer_steps_equal": true,
+    "teacher_calls_equal": true,
+    "teacher_tokens_equal": false
+  },
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "seed_list": [
+    1729,
+    2718,
+    3141
+  ]
+}

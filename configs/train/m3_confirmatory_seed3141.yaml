@@ -1,0 +1,38 @@
+experiment_id: CONF-M3-S4-3141
+method: M3_strict_OPD
+seed: 3141
+dataset_role: policy_freeze
+candidate_examples: 64
+max_examples: 16
+example_ids:
+  - forgemm-development-policy_freeze-charts-0006
+  - forgemm-development-policy_freeze-counting-0002
+  - forgemm-development-policy_freeze-spatial_relations-0004
+  - forgemm-development-policy_freeze-transformations-0005
+  - forgemm-development-policy_freeze-counting-0003
+  - forgemm-development-policy_freeze-tables-0005
+  - forgemm-development-policy_freeze-counting-0007
+  - forgemm-development-policy_freeze-tables-0000
+  - forgemm-development-policy_freeze-counting-0004
+  - forgemm-development-policy_freeze-diagram_reasoning-0005
+  - forgemm-development-policy_freeze-ocr-0000
+  - forgemm-development-policy_freeze-diagram_reasoning-0000
+  - forgemm-development-policy_freeze-diagram_reasoning-0006
+  - forgemm-development-policy_freeze-ocr-0005
+  - forgemm-development-policy_freeze-ocr-0002
+  - forgemm-development-policy_freeze-charts-0002
+selection_policy: sha256_seeded_uniform_without_replacement
+max_steps: 16
+gradient_accumulation_steps: 1
+learning_rate: 0.0001
+max_completion_length: 8
+image_max_pixels: 50176
+teacher_quantization: nf4
+beta: 0.5
+temperature: 1.0
+rollout_refresh_optimizer_steps: 1
+checkpoint_steps: 8
+use_vllm: false
+initial_adapter_run_id: M1-S1-1729-R2
+answer_instruction: " Answer with only the final answer."
+diagnostic_answer_instruction: " Answer with only the final answer."

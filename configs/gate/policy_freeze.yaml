@@ -1,0 +1,10 @@
+experiment_id: GATE-FREEZE-S3-1729
+seed: 1729
+fit_role: gate_target
+evaluation_role: policy_freeze
+examples_per_role: 64
+initial_adapter_run_id: M1-S1-1729-R2
+image_max_pixels: 50176
+max_new_tokens: 8
+answer_instruction: " Answer with only the final answer."
+threshold: 0.5

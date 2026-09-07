@@ -1,0 +1,28 @@
+{
+  "config_hash": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06",
+  "downstream_quality_consulted": false,
+  "framework_versions": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.16.1",
+    "trl": "1.12.0"
+  },
+  "lock_identity": "0b2b9520f71d386982a98e5707e6068fe258780078684eb1545b332f35c3dbf8",
+  "processor_tokenizer_identity": {
+    "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+    "eos_token_id": 151645,
+    "length": 151669,
+    "pad_token_id": 151643,
+    "vocab_size": 151643,
+    "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+  },
+  "qualification_hash": "7f71c9d7b64698c8e6f8f1d111d82c5571ec9183a6445422626df4a36a50e3dc",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "selection_basis": "engineering_feasibility_only",
+  "status": "LOCKED",
+  "student_manifest_hash": "7ea671c50b809fcb57bf26b6c2dfd19043f4ded3952a44dd583f51017ede5471",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "student_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "teacher_manifest_hash": "c7735dfe6a3aeca44cd8aae0bb7de6ad98d9660e132fe37f70d11b2a3c8128b1",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "teacher_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+}

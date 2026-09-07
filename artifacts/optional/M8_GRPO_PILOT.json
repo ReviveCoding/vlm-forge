@@ -1,0 +1,25 @@
+{
+  "claim_scope": "Tier-2 engineering pilot only; the closed Tier-1 decision and protected evidence are unchanged",
+  "decision": "NEGATIVE_ZERO_REWARD_VARIANCE",
+  "evidence_class": "MEASURED",
+  "experiment_id": "M8-GRPO-S0-1729",
+  "heavy_checkpoint_manifest": "/home/bjw-0/vlm-forge-heavy/runs/M8-GRPO-S0-1729/CHECKPOINT_MANIFEST.json",
+  "heavy_checkpoint_manifest_sha256": "1ece2b763315f27938c9ccac0d8646e338c70928a022ecc63de960cbec5759ef",
+  "heavy_result": "/home/bjw-0/vlm-forge-heavy/runs/M8-GRPO-S0-1729/result.json",
+  "heavy_result_sha256": "78f5616fc8789fe211f1bce450a5bf1bc3df74f6b3c567a56e47c72a668efa7e",
+  "optional_protocol_id": "0668baf3f68795c94e6d06c59b9022d331527567e9391ef68025d06cbe59b2f7",
+  "parameter_update_observed": false,
+  "parent_tier1_protocol": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "peak_reserved_bytes": 4334813184,
+  "protected_data_used": false,
+  "reward_mean": 1.0,
+  "reward_standard_deviation": 0.0,
+  "rollouts": 2,
+  "steps": 1,
+  "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T143215-60573.csv",
+  "telemetry_sha256": "1207dfe61dc93fd6c023b58e8cd44064c6b1bdfd246f130670d997be26420a70",
+  "tier1_evidence_modified": false,
+  "trainer_gpu_hours": 0.0007269340372234485,
+  "wrapper_wall_seconds": 15
+}
+

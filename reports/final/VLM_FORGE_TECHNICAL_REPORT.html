@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VLM-Forge 3.1 Technical Report</title>
+  <style>
+    body { font: 16px/1.55 system-ui, sans-serif; max-width: 920px; margin: 2rem auto; padding: 0 1rem; color: #172033; }
+    h1, h2 { color: #102a43; } table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #bcccdc; padding: .5rem; text-align: left; }
+    .decision { padding: 1rem; background: #fff3cd; border-left: 5px solid #d39e00; }
+    img { max-width: 100%; } code { background: #eef2f7; padding: .1rem .25rem; }
+  </style>
+</head>
+<body>
+  <h1>VLM-Forge 3.1 technical report</h1>
+  <p class="decision"><strong>Tier-1 decision: RETAIN_BASELINE.</strong> M7 − M3 = −0.0078125 accuracy; 95% hierarchical paired-bootstrap CI [−0.03125, +0.01302].</p>
+  <h2>Study</h2>
+  <p>This single-GPU study compared uniform strict on-policy distillation (M3) with learned deployable reliability-gated OPD plus inline text replay (M7). The locked backend was a Qwen3-VL 2B student and 4B teacher. Every optimizer step used a recorded current-policy rollout.</p>
+  <h2>Primary results</h2>
+  <table><thead><tr><th>Method</th><th>MathVision</th><th>Fresh ForgeMM</th><th>Primary</th></tr></thead>
+  <tbody><tr><td>M3</td><td>0.02344</td><td>0.43750</td><td>0.23047</td></tr>
+  <tr><td>M7</td><td>0.02344</td><td>0.42188</td><td>0.22266</td></tr></tbody></table>
+  <p>Seed effects were +0.01172, −0.00781, and −0.02734. All M7 seeds produced the same adapter and score vector, so observed M7 between-seed variation is zero.</p>
+  <img src="../figures/primary_results.png" alt="Primary results">
+  <h2>Compute and guardrails</h2>
+  <p>M3 and M7 each made 48 teacher calls and 48 optimizer updates. M7 used 108 teacher tokens versus 129 for M3, but added 1,056 replay input tokens and used more training GPU time (0.01442 versus 0.01209 hours). M7 met the small-subset reward, robustness, and grounding margins. MMLU and ARC were both 0 for both methods because the frozen exact parser did not accept predominantly verbose outputs; capability retention is therefore unsupported.</p>
+  <img src="../figures/robustness_grounding.png" alt="Robustness and grounding results">
+  <h2>Integrity</h2>
+  <p>CP05 sealed models, data identities, prompts, parser, gate, thresholds, seeds, endpoints, and statistics before protected generation. Protected predictions were atomically finalized and hashed. A v1 analysis join failed on duplicate MMLU source rows; v2 retained both occurrences and changed no prediction or score. Formal interval output is marked RESCORED.</p>
+  <h2>Conclusion and limitations</h2>
+  <p>M7 did not improve quality and is not promoted. The experiment is compute-bounded, synthetic-heavy, uses known-exposure public subsets, has sparse gate targets and degenerate M7 seed behavior, and does not establish general capability retention. No state-of-the-art, deployment, Apple-affiliation, or production claim is made.</p>
+  <p>For complete methods, related work, failure analysis, provenance, and future work, read <a href="VLM_FORGE_TECHNICAL_REPORT.md">the Markdown report</a>, <a href="CLAIM_LEDGER.md">claim ledger</a>, and <a href="REPRODUCIBILITY.md">reproducibility guide</a>.</p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+experiment_id: PROTECTED-001
+seed: 20260907
+model_methods: [M3, M7]
+training_seeds: [1729, 2718, 3141]
+generation:
+  do_sample: false
+  max_new_tokens: 16
+  image_max_pixels: 50176
+  answer_instruction: " Answer with only the final answer."
+datasets:
+  MathVision_testmini:
+    path: /home/bjw-0/vlm-forge-heavy/datasets/MathVision-2837ddb/data/testmini-00000-of-00001-f8ff70fcb2f29b1d.parquet
+    revision: 2837ddb3f13abaf6b3997c12d80753e5470bd46a
+    sha256: 303b551466029f694b201ed61d9115bc9cff370006e8908cbe85c0495e79e76d
+    selection_count: 128
+    selection_rule: sha256_seeded_lowest
+    excluded_ids: ["4"]
+  ForgeMM_structural_holdout:
+    path: /home/bjw-0/vlm-forge-heavy/data/forgemm/protected
+    selection_count: 64
+    selection_rule: all_rows
+  MMLU:
+    path: /home/bjw-0/vlm-forge-heavy/datasets/mmlu-c30699e/all/test-00000-of-00001.parquet
+    revision: c30699e8356da336a370243923dbaf21066bb9fe
+    sha256: 74a41822ce7d3def56e1682f958469c04642a5336a5ce912fa375fdb90fb25d7
+    selection_count_per_subject: 4
+    selection_rule: per_subject_sha256_seeded_lowest
+    excluded_question_sha256: [77ac9a83a7b16e1da1c09ef734359d983c9a86c252cebee4f549602c480d7803]
+  ARC_Challenge:
+    path: /home/bjw-0/vlm-forge-heavy/datasets/ai2_arc-210d026/ARC-Challenge/test-00000-of-00001.parquet
+    revision: 210d026faf9955653af8916fad021475a3f00453
+    sha256: 62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9
+    selection_count: 256
+    selection_rule: sha256_seeded_lowest
+    excluded_ids: [Mercury_7175875]
+raw_output_policy: immutable_per_run_then_hash_before_summary

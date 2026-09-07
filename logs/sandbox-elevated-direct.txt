@@ -1,0 +1,1 @@
+windows sandbox failed: runner failed during SpawnChild: CreateProcessAsUserW failed: 2 (The system cannot find the file specified.) | cwd=C:\Users\bjw-0\Downloads\vlm-forge | cmd=windows C:\WINDOWS\System32\cmd.exe /d /c "echo CODEX_SANDBOX_SPAWN_OK" | env_u16_len=7226 | si_flags=256 | creation_flags=525312 (Windows error 2)

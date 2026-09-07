@@ -1,0 +1,20 @@
+schema_version: 1
+default: deny
+allowed:
+  - path_glob: src/**
+    basis: project-authored Apache-2.0 source
+  - path_glob: configs/**
+    basis: project-authored configuration
+  - path_glob: research/**
+    basis: project-authored protocol and source-linked summaries
+  - path_glob: reports/**
+    basis: aggregate evidence after claim audit
+  - path_glob: artifacts/checkpoints/**
+    basis: compact project metadata without restricted weights/data
+denied:
+  - "**/model*.safetensors"
+  - "**/adapter_model*.safetensors"
+  - "**/raw/**"
+  - "**/*token*"
+  - "**/*credential*"
+

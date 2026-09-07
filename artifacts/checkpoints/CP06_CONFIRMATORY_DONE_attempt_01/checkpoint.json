@@ -1,0 +1,68 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-1729/CHECKPOINT_MANIFEST.json": "e588cc349f9eb3eb4540fcee17c9e2b5ed27eb6735f1dcaaaf65d7e201de7f13",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-1729/result.json": "c1c60d39b4af2d0c72dd9a5840948f0be836a2507c1342a95cabfb32ef9e9a13",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-1729/rollouts.jsonl": "07a244db9284124850486092396d4d3af46c84fbac4210461548449c3b571fb3",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-2718/CHECKPOINT_MANIFEST.json": "2f6ae11577fdf4b9acd80579c390b977a02739257f984f20027195ae587b3ae2",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-2718/result.json": "ebeae70efbb4d487e884827aa36408f5acfcd248962b2162fb84bf93c4234699",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-2718/rollouts.jsonl": "683fa0f716052a823b8bad9923eff99f4061cf435477316ffa9e828766d3bcac",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-3141/CHECKPOINT_MANIFEST.json": "d8a78ab6cc417d23ec605c29709cdbed0b0505d844b178b3a6df77bce1fa2fe2",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-3141/result.json": "99e4f1f01c027e803e69eaf74be116650f42618155e74b9253d86d8492867579",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-3141/rollouts.jsonl": "fd11fa10792cd9b5e748fd27e1c4534078a98169a6dff4b75ab3fe846ee1e0d0",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-1729/CHECKPOINT_MANIFEST.json": "761c044215ef8c3d5fe6b2719d640d054f07c66bd3f9f0da173ffe223398272d",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-1729/result.json": "63307a7d6618ea523ec02487d439f1c5ef34f5e2be7d397fa8e417f289652257",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-1729/rollouts.jsonl": "ff939290f7ebf77f03d720b037ce564c2a04cf0f3574674794429a9acafa80b2",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-2718/CHECKPOINT_MANIFEST.json": "bad8b349ab22f10358ac7cd58270f8ce5a524364f248959cfffad99670f4a340",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-2718/result.json": "1021b7c8a8f9089dc868f384bc2c94a60dc835118d6c58ea25e9ff929a6d2cd1",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-2718/rollouts.jsonl": "acc8df2da1a9fdc38c0950d0ab11deaf13ae3e6fad304726592f8a244609b19b",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-3141/CHECKPOINT_MANIFEST.json": "6130e42ba23a24586834ee90ddf447092e2aff0152829a7c9811ac861c2981b9",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-3141/result.json": "7ec3a32ad0182ea2adb2da9e5688513f36bc91f7693b4a4767f53f3d2a304a32",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-3141/rollouts.jsonl": "d37fc9d7110cff196de3e66abe0f01c71d2a95e3334686768a9e0ed3e45ac6f0",
+    "artifacts/analysis/cp06_confirmatory_training.json": "2e601cbae3f3ee65c36bbeb5e6fd4bd8e1a06da4f047cf593ca28d2a10e45862",
+    "artifacts/frozen/FREEZE_MANIFEST.json": "424f9438e806a98a497e428e709b317231b4fcb4fd14e41f89ed0dde7f5ee482"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "CP06_CONFIRMATORY_DONE",
+  "completed_phases": [
+    "M3_three_seed_confirmation",
+    "M7_three_seed_confirmation",
+    "budget_audit"
+  ],
+  "critical_metrics_available": [
+    "six_complete_training_runs",
+    "strict_rollout_provenance",
+    "budget_accounting",
+    "adapter_hashes"
+  ],
+  "decision": "PASS",
+  "decision_reason": "All six frozen M3/M7 confirmatory runs completed with current-policy rollout provenance, finite losses, complete manifests, and no seed omission. Optimizer steps and teacher calls match, but teacher-token and replay-token budgets differ and limit the strength of the eventual comparative claim.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.13114356481278064,
+  "latest_training_checkpoints": [
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-1729/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-2718/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M3-S4-3141/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-1729/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-2718/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/CONF-M7-S4-3141/final_adapter"
+  ],
+  "next_actions": [
+    "Generate fresh structural ForgeMM and run the immutable protected evaluation"
+  ],
+  "next_checkpoint": "CP07_PROTECTED_DONE",
+  "projected_remaining_gpu_hours": 4.0,
+  "projected_remaining_wall_hours": 10.0,
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T16:38:07.187353+00:00",
+  "timestamp_start": "2026-09-07T16:38:07.187353+00:00",
+  "windows_free_gib": 79.316,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 819.826
+}

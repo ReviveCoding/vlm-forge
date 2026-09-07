@@ -1,0 +1,95 @@
+{
+  "adapter_hashes": {
+    "README.md": "8cbef28f616a601964c94bd444dea3bd48a08c2b1f9acd1aaecdba135e7c42e7",
+    "adapter_config.json": "e112de94a3a7326c17d97202365c7d154d5a93ef4dc9ea61eb227c16c6f57a97",
+    "adapter_model.safetensors": "4aad9435af948fdbbd6c0b59d9f1223e6adc085b4ba59bdbe522f963e4312427"
+  },
+  "adapter_reload_generation_equal": true,
+  "adapter_saved": true,
+  "all_finite": true,
+  "backward": true,
+  "candidate_id": "qwen3_vl_same_head_family",
+  "chat_template_correct": true,
+  "config_hash": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06",
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+  "distillation_divergence": "JSD_beta_0.5",
+  "distillation_loss": 2.1028810692769184e-08,
+  "downstream_quality_consulted": false,
+  "elapsed_seconds": 17.377575,
+  "evidence_class": "MEASURED",
+  "forward": true,
+  "gradient_norm": 7.614015089529858e-07,
+  "lora_injection": true,
+  "optimizer_step": true,
+  "parameter_update_norm": 1.6624477439108887e-06,
+  "peak_allocated_bytes": 7651466240,
+  "peak_reserved_bytes": 7709130752,
+  "processor_correct": true,
+  "scientific_backend": "transformers_trl_peft",
+  "student": {
+    "dtype": "bfloat16",
+    "expected_output_vocab_size": 151936,
+    "local_path": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-2B-Instruct-89644892",
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "peft": {
+      "alpha": 16,
+      "dropout": 0.0,
+      "method": "LoRA",
+      "r": 8,
+      "targets": [
+        "q_proj",
+        "v_proj"
+      ]
+    },
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203"
+  },
+  "student_completion_token_ids": [
+    [
+      22,
+      151645
+    ]
+  ],
+  "student_generation_deterministic": true,
+  "student_output": [
+    "7"
+  ],
+  "student_snapshot_hash": "259f27e95b5034972f4cf65258745bf6fd28f7df06b63af9daccf18f47d24186",
+  "student_tokenizer": {
+    "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+    "eos_token_id": 151645,
+    "length": 151669,
+    "pad_token_id": 151643,
+    "vocab_size": 151643,
+    "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+  },
+  "teacher": {
+    "expected_output_vocab_size": 151936,
+    "local_path": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-4B-Instruct-ebb281ec",
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "quantization": {
+      "bits": 4,
+      "compute_dtype": "bfloat16",
+      "type": "nf4"
+    },
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  "teacher_scoring": true,
+  "teacher_snapshot_hash": "0cf77b6ef4825c00ec60a3e16d7c3933d2dacecee33272503a000456ce1e322b",
+  "teacher_tokenizer": {
+    "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+    "eos_token_id": 151645,
+    "length": 151669,
+    "pad_token_id": 151643,
+    "vocab_size": 151643,
+    "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+  },
+  "timestamp_end": "2026-09-07T14:50:10.615467+00:00",
+  "timestamp_start": "2026-09-07T14:49:53.237892+00:00",
+  "token_state_alignment": true,
+  "torch": "2.14.0+cu130",
+  "trainable_parameters": 1605632,
+  "transformers": "5.16.1",
+  "trl": "1.12.0",
+  "vocab_compatible": true
+}

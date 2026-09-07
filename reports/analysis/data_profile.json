@@ -1,0 +1,74 @@
+{
+  "answer_length_chars": {
+    "25%": 1.0,
+    "50%": 2.0,
+    "75%": 5.25,
+    "count": 320.0,
+    "max": 12.0,
+    "mean": 3.559375,
+    "min": 1.0,
+    "std": 3.5192582018851715
+  },
+  "answer_types": {
+    "integer": 160,
+    "label": 120,
+    "string": 40
+  },
+  "exposure_classes": {
+    "E0": 320
+  },
+  "image_height": {
+    "384": 320
+  },
+  "image_width": {
+    "384": 320
+  },
+  "missing": {
+    "answer": 0,
+    "answer_type": 0,
+    "base_exposure_class": 0,
+    "choices": 320,
+    "dataset": 0,
+    "difficulty": 0,
+    "example_id": 0,
+    "generator_family": 0,
+    "image_path": 0,
+    "image_sha256": 0,
+    "license_id": 0,
+    "metadata": 0,
+    "question": 0,
+    "question_sha256": 0,
+    "seed": 0,
+    "source_revision": 0,
+    "split_role": 0,
+    "task_family": 0
+  },
+  "question_length_words": {
+    "25%": 6.0,
+    "50%": 7.5,
+    "75%": 8.25,
+    "count": 320.0,
+    "max": 12.0,
+    "mean": 7.5,
+    "min": 4.0,
+    "std": 2.2395700438234174
+  },
+  "roles": {
+    "bridge_sft": 64,
+    "development": 64,
+    "gate_target": 64,
+    "opd_prompt": 64,
+    "policy_freeze": 64
+  },
+  "rows": 320,
+  "task_families": {
+    "charts": 40,
+    "counting": 40,
+    "diagram_reasoning": 40,
+    "geometry": 40,
+    "ocr": 40,
+    "spatial_relations": 40,
+    "tables": 40,
+    "transformations": 40
+  }
+}

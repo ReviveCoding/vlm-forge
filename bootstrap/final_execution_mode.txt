@@ -1,0 +1,13 @@
+timestamp=2026-09-07T02:10:32-04:00
+repo=/mnt/c/Users/bjw-0/Downloads/vlm-forge
+heavy_root=/home/bjw-0/vlm-forge-heavy
+codex=codex-cli 0.153.4
+control_sandbox=workspace-write/bubblewrap
+control_process=PASS
+control_repo_write=PASS
+control_heavy_write=PASS
+control_network=PASS
+control_gpu=EXPECTED_BLOCKED_WSL_DXG
+gpu_execution=AUTOREVIEW_ESCALATION
+gpu_wrapper=/mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-gpu-run.sh
+host_gpu=NVIDIA GeForce RTX 4090 Laptop GPU

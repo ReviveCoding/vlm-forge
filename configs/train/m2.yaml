@@ -1,0 +1,14 @@
+experiment_id: M2-S1-1729
+method: M2_offline_sequence_KD
+seed: 1729
+dataset_role: opd_prompt
+max_examples: 8
+max_steps: 2
+gradient_accumulation_steps: 2
+learning_rate: 0.0001
+max_new_tokens: 12
+max_length: 512
+image_max_pixels: 50176
+teacher_quantization: nf4
+checkpoint_steps: 1
+

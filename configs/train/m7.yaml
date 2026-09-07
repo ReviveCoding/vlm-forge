@@ -1,0 +1,9 @@
+experiment_id: M7-S2-1729
+method: M7_learned_gate_plus_retention
+seed: 1729
+source_opd_run_id: M6-S2-1729
+retention_run_id: RET-ABL-S2-001
+required_retention: R2_KL_anchor
+max_examples: 8
+max_new_tokens: 12
+image_max_pixels: 50176

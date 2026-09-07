@@ -1,0 +1,60 @@
+schema_version: 1
+models:
+  - model_id: Qwen/Qwen2-VL-2B-Instruct
+    role: candidate_student
+    official_source: https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct
+    revision: 895c3a49bc3fa70a340399125c650a463535e71c
+    license: Apache-2.0
+    license_state: VERIFIED_ALLOWED
+    derivative_permission: true
+    redistribution_permission: true
+    status: REJECTED_ENGINEERING
+    notes: Output head has 151936 logits while the paired 7B teacher has 152064; invalid for native full-distribution OPD.
+  - model_id: Qwen/Qwen2-VL-7B-Instruct
+    role: candidate_teacher
+    official_source: https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct
+    revision: eed13092ef92e448dd6875b2a00151bd3f7db0ac
+    license: Apache-2.0
+    license_state: VERIFIED_ALLOWED
+    derivative_permission: true
+    redistribution_permission: true
+    status: REJECTED_ENGINEERING
+    notes: Output head has 152064 logits while the paired 2B student has 151936; invalid for native full-distribution OPD.
+  - model_id: Qwen/Qwen3-VL-2B-Instruct
+    role: candidate_student
+    official_source: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct
+    revision: 89644892e4d85e24eaac8bacfd4f463576704203
+    license: Apache-2.0
+    license_state: VERIFIED_ALLOWED
+    derivative_permission: true
+    redistribution_permission: true
+    status: SCIENTIFIC_PRIMARY_LOCKED
+    notes: Model-card license and code license independently verified; output head is 151936.
+  - model_id: Qwen/Qwen3-VL-4B-Instruct
+    role: candidate_teacher
+    official_source: https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
+    revision: ebb281ec70b05090aa6165b016eac8ec08e71b17
+    license: Apache-2.0
+    license_state: VERIFIED_ALLOWED
+    derivative_permission: true
+    redistribution_permission: true
+    status: SCIENTIFIC_PRIMARY_LOCKED
+    notes: Model-card license and code license independently verified; output head is 151936.
+  - model_id: apple/FastVLM-0.5B
+    role: optional_transfer_student
+    official_source: https://github.com/apple/ml-fastVLM
+    revision: PENDING_TIER2
+    license: Apple Machine Learning Research Model License Agreement
+    license_state: VERIFIED_RESEARCH_ONLY
+    derivative_permission: research_only
+    redistribution_permission: conditional_research_only
+    status: OPTIONAL_TIER2
+  - model_id: apple/FastVLM-1.5B
+    role: optional_transfer_teacher
+    official_source: https://github.com/apple/ml-fastVLM
+    revision: PENDING_TIER2
+    license: Apple Machine Learning Research Model License Agreement
+    license_state: VERIFIED_RESEARCH_ONLY
+    derivative_permission: research_only
+    redistribution_permission: conditional_research_only
+    status: OPTIONAL_TIER2

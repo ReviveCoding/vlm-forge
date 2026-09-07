@@ -1,0 +1,20 @@
+experiment_id: M8-GRPO-S0-1729
+tier: 2
+method: M8_bounded_GRPO_from_M1
+seed: 1729
+dataset_role: development
+max_examples: 2
+max_steps: 1
+per_device_train_batch_size: 2
+num_generations: 2
+learning_rate: 0.00001
+max_completion_length: 8
+image_max_pixels: 50176
+beta: 0.0
+temperature: 1.0
+top_p: 0.95
+initial_adapter_run_id: M1-S1-1729-R2
+reward: exact_machine_verifiable_correctness
+protected_data_used: false
+tier1_protocol_closed: true
+

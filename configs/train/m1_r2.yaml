@@ -1,0 +1,13 @@
+experiment_id: M1-S1-1729-R2
+method: M1
+seed: 1729
+dataset_role: bridge_sft
+max_examples: 16
+max_steps: 4
+gradient_accumulation_steps: 2
+learning_rate: 0.0002
+max_length: 512
+image_max_pixels: 50176
+lora: {r: 8, alpha: 16, dropout: 0.0, targets: [q_proj, v_proj]}
+checkpoint_steps: 2
+protocol_migration_attempt: 2

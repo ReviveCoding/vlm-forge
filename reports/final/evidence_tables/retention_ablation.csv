@@ -1,0 +1,5 @@
+variant,accuracy,parameter_update_norm
+R0_no_retention,0.625,0.0
+R1_text_replay,0.75,0.11234971985498719
+R2_KL_anchor,0.625,0.10116277329934473
+R3_replay_plus_KL,0.625,0.10433088964568708

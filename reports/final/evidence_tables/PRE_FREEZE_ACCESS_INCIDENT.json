@@ -1,0 +1,23 @@
+{
+  "affected_rows_excluded_from_protected_evaluation": [
+    {
+      "dataset": "MathVision_testmini",
+      "example_id": "4",
+      "reason": "Schema inspection displayed the first row and answer before CP05."
+    },
+    {
+      "dataset": "ARC-Challenge_test",
+      "example_id": "Mercury_7175875",
+      "reason": "Schema inspection displayed the first row and answer before CP05."
+    },
+    {
+      "dataset": "MMLU_test",
+      "example_identity": "sha256:77ac9a83a7b16e1da1c09ef734359d983c9a86c252cebee4f549602c480d7803",
+      "reason": "Schema inspection displayed the first abstract-algebra row and answer before CP05."
+    }
+  ],
+  "disposition": "PRESERVED_PROTOCOL_INCIDENT",
+  "evidence_class": "MEASURED",
+  "protected_candidate_outputs_accessed": false,
+  "timestamp": "2026-09-07T15:56:33Z"
+}

@@ -1,0 +1,17 @@
+{
+  "audit_scope": "ForgeMM development versus fresh structural protected holdout",
+  "development_rows": 320,
+  "evidence_class": "MEASURED",
+  "exact_image_sha256_overlap": 0,
+  "exact_question_sha256_overlap": 0,
+  "image_near_duplicate_method": "64-bit difference hash",
+  "image_near_duplicate_threshold_hamming": 2,
+  "image_near_duplicates": 0,
+  "protected_generator_code_sha256": "91fd8bca3574c038c124135e1dba7dabe0fc8ed8402dfd509fc8242634af581a",
+  "protected_row_file_sha256": "88bd6c0a338b5d831a9caff5e8a7c42dad0655f8db8a453256a83f0244b03285",
+  "protected_rows": 64,
+  "result": "PASS",
+  "text_near_duplicate_method": "normalized character 5-gram Jaccard",
+  "text_near_duplicate_threshold": 0.8,
+  "text_near_duplicates": 0
+}

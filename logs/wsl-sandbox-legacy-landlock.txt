@@ -1,0 +1,4 @@
+
+thread 'main' (2560) panicked at linux-sandbox/src/linux_run_main.rs:387:9:
+permission profiles requiring direct runtime enforcement are incompatible with --use-legacy-landlock
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

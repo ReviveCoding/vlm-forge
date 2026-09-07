@@ -1,0 +1,19 @@
+{
+  "affected_predictions": 0,
+  "affected_scores": 0,
+  "classification": "POST_PROTECTED_ANALYSIS_IMPLEMENTATION_DEFECT",
+  "detected_at": "2026-09-07T13:44:02-04:00",
+  "disposition": "Versioned analysis-only repair; preserve every row and pair duplicate source identities by deterministic occurrence order.",
+  "evidence_class": "MEASURED",
+  "failure": "pandas.errors.MergeError: Merge keys are not unique in either left or right dataset; not a one-to-one merge",
+  "new_evaluator": "src/vlmforge/analysis_v2.py",
+  "new_evaluator_sha256": "bd89fcd83604111dbc95a4b65f4012d4b97c0a02ba12bcbc5583793aed3b12d7",
+  "original_evaluator": "src/vlmforge/analysis.py",
+  "original_evaluator_sha256": "a95158626325ff6e2bc8ceaa0ab3ec380afc97a79ab180fd89421535dcbb9508",
+  "reason": "The protected MMLU source contains two duplicated question hashes in each method/seed partition (12 duplicated rows per method across three seeds). The frozen v1 analysis assumed seed+dataset+example_id was unique.",
+  "repair_scope": "pairing keys only",
+  "repeated_rows_removed": 0,
+  "raw_outputs_modified": false,
+  "result": "ELIGIBLE_FOR_EXPLICIT_RESCORE",
+  "tuning_performed": false
+}

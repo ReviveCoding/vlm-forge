@@ -1,0 +1,93 @@
+dataset,task_family,transition,count
+ARC_Challenge,science_reasoning,0 -> 0,768
+ForgeMM_structural_holdout,charts,0 -> 0,3
+ForgeMM_structural_holdout,charts,1 -> 1,21
+ForgeMM_structural_holdout,counting,0 -> 0,11
+ForgeMM_structural_holdout,counting,0 -> 1,1
+ForgeMM_structural_holdout,counting,1 -> 0,4
+ForgeMM_structural_holdout,counting,1 -> 1,8
+ForgeMM_structural_holdout,diagram_reasoning,0 -> 0,24
+ForgeMM_structural_holdout,geometry,0 -> 0,24
+ForgeMM_structural_holdout,ocr,1 -> 1,24
+ForgeMM_structural_holdout,spatial_relations,1 -> 1,24
+ForgeMM_structural_holdout,tables,0 -> 0,21
+ForgeMM_structural_holdout,tables,1 -> 1,3
+ForgeMM_structural_holdout,transformations,0 -> 0,24
+MMLU,abstract_algebra,0 -> 0,12
+MMLU,anatomy,0 -> 0,12
+MMLU,astronomy,0 -> 0,12
+MMLU,business_ethics,0 -> 0,12
+MMLU,clinical_knowledge,0 -> 0,12
+MMLU,college_biology,0 -> 0,12
+MMLU,college_chemistry,0 -> 0,12
+MMLU,college_computer_science,0 -> 0,12
+MMLU,college_mathematics,0 -> 0,12
+MMLU,college_medicine,0 -> 0,12
+MMLU,college_physics,0 -> 0,12
+MMLU,computer_security,0 -> 0,12
+MMLU,conceptual_physics,0 -> 0,12
+MMLU,econometrics,0 -> 0,12
+MMLU,electrical_engineering,0 -> 0,12
+MMLU,elementary_mathematics,0 -> 0,12
+MMLU,formal_logic,0 -> 0,12
+MMLU,global_facts,0 -> 0,12
+MMLU,high_school_biology,0 -> 0,12
+MMLU,high_school_chemistry,0 -> 0,12
+MMLU,high_school_computer_science,0 -> 0,12
+MMLU,high_school_european_history,0 -> 0,12
+MMLU,high_school_geography,0 -> 0,12
+MMLU,high_school_government_and_politics,0 -> 0,12
+MMLU,high_school_macroeconomics,0 -> 0,12
+MMLU,high_school_mathematics,0 -> 0,12
+MMLU,high_school_microeconomics,0 -> 0,12
+MMLU,high_school_physics,0 -> 0,12
+MMLU,high_school_psychology,0 -> 0,12
+MMLU,high_school_statistics,0 -> 0,12
+MMLU,high_school_us_history,0 -> 0,12
+MMLU,high_school_world_history,0 -> 0,12
+MMLU,human_aging,0 -> 0,12
+MMLU,human_sexuality,0 -> 0,12
+MMLU,international_law,0 -> 0,12
+MMLU,jurisprudence,0 -> 0,12
+MMLU,logical_fallacies,0 -> 0,12
+MMLU,machine_learning,0 -> 0,12
+MMLU,management,0 -> 0,12
+MMLU,marketing,0 -> 0,12
+MMLU,medical_genetics,0 -> 0,12
+MMLU,miscellaneous,0 -> 0,12
+MMLU,moral_disputes,0 -> 0,12
+MMLU,moral_scenarios,0 -> 0,12
+MMLU,nutrition,0 -> 0,12
+MMLU,philosophy,0 -> 0,12
+MMLU,prehistory,0 -> 0,12
+MMLU,professional_accounting,0 -> 0,12
+MMLU,professional_law,0 -> 0,12
+MMLU,professional_medicine,0 -> 0,12
+MMLU,professional_psychology,0 -> 0,12
+MMLU,public_relations,0 -> 0,12
+MMLU,security_studies,0 -> 0,12
+MMLU,sociology,0 -> 0,12
+MMLU,us_foreign_policy,0 -> 0,12
+MMLU,virology,0 -> 0,12
+MMLU,world_religions,0 -> 0,12
+MathVision_testmini,algebra,0 -> 0,30
+MathVision_testmini,analytic geometry,0 -> 0,12
+MathVision_testmini,arithmetic,0 -> 0,24
+MathVision_testmini,arithmetic,1 -> 1,3
+MathVision_testmini,combinatorial geometry,0 -> 0,29
+MathVision_testmini,combinatorial geometry,0 -> 1,2
+MathVision_testmini,combinatorial geometry,1 -> 0,1
+MathVision_testmini,combinatorial geometry,1 -> 1,4
+MathVision_testmini,combinatorics,0 -> 0,12
+MathVision_testmini,counting,0 -> 0,23
+MathVision_testmini,counting,1 -> 0,1
+MathVision_testmini,descriptive geometry,0 -> 0,21
+MathVision_testmini,graph theory,0 -> 0,18
+MathVision_testmini,logic,0 -> 0,15
+MathVision_testmini,metric geometry - angle,0 -> 0,21
+MathVision_testmini,metric geometry - area,0 -> 0,24
+MathVision_testmini,metric geometry - length,0 -> 0,27
+MathVision_testmini,solid geometry,0 -> 0,36
+MathVision_testmini,statistics,0 -> 0,24
+MathVision_testmini,topology,0 -> 0,30
+MathVision_testmini,transformation geometry,0 -> 0,27

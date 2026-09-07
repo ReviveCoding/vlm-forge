@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "effect_size": -0.0078125,
+      "evidence_class": "DERIVED",
+      "exact_wording": "Under this compute-bounded protocol, M7 did not improve the frozen primary point estimate over M3.",
+      "prohibited_stronger_wording": "M7 is universally inferior to uniform OPD.",
+      "status": "SUPPORTED",
+      "supporting_artifacts": [
+        "artifacts/analysis/cp07_protected_execution.json",
+        "artifacts/analysis/confirmatory_statistics.json"
+      ],
+      "uncertainty": {
+        "ci95": [
+          -0.03125,
+          0.013020833333333334
+        ],
+        "class": "RESCORED_ANALYSIS_ONLY"
+      }
+    },
+    {
+      "evidence_class": "DERIVED",
+      "exact_wording": "M7 used 16.3% fewer teacher-scored tokens but added replay tokens and did not improve primary quality.",
+      "prohibited_stronger_wording": "M7 is compute-matched and more efficient.",
+      "status": "SUPPORTED_WITH_BUDGET_QUALIFICATION",
+      "supporting_artifacts": [
+        "artifacts/analysis/cp06_confirmatory_training.json",
+        "artifacts/analysis/compute_efficiency.csv"
+      ]
+    },
+    {
+      "evidence_class": "UNSUPPORTED",
+      "exact_wording": "M7 preserved general MMLU and ARC capability.",
+      "prohibited_stronger_wording": "Capability retention was demonstrated.",
+      "status": "UNSUPPORTED",
+      "supporting_artifacts": [
+        "artifacts/analysis/per_seed_results.csv"
+      ]
+    }
+  ],
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "status": "DRAFT_AT_CP08"
+}

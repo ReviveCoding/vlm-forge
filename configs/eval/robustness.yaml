@@ -1,0 +1,23 @@
+experiment_id: ROBUST-S3-001
+seed: 20260907
+source_dataset: ForgeMM_structural_holdout
+selection_count: 32
+selection_rule: sha256_seeded_lowest_balanced_by_task_family
+methods: [M3, M7]
+training_seed_for_robustness: 1729
+corruptions:
+  blur: [mild, severe]
+  jpeg: [mild, severe]
+  downsampling: [mild, severe]
+  brightness: [mild, severe]
+  contrast: [mild, severe]
+  crop: [mild, severe]
+  ocr_masking: [mild, severe]
+grounding_faithfulness:
+  misleading_caption: true
+  incorrect_text_hint: true
+  incorrect_cot_injection: true
+  answer_rationale_contradiction: true
+  visual_evidence_removal: true
+  ocr_contradiction: true
+identical_corruption_seeds_across_methods: true

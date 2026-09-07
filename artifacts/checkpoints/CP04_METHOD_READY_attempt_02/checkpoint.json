@@ -1,0 +1,67 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/runs/GATE-FREEZE-S3-1729/result.json": "d5cffc2a7bd4d1ab958c14421e8f74d9332bd65369b94131adb36c24e729743f",
+    "/home/bjw-0/vlm-forge-heavy/runs/GATE-TARGET-S2-1729/result.json": "979ae4e21e1622043987250be49fb36bd3ea1d764c9e40d256dd7390fc5ba51f",
+    "/home/bjw-0/vlm-forge-heavy/runs/M3-S2-1729-CONCISE/result.json": "d1dead2632d7b5314afd572b557ed001d670976e60b6620c827245b7c8682777",
+    "/home/bjw-0/vlm-forge-heavy/runs/M4-S2-1729/result.json": "52255920af76409de3e5af1a705e53544e5edffd123d888324c0d7d00af9712a",
+    "/home/bjw-0/vlm-forge-heavy/runs/M5-S2-1729/result.json": "bd5b042de11974f6f0515013ca1b4d6a4da52d12b224013e73a95a1014325bf5",
+    "/home/bjw-0/vlm-forge-heavy/runs/M6-S2-1729-ITER02/result.json": "a255c549f78b52ce511c073cf169af7d4daee2b2bc29441ddc79a15ec75f8e1d",
+    "/home/bjw-0/vlm-forge-heavy/runs/M6-S2-1729/result.json": "71bd50d6b0b78384a529e35dbbea5256da3bdbad39a2a6169e8e240bebf5d378",
+    "/home/bjw-0/vlm-forge-heavy/runs/M7-S2-1729-ITER02/result.json": "e0f92acb998e4ac64598dae91a90792ed3739a4b82b76d9fd0b9ef5664f03bf2",
+    "/home/bjw-0/vlm-forge-heavy/runs/M7-S3-1729-INLINE-R1-W01/result.json": "b36ffb933282dc8b3e7f17a8c15b28d7770d92fe406632ddb62e1943511a2a91",
+    "/home/bjw-0/vlm-forge-heavy/runs/M7-S3-1729-INLINE-R1/result.json": "5916bc93590d2cda6ea30c4c792ae5820b4811069b4c4e420b3e628aaa6e4767",
+    "/home/bjw-0/vlm-forge-heavy/runs/RET-ABL-S2-002/result.json": "0ff66d88343bc78f8cd7bc908b50bae7a1777015f5f78b184e5955022b7b1eaa",
+    "artifacts/analysis/cp04_method_selection.json": "2297780403e6c84f213fa41b7036b01ee3eeb3aedc3cd029076cbff44066f9ff",
+    "artifacts/evaluation/reward/result.json": "71b379a9f9205b7670e30014dbd999e3095ac290787b8555becacd0cf34430b4",
+    "artifacts/gate/gate_ablation.json": "1585c586b06da3eeede580dbfc0715a368a999db5c7dcd5e9e2aea5458b7314b",
+    "artifacts/gate/policy_freeze_v2/gate_predictions.csv": "d8daee155522c20c795383375bf5c7c3c76f79c7284beb61b1bbff4a6e3f7faa",
+    "artifacts/gate/policy_freeze_v2/result.json": "54e2286c2ac384c1ce04447ae265f914409420b9fb9658edf2029d6130567ced"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 2,
+  "checkpoint_id": "CP04_METHOD_READY",
+  "completed_phases": [
+    "M4_oracle_diagnostic",
+    "M5_rule_gate",
+    "M6_learned_gate",
+    "M7_gate_plus_retention",
+    "G0_G4_gate_ablation",
+    "R0_R3_retention_ablation",
+    "reward_integrity_development"
+  ],
+  "critical_metrics_available": [
+    "G0_G4_gate_metrics",
+    "R0_R3_retention_metrics",
+    "teacher_helpful_harmful_counts",
+    "teacher_token_accounting",
+    "reward_hack_rate",
+    "strict_rollout_provenance"
+  ],
+  "decision": "PASS",
+  "decision_reason": "M4 oracle, M5 rule-gated, M6 learned deployable gate, M7 selected retention, G0-G4, R0-R3, and reward-integrity development stages are valid. The concise prompt resolved rollout clipping. PASS establishes method readiness, not candidate superiority.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.10463562749638995,
+  "latest_training_checkpoints": [
+    "/home/bjw-0/vlm-forge-heavy/runs/M3-S2-1729-CONCISE/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/M6-S2-1729-ITER02/final_adapter",
+    "/home/bjw-0/vlm-forge-heavy/runs/M7-S3-1729-INLINE-R1-W01/final_adapter"
+  ],
+  "next_actions": [
+    "Freeze matched M3/M7 configs, endpoints, guardrails, parsers, seeds, and protected structure"
+  ],
+  "next_checkpoint": "CP05_FROZEN",
+  "projected_remaining_gpu_hours": 12.0,
+  "projected_remaining_wall_hours": 24.0,
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T16:28:25.969954+00:00",
+  "timestamp_start": "2026-09-07T16:28:25.969954+00:00",
+  "windows_free_gib": 79.323,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 820.272
+}

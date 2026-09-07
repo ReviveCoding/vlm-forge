@@ -1,0 +1,14 @@
+schema_version: 1
+classes:
+  E0: locally generated after source-model release
+  E1: verified absent from documented training mixture
+  E2: released after documented training window
+  E3: known evaluation exposure
+  E4: known training exposure
+  UNKNOWN: cannot determine
+records:
+  - {dataset_id: forgemm_synth, class: E0, basis: Local generation timestamp and hashed generator identity}
+  - {dataset_id: MathVision, class: E3, basis: Public evaluation released before candidate models; known evaluation exposure}
+  - {dataset_id: We-Math_2.0, class: UNKNOWN, basis: Pending source and model-window verification}
+  - {dataset_id: MMLU, class: E3, basis: Widely used public evaluation; not clean unseen evidence}
+  - {dataset_id: ARC-Challenge, class: E3, basis: Widely used public evaluation; not clean unseen evidence}

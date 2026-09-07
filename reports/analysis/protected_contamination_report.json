@@ -1,0 +1,14 @@
+{
+  "evidence_class": "MEASURED",
+  "exact_image_rows": 143,
+  "exact_question_rows": 320,
+  "image_near_pairs": 2455,
+  "protected_rows_present": false,
+  "rows": 320,
+  "status": "NOT_APPLICABLE_BEFORE_PROTECTED",
+  "text_near_pairs": 4556,
+  "thresholds": {
+    "image_dhash_distance": 2,
+    "text_ngram_jaccard": 0.8
+  }
+}

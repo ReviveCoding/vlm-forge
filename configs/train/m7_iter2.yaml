@@ -1,0 +1,10 @@
+experiment_id: M7-S2-1729-ITER02
+method: M7_learned_gate_plus_retention
+seed: 1729
+source_opd_run_id: M6-S2-1729-ITER02
+retention_run_id: RET-ABL-S2-002
+required_retention: R1_text_replay
+max_examples: 8
+max_new_tokens: 8
+image_max_pixels: 50176
+diagnostic_answer_instruction: " Answer with only the final answer."

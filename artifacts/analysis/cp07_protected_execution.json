@@ -1,0 +1,56 @@
+{
+  "all_raw_hashes_valid": true,
+  "contamination_audit": {
+    "audit_scope": "ForgeMM development versus fresh structural protected holdout",
+    "development_rows": 320,
+    "evidence_class": "MEASURED",
+    "exact_image_sha256_overlap": 0,
+    "exact_question_sha256_overlap": 0,
+    "image_near_duplicate_method": "64-bit difference hash",
+    "image_near_duplicate_threshold_hamming": 2,
+    "image_near_duplicates": 0,
+    "protected_generator_code_sha256": "91fd8bca3574c038c124135e1dba7dabe0fc8ed8402dfd509fc8242634af581a",
+    "protected_row_file_sha256": "88bd6c0a338b5d831a9caff5e8a7c42dad0655f8db8a453256a83f0244b03285",
+    "protected_rows": 64,
+    "result": "PASS",
+    "text_near_duplicate_method": "normalized character 5-gram Jaccard",
+    "text_near_duplicate_threshold": 0.8,
+    "text_near_duplicates": 0
+  },
+  "decision_basis": "Frozen RETAIN_BASELINE rule: primary point effect is nonpositive.",
+  "evidence_class": "DERIVED",
+  "freeze_hashes_valid_after_protected_access": true,
+  "limitations": [
+    "The frozen exact parser scores all MMLU and ARC-Challenge outputs incorrect; raw outputs indicate prevalent verbose/format-mismatched generations.",
+    "All three M7 adapters and score vectors are identical, so no observed M7 between-seed variability is available.",
+    "MathVision is a deterministic 128-row subset and known-exposure E3 evidence."
+  ],
+  "preanalysis_decision": "RETAIN_BASELINE",
+  "primary_point_estimate": {
+    "M3": 0.23046875,
+    "M7": 0.22265625,
+    "M7_minus_M3": -0.0078125
+  },
+  "protected_gpu_hours": 0.9200740247286102,
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "raw_primary_prediction_rows": 4056,
+  "raw_robustness_prediction_rows": 1344,
+  "retention_accuracy_seed_means": {
+    "M3": {
+      "ARC_Challenge": 0.0,
+      "MMLU": 0.0
+    },
+    "M7": {
+      "ARC_Challenge": 0.0,
+      "MMLU": 0.0
+    }
+  },
+  "reward_hack_rate_four_dataset_macro": {
+    "M3": 0.5741959064327485,
+    "M7": 0.5953947368421053
+  },
+  "robustness_clean_accuracy": {
+    "M3": 0.40625,
+    "M7": 0.40625
+  }
+}

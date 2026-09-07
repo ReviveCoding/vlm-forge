@@ -1,0 +1,127 @@
+{
+  "artifact_hashes": {
+    "AGENTS.md": "0ad7a78313a2e90b4b846fd63f69d002eca23d8d94d897ae96fcd32e41499e89",
+    "artifacts/analysis/cp04_method_selection.json": "2297780403e6c84f213fa41b7036b01ee3eeb3aedc3cd029076cbff44066f9ff",
+    "artifacts/backend/BACKEND_LOCK.json": "decd51a4b1f7ff2bc22e6790644c9b68c5a7be4dc17a3f580521188403e7eb7c",
+    "artifacts/evaluation/PRE_FREEZE_ACCESS_INCIDENT.json": "99b5907e7fe5541b34588196c2ad1395cf0a0bcf458aebe7df5a8de869ac1879",
+    "artifacts/gate/policy_freeze_v2/gate_predictions.csv": "d8daee155522c20c795383375bf5c7c3c76f79c7284beb61b1bbff4a6e3f7faa",
+    "artifacts/gate/policy_freeze_v2/result.json": "54e2286c2ac384c1ce04447ae265f914409420b9fb9658edf2029d6130567ced",
+    "configs/analysis/statistics.yaml": "6337a9603cc3e59eeed7ebed1b9941c64fc0b20721b33330c7aa004388229fa2",
+    "configs/backend/qwen3_vl.yaml": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06",
+    "configs/data/forgemm_development.yaml": "7f900a659d0662e97eeea517a5a3135b0ab779ac9a8edddd239bb1413bdf6fc8",
+    "configs/eval/protected.yaml": "bfdc48e7bed4b7b9c69dc71e91ea71d4f56ce4cd8d209abbe9a6e40afb46c395",
+    "configs/eval/robustness.yaml": "eac537416f89683bed803699ebff36b055ad58de7e5da50b777d2cfa501aa37a",
+    "configs/eval/systems.yaml": "5decd71908f6958b62afe47239f57f11b4baa45145578356687071a0b9210eca",
+    "configs/gate/policy_freeze.yaml": "3a6992df6ccdd6ef51b69b53a3a104352c39f3996978e1e26cb6d6ddb2131e85",
+    "configs/train/m3_confirmatory_seed1729.yaml": "34b18a0fe0d8f69b8787e633957064db985077fd146c1523e9f7d93dc269e08f",
+    "configs/train/m3_confirmatory_seed2718.yaml": "3f22233d82d7f7caf4ccf37ca347bcc8a2f08442b6eacd22f7e902590ab3b969",
+    "configs/train/m3_confirmatory_seed3141.yaml": "c6509d6fb66198ca38fe7784086da201ea06df9b4c794dcab222ca8c4b8b8f72",
+    "configs/train/m7_confirmatory_seed1729.yaml": "e5d2ac0ea44f225b5f264498f4a190010fc435352ba354c69224255c29cc6ca3",
+    "configs/train/m7_confirmatory_seed2718.yaml": "5a13de9962162546c3be19f069a3164dc63dc56009eff911373d2bbf95fb484b",
+    "configs/train/m7_confirmatory_seed3141.yaml": "bed0ca0af7fcf5cb38f1645337d65eb1dd5bec98cc39a272a16ce00dcb9c927f",
+    "data/manifests/BASE_MODEL_EXPOSURE_LEDGER.yaml": "b3017f8688a22ea8e13dd59eeeb90b58ed17e3baf9a272b8243519687bbf695e",
+    "data/manifests/DATASET_REGISTRY.yaml": "4120bd3df37bbd0727d805c108219331f243f376630ca6784f5f5f005a246345",
+    "data/manifests/LICENSE_LEDGER.yaml": "802e5063d8bcd4b95e48aeff03457f2b83726b610bf91a074cab04c4dfd8152e",
+    "data/manifests/MODEL_REGISTRY.yaml": "1a67365d82a6cb9388161edfaa6ddb0021eeb7e08ea68bab0d92a7b02e067e23",
+    "data/manifests/RELEASE_ALLOWLIST.yaml": "4f4a5b950d81b6a922a1e6f703e1ca9c74b1269274bebf173eadff3c6ab2a125",
+    "research/PRIMARY_ENDPOINT.yaml": "4bf5636fc26185fc7ff88a8967630ba057fb3ff22d0cef71b89ab0895a5c63fe",
+    "research/experiment_matrix.yaml": "f4d0242ff2f9b940de7b43b7355ee06a0aefa75486c9de2c005994d969cf75d7",
+    "research/protocol.yaml": "e6c2ac489de38a8322ebbfc55862766e3d3e12580306714d95ebafafd030f06e",
+    "src/vlmforge/analysis.py": "a95158626325ff6e2bc8ceaa0ab3ec380afc97a79ab180fd89421535dcbb9508",
+    "src/vlmforge/data.py": "91fd8bca3574c038c124135e1dba7dabe0fc8ed8402dfd509fc8242634af581a",
+    "src/vlmforge/evaluation.py": "a22a86579b822215ed0716e4ad90e6885264b7b7ad6f62c6f86cd2c824fe7956",
+    "src/vlmforge/gating.py": "f50c896fa3a132e92e563b361f6868edf7b4a3ee5afe441ce2523b5f91e46e54",
+    "src/vlmforge/methods.py": "e0d30c57ba37c449b570c99aabe506cd4f0b871cd25266506c2504f75e9dc63c",
+    "src/vlmforge/reward.py": "3f2c8dd648fd0a2c57190a913f4d6dfbeddd8446c46cdd55f5ba599713d887be",
+    "src/vlmforge/training.py": "7e4f25c13cc586ea5210480e4cdb6b5d1f877b54885238c371d2c4ef16ca5214"
+  },
+  "candidate_configs": [
+    "configs/train/m7_confirmatory_seed1729.yaml",
+    "configs/train/m7_confirmatory_seed2718.yaml",
+    "configs/train/m7_confirmatory_seed3141.yaml"
+  ],
+  "comparator_configs": [
+    "configs/train/m3_confirmatory_seed1729.yaml",
+    "configs/train/m3_confirmatory_seed2718.yaml",
+    "configs/train/m3_confirmatory_seed3141.yaml"
+  ],
+  "endpoint": "research/PRIMARY_ENDPOINT.yaml",
+  "frozen_at": "2026-09-07T16:28:39.679942+00:00",
+  "project": "VLM-Forge 3.1",
+  "protected_rows_generated": false,
+  "protected_structural_definition": {
+    "generation_allowed_after": "CP05",
+    "per_family_structural_difference": {
+      "charts": {
+        "renderer_family": "dark_axis_v2",
+        "template_family": "horizontal_bar_v2"
+      },
+      "counting": {
+        "composition_family": "occluded_groups",
+        "template_family": "occluded_groups_v2"
+      },
+      "diagram_reasoning": {
+        "layout_family": "layered",
+        "template_family": "directed_path_v2"
+      },
+      "geometry": {
+        "composition_family": "two_panel",
+        "template_family": "composite_area_v2"
+      },
+      "ocr": {
+        "renderer_family": "noisy_receipt_v2",
+        "template_family": "receipt_read_v2"
+      },
+      "spatial_relations": {
+        "composition_family": "multi_panel",
+        "template_family": "relational_chain_v2"
+      },
+      "tables": {
+        "parameter_regime": "larger_integer",
+        "template_family": "two_hop_lookup_v2"
+      },
+      "transformations": {
+        "difficulty_regime": "hard",
+        "template_family": "compose_transform_v2"
+      }
+    },
+    "seed": 8675309
+  },
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "scientific_backend": {
+    "config_hash": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06",
+    "downstream_quality_consulted": false,
+    "framework_versions": {
+      "torch": "2.14.0+cu130",
+      "transformers": "5.16.1",
+      "trl": "1.12.0"
+    },
+    "lock_identity": "0b2b9520f71d386982a98e5707e6068fe258780078684eb1545b332f35c3dbf8",
+    "processor_tokenizer_identity": {
+      "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+      "eos_token_id": 151645,
+      "length": 151669,
+      "pad_token_id": 151643,
+      "vocab_size": 151643,
+      "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+    },
+    "qualification_hash": "7f71c9d7b64698c8e6f8f1d111d82c5571ec9183a6445422626df4a36a50e3dc",
+    "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+    "selection_basis": "engineering_feasibility_only",
+    "status": "LOCKED",
+    "student_manifest_hash": "7ea671c50b809fcb57bf26b6c2dfd19043f4ded3952a44dd583f51017ede5471",
+    "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+    "student_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "teacher_manifest_hash": "c7735dfe6a3aeca44cd8aae0bb7de6ad98d9660e132fe37f70d11b2a3c8128b1",
+    "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+    "teacher_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  "seed_list": [
+    1729,
+    2718,
+    3141
+  ],
+  "source_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "student_initialization": "M1-S1-1729-R2",
+  "working_tree_status_at_freeze": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n"
+}

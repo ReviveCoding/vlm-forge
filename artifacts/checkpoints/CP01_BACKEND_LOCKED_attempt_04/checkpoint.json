@@ -1,0 +1,48 @@
+{
+  "artifact_hashes": {
+    "artifacts/backend/BACKEND_LOCK.json": "decd51a4b1f7ff2bc22e6790644c9b68c5a7be4dc17a3f580521188403e7eb7c",
+    "artifacts/backend/qwen3_vl/preflight.json": "43f4fa1319d6e7d3aebef261fdd006020d32224b76dddd90eef284196bdce7af",
+    "artifacts/backend/qwen3_vl/qualification.json": "7f71c9d7b64698c8e6f8f1d111d82c5571ec9183a6445422626df4a36a50e3dc",
+    "artifacts/backend/qwen3_vl/student_manifest.json": "7ea671c50b809fcb57bf26b6c2dfd19043f4ded3952a44dd583f51017ede5471",
+    "artifacts/backend/qwen3_vl/teacher_manifest.json": "c7735dfe6a3aeca44cd8aae0bb7de6ad98d9660e132fe37f70d11b2a3c8128b1",
+    "configs/backend/qwen3_vl.yaml": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 4,
+  "checkpoint_id": "CP01_BACKEND_LOCKED",
+  "completed_phases": [
+    "model_license_pin",
+    "model_snapshot_hash",
+    "backend_gpu_feasibility"
+  ],
+  "critical_metrics_available": [
+    "vocab_identity",
+    "distillation_loss",
+    "parameter_update",
+    "adapter_roundtrip",
+    "peak_vram"
+  ],
+  "decision": "PASS",
+  "decision_reason": "Qwen3-VL same-head-family backend passed measured single-GPU multimodal processor, generation, PEFT, token-aligned JSD, update, deterministic evaluation, and adapter round-trip feasibility without consulting downstream outcomes.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.008827104166666667,
+  "latest_training_checkpoints": [],
+  "next_actions": [
+    "Build and audit ForgeMM development roles; keep protected generation locked"
+  ],
+  "next_checkpoint": "CP02_DATA_READY",
+  "projected_remaining_gpu_hours": 44.0,
+  "projected_remaining_wall_hours": 62.0,
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T16:28:21.885456+00:00",
+  "timestamp_start": "2026-09-07T16:28:21.885456+00:00",
+  "windows_free_gib": 79.323,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 820.28
+}

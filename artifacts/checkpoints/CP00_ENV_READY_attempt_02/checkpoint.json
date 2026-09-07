@@ -1,0 +1,33 @@
+{
+  "artifact_hashes": {},
+  "blocked_phases": [],
+  "checkpoint_attempt": 2,
+  "checkpoint_id": "CP00_ENV_READY",
+  "completed_phases": [],
+  "critical_metrics_available": [],
+  "decision": "INVALID",
+  "decision_reason": "Prior CP00 protocol identity 6955484ed5458b3132c0938882e22bcd26505a1004a362b5945194ceadcef4b2 was invalidated by explicit pre-freeze migration to 3c7f016ab39a0b50a1588798eadb52fa425ea3fbad66fb2cbaaf2dec1d1fb83a: Pre-CP01 registry verification edit cycle changed the protocol file byte identity; no scientific outcomes existed and prior CP00 is retained.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": null,
+  "failed_phases": [
+    "protocol_identity_validation"
+  ],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.0,
+  "latest_training_checkpoints": [],
+  "next_actions": [
+    "Revalidate unchanged CP00 evidence under the new protocol identity"
+  ],
+  "next_checkpoint": "CP00_ENV_READY",
+  "projected_remaining_gpu_hours": null,
+  "projected_remaining_wall_hours": null,
+  "protocol_id": "3c7f016ab39a0b50a1588798eadb52fa425ea3fbad66fb2cbaaf2dec1d1fb83a",
+  "scientific_backend": null,
+  "student_model": null,
+  "teacher_model": null,
+  "timestamp_end": "2026-09-07T07:49:16.924209+00:00",
+  "timestamp_start": "2026-09-07T07:49:16.924209+00:00",
+  "windows_free_gib": 79.106,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 864.771
+}

@@ -1,0 +1,18 @@
+{
+  "accuracies": {
+    "M0": 0.0,
+    "M1": 0.0,
+    "M2": 0.0,
+    "M3": 0.0
+  },
+  "evidence_class": "DERIVED",
+  "m3_distinct_policy_hashes": 2,
+  "m3_rollout_policy_steps": [
+    0,
+    1
+  ],
+  "m3_teacher_calls": 2,
+  "m3_teacher_tokens": 24,
+  "phase_gpu_hours": 0.014093514233889234,
+  "purpose": "diagnostic_only_not_confirmatory"
+}

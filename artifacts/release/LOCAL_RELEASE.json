@@ -1,0 +1,11 @@
+{
+  "bytes": 1813033,
+  "checksums_sha256": "0dcbe08914816209ec605c711486b63f88ef66a5df851aa31a33b646b6382241",
+  "deny_pattern_violations": [],
+  "evidence_class": "MEASURED",
+  "files": 230,
+  "local_only": true,
+  "manifest_sha256": "22a0ce48d6c97be024aa5b8dc53496731bd5ebcc8878973560b185a090ecb0a1",
+  "path": "/home/bjw-0/vlm-forge-heavy/releases/vlmforge-3.1.0-cde8636f-attempt03",
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e"
+}

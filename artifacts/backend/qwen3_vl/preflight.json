@@ -1,0 +1,48 @@
+{
+  "candidate_id": "qwen3_vl_same_head_family",
+  "config_hash": "66e749ad3601ac84a727b0cb89586fa2d4ceabf8843c4f51f426049860a30b06",
+  "downstream_quality_consulted": false,
+  "evidence_class": "MEASURED",
+  "output_head_compatible": true,
+  "status": "PASS",
+  "student": {
+    "architecture": "Qwen3VLConfig",
+    "model_architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+    "output_vocab_size": 151936,
+    "processor": "Qwen3VLProcessor",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "tokenizer": {
+      "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+      "eos_token_id": 151645,
+      "length": 151669,
+      "pad_token_id": 151643,
+      "vocab_size": 151643,
+      "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+    }
+  },
+  "teacher": {
+    "architecture": "Qwen3VLConfig",
+    "model_architectures": [
+      "Qwen3VLForConditionalGeneration"
+    ],
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "output_vocab_size": 151936,
+    "processor": "Qwen3VLProcessor",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "tokenizer": {
+      "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+      "eos_token_id": 151645,
+      "length": 151669,
+      "pad_token_id": 151643,
+      "vocab_size": 151643,
+      "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+    }
+  },
+  "timestamp_end": "2026-09-07T14:49:04.016294+00:00",
+  "timestamp_start": "2026-09-07T14:49:02.923497+00:00",
+  "tokenizer_compatible": true,
+  "transformers": "5.16.1"
+}

@@ -1,0 +1,44 @@
+{
+  "artifact_hashes": {
+    "artifacts/environment/cuda_qualification.json": "78c613b64f1a64e6dd507a2416eaae4ab500baa1f985a95de8ed6086368f0d36",
+    "artifacts/environment/environment.json": "64ef95c91d8b4ee1939b374e8870211bd7133ade352a20d9d3905ad39efabc44"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 1,
+  "checkpoint_id": "CP00_ENV_READY",
+  "completed_phases": [
+    "repository_audit",
+    "environment_install",
+    "cuda_qualification",
+    "storage_check"
+  ],
+  "critical_metrics_available": [
+    "cuda_available",
+    "bf16",
+    "parameter_update",
+    "peak_vram"
+  ],
+  "decision": "PASS",
+  "decision_reason": "WSL, repository/heavy storage, reviewed CUDA/BF16 forward/backward/optimizer update, finite values, and storage floors passed.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.004,
+  "latest_training_checkpoints": [],
+  "next_actions": [
+    "Run bounded backend feasibility without consulting downstream quality"
+  ],
+  "next_checkpoint": "CP01_BACKEND_LOCKED",
+  "projected_remaining_gpu_hours": 45.0,
+  "projected_remaining_wall_hours": 65.0,
+  "protocol_id": "6955484ed5458b3132c0938882e22bcd26505a1004a362b5945194ceadcef4b2",
+  "scientific_backend": null,
+  "student_model": null,
+  "teacher_model": null,
+  "timestamp_end": "2026-09-07T07:43:15.783389+00:00",
+  "timestamp_start": "2026-09-07T07:43:15.783389+00:00",
+  "windows_free_gib": 76.697,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 868.138
+}

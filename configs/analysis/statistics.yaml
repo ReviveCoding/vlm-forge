@@ -1,0 +1,10 @@
+experiment_id: STATS-001
+confidence_level: 0.95
+paired_bootstrap_replicates: 10000
+bootstrap_seed: 20260907
+binary_test: McNemar_exact
+hierarchical_resampling: [training_seed, dataset, example]
+secondary_family_correction: Holm
+report_each_seed: true
+confirmatory_methods: [M3, M7]
+exploratory_methods: [M0, M1, M2, M4, M5, M6]

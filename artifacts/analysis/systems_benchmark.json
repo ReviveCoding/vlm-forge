@@ -1,0 +1,52 @@
+{
+  "compile_enabled": false,
+  "config_sha256": "5decd71908f6958b62afe47239f57f11b4baa45145578356687071a0b9210eca",
+  "device": "cuda:0",
+  "evidence_class": "MEASURED",
+  "experiment_id": "SYS-001",
+  "limitations": [
+    "Effective token throughput covers generated output tokens only.",
+    "Teacher token throughput is derived from confirmatory training elapsed time.",
+    "The benchmark is eight measured examples after two warmups per method."
+  ],
+  "methods": {
+    "M3": {
+      "effective_output_tokens_per_second": 16.70309254455884,
+      "elapsed_seconds_including_warmup": 3.0096569449960953,
+      "measurement_examples": 8,
+      "peak_allocated_bytes": 4283948032,
+      "peak_reserved_bytes": 4299161600,
+      "rollout_tokens_per_second": 16.70309254455884,
+      "samples_per_second": 8.35154627227942,
+      "step_latency_seconds_mean": 0.11973830562601506,
+      "step_latency_seconds_p95": 0.12992009734916793,
+      "teacher_tokens_per_training_second": 2.7431792716115635
+    },
+    "M7": {
+      "effective_output_tokens_per_second": 16.997512825060273,
+      "elapsed_seconds_including_warmup": 1.338385985000059,
+      "measurement_examples": 8,
+      "peak_allocated_bytes": 4283948032,
+      "peak_reserved_bytes": 4309647360,
+      "rollout_tokens_per_second": 16.997512825060273,
+      "samples_per_second": 8.498756412530136,
+      "step_latency_seconds_mean": 0.11766427362545073,
+      "step_latency_seconds_p95": 0.12668514100114406,
+      "teacher_tokens_per_training_second": 2.0288362646133304
+    }
+  },
+  "telemetry": {
+    "memory_used_mib_max": 4406.0,
+    "memory_used_mib_mean": 2347.230769230769,
+    "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260907T140956-57432.csv",
+    "power_w_max": 60.01,
+    "power_w_mean": 36.11230769230769,
+    "samples": 13,
+    "sha256": "042c1c6053601ed5ea61b98b4c9a25c33ed2fd1eda905098b852757ae92ad0a7",
+    "temperature_c_max": 67.0,
+    "temperature_c_mean": 64.15384615384616,
+    "utilization_gpu_percent_max": 37.0,
+    "utilization_gpu_percent_mean": 8.076923076923077
+  },
+  "vllm_enabled": false
+}

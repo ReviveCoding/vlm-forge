@@ -1,0 +1,26 @@
+{
+  "artifact_hash_audit_pass": true,
+  "checkpoint_directories": 27,
+  "checkpoint_hash_errors": [],
+  "evidence_class": "MEASURED",
+  "exposure_audit_pass": false,
+  "freeze_files": 34,
+  "freeze_hash_errors": [],
+  "invalid_clean_exposure_labels": [
+    "MMLU",
+    "ARC-Challenge"
+  ],
+  "license_audit_pass": true,
+  "protected_raw_files": 8,
+  "protected_raw_hash_errors": [],
+  "replay_audit_pass": false,
+  "training_recovery_errors": [
+    "/home/bjw-0/vlm-forge-heavy/runs/M0-S1-1729/CHECKPOINT_MANIFEST.json",
+    "/home/bjw-0/vlm-forge-heavy/runs/M0-S1-1729-R2/CHECKPOINT_MANIFEST.json"
+  ],
+  "training_recovery_manifests": 23,
+  "unknown_license_assets": [
+    "We-Math 2.0"
+  ],
+  "unknown_licenses_fail_closed": true
+}

@@ -1,0 +1,6 @@
+SANDBOX_PROCESS_OK
+SANDBOX_REPO_WRITE_OK
+SANDBOX_HEAVY_WRITE_OK
+SANDBOX_NETWORK_OK
+Failed to initialize NVML: GPU access blocked by the operating system
+Failed to properly shut down NVML: GPU access blocked by the operating system

@@ -1,0 +1,80 @@
+schema_version: 1
+project: VLM-Forge 3.1
+title: Reliability-Gated On-Policy Distillation with Capability Retention and Reward Integrity for Multimodal Foundation Models
+protocol_status: FROZEN
+primary_comparison:
+  comparator: M3
+  candidate: M7
+  estimand: paired_difference_candidate_minus_comparator
+scientific_integrity:
+  protected_access_after: CP05
+  evidence_headline_classes: [MEASURED, DERIVED]
+  negative_results_preserved: true
+  no_protected_tuning: true
+storage:
+  repo: /mnt/c/Users/bjw-0/Downloads/vlm-forge
+  heavy_root: /home/bjw-0/vlm-forge-heavy
+  windows_min_free_gib: 15
+  heavy_min_free_gib: 100
+hardware:
+  expected_gpu_count: 1
+  expected_gpu_name: NVIDIA GeForce RTX 4090 Laptop GPU
+  expected_vram_gib: 16
+backend:
+  status: LOCKED_CP01
+  candidates:
+    - id: qwen2_vl_same_family
+      student: Qwen/Qwen2-VL-2B-Instruct
+      teacher: Qwen/Qwen2-VL-7B-Instruct
+      status: REJECTED_ENGINEERING
+      rationale: Tokenizers match semantically, but the 2B and 7B output heads are 151936 and 152064; native full-distribution OPD is invalid.
+    - id: smolvlm2_same_family
+      student: HuggingFaceTB/SmolVLM2-500M-Video-Instruct
+      teacher: HuggingFaceTB/SmolVLM2-2.2B-Instruct
+      status: NOT_ADVANCED
+      rationale: Compact fallback; exact full-distribution compatibility and DistillationTrainer behavior require feasibility proof.
+    - id: qwen3_vl_same_head_family
+      student: Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203
+      teacher: Qwen/Qwen3-VL-4B-Instruct@ebb281ec70b05090aa6165b016eac8ec08e71b17
+      status: SCIENTIFIC_PRIMARY_LOCKED
+      rationale: Apache-2.0 exact revisions, identical tokenizer semantics and 151936 output heads, measured multimodal LoRA/JSD/update/adapter-roundtrip feasibility at 7.71 GB peak reserved VRAM.
+  primary: qwen3_vl_same_head_family
+  lock_artifact: artifacts/backend/BACKEND_LOCK.json
+opd:
+  strict_policy_refresh_steps: 1
+  divergence: jsd
+  beta: 0.5
+  require_vocab_identity: true
+  stale_rollout_label: BLOCKWISE_DISTILLATION
+frozen_method_candidate:
+  gate: G3_logistic
+  gate_fit_role: gate_target
+  gate_application_role: policy_freeze
+  gate_selection_policy: top_quartile
+  gate_threshold_on_policy_freeze: 0.002525307441341375
+  retention: R1_text_replay
+  retention_weight: 0.1
+  retention_execution: auxiliary_loss_inside_each_OPD_optimizer_step
+  candidate_pool_rows: 64
+  selected_rows: 16
+  optimizer_steps: 16
+  answer_instruction: Answer with only the final answer.
+frozen_comparator:
+  method: M3_uniform_strict_OPD
+  selection_policy: sha256_seeded_uniform_without_replacement
+  candidate_pool_rows: 64
+  selected_rows: 16
+  optimizer_steps: 16
+matching_contract:
+  exact: [student_initialization, teacher, candidate_prompt_pool, image_preprocessing, rollout_refresh, generation_config, optimizer_updates, seed_list]
+  method_defined_difference: prompt allocation within the shared candidate pool and M7 inline replay objective
+  must_report: [teacher_calls, teacher_tokens, student_generated_tokens, optimizer_steps, replay_tokens, gpu_hours, wall_time]
+compute_funnel: [S0_SMOKE, S1_PILOT, S2_DEVELOPMENT, S3_SHORTLIST, S4_CONFIRMATORY, PROTECTED, ANALYSIS, RELEASE]
+seed_policy:
+  development: [1729]
+  confirmatory: [1729, 2718, 3141]
+  bounded_retry_per_seed: 1
+checkpoint_order: [CP00, CP01, CP02, CP03, CP04, CP05, CP06, CP07, CP08, CP09]
+tier2_policy:
+  run_only_after_tier1: true
+  priority: [bounded_grpo, m7_to_grpo, second_backend, fastvlm_transfer, preference, reward_model]

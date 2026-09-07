@@ -1,0 +1,73 @@
+{
+  "final_decision": "RETAIN_BASELINE",
+  "protocol_id": "cde8636f132443086eb856ccb29a791a7cd0db30f997d97cee11337af2d4c52e",
+  "claims": [
+    {
+      "exact_wording": "Under this compute-bounded frozen protocol, M7 did not improve the primary point estimate over M3.",
+      "status": "SUPPORTED",
+      "evidence_class": "DERIVED",
+      "supporting_artifact_paths": ["artifacts/analysis/cp07_protected_execution.json", "artifacts/analysis/confirmatory_statistics.json", "artifacts/analysis/per_seed_results.csv"],
+      "scope": "Qwen3-VL 2B/4B, 16 steps per seed, deterministic MathVision-128 and structural-ForgeMM-64 endpoint",
+      "effect_size": -0.0078125,
+      "uncertainty": "95% hierarchical paired-bootstrap CI [-0.03125, 0.0130208333]; interval is RESCORED after an analysis-only duplicate-key repair",
+      "limitations": "Seed effects change sign; all M7 runs produced the same adapter; token budgets were not exact matches.",
+      "prohibited_stronger_wording": "Reliability gating is generally inferior to uniform OPD."
+    },
+    {
+      "exact_wording": "M7 used 16.3% fewer teacher-scored tokens than M3 in confirmatory training.",
+      "status": "SUPPORTED_WITH_QUALIFICATION",
+      "evidence_class": "DERIVED",
+      "supporting_artifact_paths": ["artifacts/analysis/cp06_confirmatory_training.json", "artifacts/analysis/compute_efficiency.csv"],
+      "scope": "48 teacher calls per method across three frozen seeds",
+      "effect_size": -0.1627906977,
+      "uncertainty": "Deterministic accounting; no sampling interval",
+      "limitations": "M7 added 1,056 replay input tokens, used more GPU time, and did not improve quality.",
+      "prohibited_stronger_wording": "M7 is compute-matched and more efficient."
+    },
+    {
+      "exact_wording": "Strict token-aligned full-distribution OPD was technically feasible for the locked Qwen3-VL pair on the single GPU.",
+      "status": "SUPPORTED",
+      "evidence_class": "MEASURED",
+      "supporting_artifact_paths": ["artifacts/backend/qwen3_vl/qualification.json", "artifacts/checkpoints/CP03_OPD_HEALTH_attempt_04/checkpoint.json"],
+      "scope": "Qwen3-VL 2B student and 4B teacher with LoRA/NF4 in the recorded WSL environment",
+      "effect_size": "48 current-policy confirmatory updates for each method; finite losses",
+      "uncertainty": "Engineering qualification, not a population estimate",
+      "limitations": "Does not establish downstream benefit or scale beyond one GPU/model pair.",
+      "prohibited_stronger_wording": "The implementation is production-ready or universally scalable."
+    },
+    {
+      "exact_wording": "The G3 gate ranked sparse HELPFUL policy-freeze targets well, but did not improve downstream primary quality.",
+      "status": "SUPPORTED",
+      "evidence_class": "DERIVED",
+      "supporting_artifact_paths": ["artifacts/gate/policy_freeze_v2/result.json", "artifacts/analysis/confirmatory_statistics.json"],
+      "scope": "64 policy-freeze examples, five HELPFUL targets, frozen top-quartile deployment",
+      "effect_size": "AUROC 0.9627; PR-AUC 0.8625; primary effect -0.0078125",
+      "uncertainty": "Gate metrics are sparse-target development diagnostics",
+      "limitations": "High AUROC is unstable with few positives and is not causal evidence of student benefit.",
+      "prohibited_stronger_wording": "The learned gate is broadly calibrated or useful."
+    },
+    {
+      "exact_wording": "M7 preserved general capability on MMLU and ARC-Challenge.",
+      "status": "UNSUPPORTED",
+      "evidence_class": "UNSUPPORTED",
+      "supporting_artifact_paths": ["artifacts/analysis/per_seed_results.csv"],
+      "scope": "Frozen deterministic subsets",
+      "effect_size": "Both methods scored 0 on both datasets",
+      "uncertainty": "Not meaningfully estimable from the failed answer-format contract",
+      "limitations": "Verbose/format-mismatched outputs were scored incorrect by the frozen parser.",
+      "prohibited_stronger_wording": "Capability retention was demonstrated."
+    },
+    {
+      "exact_wording": "M7 met the frozen robustness and grounding relative-degradation margins on the small diagnostic subset.",
+      "status": "SUPPORTED_WITH_QUALIFICATION",
+      "evidence_class": "DERIVED",
+      "supporting_artifact_paths": ["artifacts/analysis/relative_degradation.csv", "artifacts/analysis/guardrail_results.csv"],
+      "scope": "32 protected ForgeMM examples, seed 1729, seven corruptions and six interventions",
+      "effect_size": "Worst standard relative degradation -0.03125; worst grounding relative degradation 0.0",
+      "uncertainty": "No multi-seed or population interval",
+      "limitations": "Small synthetic one-seed diagnostic; both methods scored 0.125 after visual evidence removal.",
+      "prohibited_stronger_wording": "M7 is robust, grounded, or CoT-faithful in general."
+    }
+  ],
+  "globally_prohibited_claims": ["state of the art", "production ready", "Apple deployment", "Apple-scale training", "Apple-device latency", "multi-GPU speedup", "human-level performance", "real-user impact", "Apple affiliation"]
+}

@@ -1,0 +1,8 @@
+experiment_id: M0-S1-1729
+method: M0
+seed: 1729
+dataset_role: development
+max_examples: 8
+max_new_tokens: 12
+image_max_pixels: 50176
+

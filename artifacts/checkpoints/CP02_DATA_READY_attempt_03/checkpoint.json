@@ -1,0 +1,51 @@
+{
+  "artifact_hashes": {
+    "data/manifests/BASE_MODEL_EXPOSURE_LEDGER.yaml": "b3017f8688a22ea8e13dd59eeeb90b58ed17e3baf9a272b8243519687bbf695e",
+    "data/manifests/DATASET_REGISTRY.yaml": "61a658f7c00652e937d741e96a61e6499c05e6b8dcb5e71d04f49f9cf056d1f4",
+    "data/manifests/FORGEMM_DEVELOPMENT_BUILD.json": "cfcd1753162810e196d73e0d77d24714298e28acbcfc8999aa4d72a5a2adc345",
+    "data/manifests/LICENSE_LEDGER.yaml": "80b500763f0c97726c242509687eb74038451e6a1944cf0cc142c02d1411a7d4",
+    "data/manifests/MODEL_REGISTRY.yaml": "1a67365d82a6cb9388161edfaa6ddb0021eeb7e08ea68bab0d92a7b02e067e23",
+    "data/manifests/RELEASE_ALLOWLIST.yaml": "4f4a5b950d81b6a922a1e6f703e1ca9c74b1269274bebf173eadff3c6ab2a125",
+    "reports/analysis/data_profile.json": "c10c706cb9a7b48b0a92c248895e39bca02d54f78403558223c608e024822e40",
+    "reports/analysis/protected_contamination_report.json": "cfb5fdfd2b2c8c326d27d518b0c488c196db9ac1b26fde463552cb9751211fc7"
+  },
+  "blocked_phases": [],
+  "checkpoint_attempt": 3,
+  "checkpoint_id": "CP02_DATA_READY",
+  "completed_phases": [
+    "data_governance",
+    "forgemm_development",
+    "eda",
+    "duplicate_audit",
+    "exposure_audit"
+  ],
+  "critical_metrics_available": [
+    "dataset_counts",
+    "duplicate_rates",
+    "license_classes",
+    "exposure_classes"
+  ],
+  "decision": "PASS",
+  "decision_reason": "ForgeMM development roles are generated under the heavy root with machine-verifiable answers, compact indexes, EDA, duplicate audits, fail-closed licenses, exposure classes, and predeclared structural protected families; protected rows do not exist.",
+  "elapsed_wall_hours": 0.0,
+  "environment_hash": "85f0216b55d0e8e87d058262496364327d07ffff94e224dd67a2a13cec5cfa93",
+  "failed_phases": [],
+  "git_commit": "5ac6a53d8a2b336b929d64543dc344933c1936d0",
+  "gpu_hours_total": 0.008827104166666667,
+  "latest_training_checkpoints": [],
+  "next_actions": [
+    "Run M0, M1, M2, then a valid current-policy M3 pilot"
+  ],
+  "next_checkpoint": "CP03_OPD_HEALTH",
+  "projected_remaining_gpu_hours": 43.5,
+  "projected_remaining_wall_hours": 59.0,
+  "protocol_id": "374cd7ef98e890bd2ee4cd786a765faaefea86ddae9d09479e4f91ac82189561",
+  "scientific_backend": "Transformers+TRL+PEFT Qwen3-VL",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen3-VL-4B-Instruct",
+  "timestamp_end": "2026-09-07T15:40:14.562270+00:00",
+  "timestamp_start": "2026-09-07T15:40:14.562270+00:00",
+  "windows_free_gib": 73.734,
+  "working_tree_status": " M .gitignore\n M VLMFORGE_CODEX_MASTER.md\n?? AGENTS.md\n?? README.md\n?? RESUME_AFTER_REBOOT.txt\n?? START_PROMPT_WSL_AUTOREVIEW.txt\n?? artifacts/\n?? bootstrap/\n?? configs/\n?? data/\n?? logs/\n?? pyproject.toml\n?? reports/\n?? research/\n?? src/\n?? tests/\n",
+  "wsl_free_gib": 830.311
+}

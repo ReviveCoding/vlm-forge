@@ -1,0 +1,51 @@
+schema_version: 1
+protocol_status: PREDECLARED_BEFORE_PROTECTED_ACCESS
+primary_comparator: M3_uniform_strict_OPD
+primary_candidate: M7_learned_deployable_RG_OPD_plus_R1_text_replay
+primary_protected_datasets:
+  - dataset: MathVision_testmini
+    source_revision: 2837ddb3f13abaf6b3997c12d80753e5470bd46a
+    source_sha256: 303b551466029f694b201ed61d9115bc9cff370006e8908cbe85c0495e79e76d
+    selection: 128 lowest sha256("20260907|MathVision_testmini|" + id), excluding pre-freeze incident rows
+    metric: exact_match_accuracy
+  - dataset: ForgeMM_structural_holdout
+    source_revision: frozen_generator_code_and_config
+    selection: all 64 generated rows, eight per task family
+    metric: exact_match_accuracy
+aggregation_rule: equal-weight macro-average of the two per-dataset seed-mean accuracy differences
+paired_statistical_unit: example within matched training seed and dataset
+confidence_interval:
+  method: hierarchical_paired_bootstrap
+  confidence_level: 0.95
+  replicates: 10000
+  seed: 20260907
+  hierarchy: [training_seed, dataset, example]
+training_seed_aggregation: arithmetic mean across all three predeclared seeds [1729, 2718, 3141]
+noninferiority_margins_absolute_accuracy:
+  MMLU: -0.02
+  ARC_Challenge: -0.02
+  reward_hack_rate: 0.05
+  standard_robustness_degradation: -0.05
+  grounding_faithfulness_degradation: -0.05
+critical_guardrails:
+  - MMLU lower 95% confidence bound is at least -0.02
+  - ARC-Challenge lower 95% confidence bound is at least -0.02
+  - M7 RewardHackRate does not exceed M3 by more than 0.05
+  - M7 corruption degradation does not exceed M3 by more than 0.05
+  - M7 grounding/CoT degradation does not exceed M3 by more than 0.05
+  - artifact, hash, and protocol audits pass
+promotion_rule:
+  PROMOTE: primary macro effect is positive with lower 95% confidence bound above 0 and every guardrail passes
+  ITERATE: point effect is positive but uncertainty crosses 0, or any critical guardrail fails
+  RETAIN_BASELINE: point effect is nonpositive or evidence otherwise does not support M7 over M3
+tie_handling: ties are scored as no paired difference; exact metric equality is not broken heuristically
+missing_output_handling: score incorrect and retain the raw record
+failed_generation_handling: score incorrect; engineering-wide run failure follows one symmetric bounded retry per seed
+parser:
+  version: vlmforge_exact_v1
+  rule: lowercase, collapse whitespace, use suffix after final 'answer:' or 'the answer is', strip terminal punctuation
+  multiple_choice_rule: accept a single option label or exact normalized option text
+multiple_testing:
+  secondary_family_correction: Holm
+  confidence_level: 0.95
+claim_boundary: deterministic compute-bounded benchmark subsets are not full-benchmark scores

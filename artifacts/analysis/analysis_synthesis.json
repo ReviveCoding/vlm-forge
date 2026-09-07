@@ -1,0 +1,40 @@
+{
+  "all_guardrails_formally_pass": true,
+  "compute_dominance": "M3 has higher primary accuracy and lower confirmatory training GPU-hours.",
+  "evidence_class": "DERIVED",
+  "figures": {
+    "reports/figures/gate_calibration.png": "0a68d78e1a34d2f4b14ed33e124bd734d5893321a22e8495075e30398f282bf4",
+    "reports/figures/quality_gpu_hours.png": "04b73fa6689d99ccf5bdf2593d4be99b78d623c836d005886fae972108903d48",
+    "reports/figures/retention_ablation.png": "c8dcb07024df53edb13ee9b983b8932965f12ea360782a551d6dd55a3aaba121",
+    "reports/figures/reward_hacking.png": "93e7f35e6ffb2812f4b880c0e36b2cf6b54ced06bf1ba0f19366ea01886f2e41",
+    "reports/figures/teacher_utility_distribution.png": "b2a2e752252502e5d5483fbc5c0c904f71c025cba020e5d23147f4d1826fff19"
+  },
+  "input_statistics_sha256": "2ea1ce00a353fd1cfa393488b61a8eafa75874222715ff1525a108e7dddf740d",
+  "primary_decision": "RETAIN_BASELINE",
+  "primary_effect": {
+    "ci_lower": -0.03125,
+    "ci_upper": 0.013020833333333334,
+    "effect": -0.0078125
+  },
+  "retention_guardrail_limitation": "MMLU and ARC absolute accuracy is zero for both methods under the frozen parser.",
+  "retention_guardrails_interpretable": false,
+  "reward_hack_rate_delta": 0.010848126232741673,
+  "seed_effects": [
+    {
+      "M7_minus_M3": 0.01171875,
+      "seed": 1729
+    },
+    {
+      "M7_minus_M3": -0.0078125,
+      "seed": 2718
+    },
+    {
+      "M7_minus_M3": -0.02734375,
+      "seed": 3141
+    }
+  ],
+  "seed_effects_change_sign": true,
+  "teacher_token_savings_fraction": 0.16279069767441856,
+  "worst_grounding_relative_degradation": 0.0,
+  "worst_standard_relative_degradation": -0.03125
+}

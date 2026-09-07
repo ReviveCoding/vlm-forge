@@ -1,0 +1,19 @@
+experiment_id: M3-S2-1729-CONCISE
+method: M3_strict_OPD
+seed: 1729
+dataset_role: development
+max_examples: 32
+max_steps: 4
+gradient_accumulation_steps: 1
+learning_rate: 0.0001
+max_completion_length: 8
+image_max_pixels: 50176
+teacher_quantization: nf4
+beta: 0.5
+temperature: 1.0
+rollout_refresh_optimizer_steps: 1
+checkpoint_steps: 2
+use_vllm: false
+initial_adapter_run_id: M1-S1-1729-R2
+answer_instruction: " Answer with only the final answer."
+diagnostic_answer_instruction: " Answer with only the final answer."

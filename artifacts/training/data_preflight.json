@@ -1,0 +1,44 @@
+{
+  "config_sha256": "63314042f3bd24efbe84ba4f2dd449f9647bdfcc2767a1d52c84946abaa2e72a",
+  "evidence_class": "MEASURED",
+  "examples": 2,
+  "opd_prompt_image_grid_thw": [
+    [
+      1,
+      12,
+      12
+    ]
+  ],
+  "opd_prompt_input_shape": [
+    1,
+    53
+  ],
+  "opd_prompt_pixel_shape": [
+    144,
+    1536
+  ],
+  "protected_data_used": false,
+  "sft_image_grid_thw": [
+    [
+      1,
+      12,
+      12
+    ],
+    [
+      1,
+      12,
+      12
+    ]
+  ],
+  "sft_input_shape": [
+    2,
+    59
+  ],
+  "sft_pixel_shape": [
+    288,
+    1536
+  ],
+  "status": "PASS",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "timestamp": "2026-09-07T15:01:16.004086+00:00"
+}

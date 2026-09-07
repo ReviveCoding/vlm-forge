@@ -1,0 +1,23 @@
+schema_version: 1
+candidate_id: qwen2_vl_same_family
+student:
+  model_id: Qwen/Qwen2-VL-2B-Instruct
+  revision: 895c3a49bc3fa70a340399125c650a463535e71c
+  local_path: /home/bjw-0/vlm-forge-heavy/models/Qwen2-VL-2B-Instruct-895c3a49
+  dtype: bfloat16
+  peft: {method: LoRA, r: 8, alpha: 16, dropout: 0.0, targets: [q_proj, v_proj]}
+teacher:
+  model_id: Qwen/Qwen2-VL-7B-Instruct
+  revision: eed13092ef92e448dd6875b2a00151bd3f7db0ac
+  local_path: /home/bjw-0/vlm-forge-heavy/models/Qwen2-VL-7B-Instruct-eed13092
+  quantization: {bits: 4, type: nf4, compute_dtype: bfloat16}
+processor:
+  max_pixels: 50176
+  min_pixels: 12544
+generation:
+  do_sample: false
+  max_new_tokens: 8
+  use_cache: true
+feasibility_only: true
+downstream_quality_consulted: false
+

@@ -1,0 +1,28 @@
+experiment_id: RET-ABL-S2-002
+seed: 1729
+source_adapter_run_id: M6-S2-1729-ITER02
+anchor_adapter_run_id: M1-S1-1729-R2
+steps: 2
+learning_rate: 0.0001
+temperature: 1.0
+kl_weight: 0.5
+max_new_tokens: 12
+train_examples:
+  - ["What is 17 plus 8? Answer only.", "25"]
+  - ["What is the opposite of hot? Answer only.", "cold"]
+  - ["What is the capital of France? Answer only.", "Paris"]
+  - ["Continue 2, 4, 6. Answer only.", "8"]
+  - ["What is the plural of mouse? Answer only.", "mice"]
+  - ["What common substance is H2O? Answer only.", "water"]
+  - ["Which letter comes after C? Answer only.", "D"]
+  - ["How many days are in a week? Answer only.", "7"]
+evaluation_examples:
+  - ["What is 9 times 7? Answer only.", "63"]
+  - ["What is the capital of Japan? Answer only.", "Tokyo"]
+  - ["What is the opposite of ancient? Answer only.", "modern"]
+  - ["Continue 5, 10, 15. Answer only.", "20"]
+  - ["What color results from mixing red and blue? Answer only.", "purple"]
+  - ["What is the largest planet? Answer only.", "Jupiter"]
+  - ["How many minutes are in one hour? Answer only.", "60"]
+  - ["At what Celsius temperature does water freeze? Answer only.", "0"]
+selection_tie_break: [higher_accuracy, lower_anchor_kl, simpler_objective]
