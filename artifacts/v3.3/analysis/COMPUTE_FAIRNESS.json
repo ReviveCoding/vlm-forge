@@ -1,0 +1,102 @@
+{
+  "accounting_scope": "elapsed owned GPU phases including model load and host overhead; not utilization-integrated GPU execution time; wrapper acquisition overhead excluded",
+  "backend_qualification_wall_gpu_hours": 0.09430452916666666,
+  "clock_accounting_note": "Both monotonic subphase elapsed time and wrapper UTC wall duration are retained; they can differ with host/VM clock adjustment or suspension. Use wrapper wall duration for reserved-GPU accounting and do not conflate it with utilization-integrated active GPU time.",
+  "evidence_class": "DERIVED",
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "project": "VLM-Forge 3.3",
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "qualification_attempts": [
+    {
+      "attempt": "attempt_01",
+      "elapsed_seconds": 223.682797,
+      "status": "FAILED",
+      "telemetry_sha256": "d301a26adf6bb5c79df2768a3076e97634b732a4f52301129536deef028c15ee"
+    },
+    {
+      "attempt": "attempt_02",
+      "elapsed_seconds": 115.813508,
+      "status": "PASS",
+      "telemetry_sha256": "25c99e19f1a1609a7297f09f2acbc782d141b6e61bd7e47a6d58f83b5e8779c6"
+    }
+  ],
+  "separate_candidate_replay_wall_gpu_hours": 0.05857521460805502,
+  "study_A_total_budget_matched_efficacy": "UNSUPPORTED_NOT_RUN",
+  "study_B_teacher_budget_efficiency": "UNSUPPORTED_NOT_RUN",
+  "teacher_efficiency_claim_allowed": false,
+  "total_recorded_gpu_phase_hours": 3.3891890694636104,
+  "total_wrapper_wall_gpu_hours": 3.7069444444444444,
+  "utility_including_bridge_and_load_wall_gpu_hours": 3.2363093256888886,
+  "utility_phase_records": [
+    {
+      "elapsed_seconds": 919.7806554160015,
+      "end_sha256": "ac46f04a01d5d3edda845b19f57109e69cfb3653aba1e751b93c355a35d1d3dc",
+      "maximum_temperature_c": 85.0,
+      "mean_sampled_gpu_utilization_percent": 23.882636655948552,
+      "peak_memory_mib": 10199,
+      "phase": "utility_attempt_01",
+      "start_sha256": "ff88e6dd9652412993736444349360fdefe9afd6814de65cd556d9a40f89964d",
+      "status": "COMPLETE",
+      "telemetry_sha256": "bd83b2bd3448d1a4d8eecf91b764afd6b57e99546b4b652e4e80b7fc1ce0cd2d",
+      "wrapper_wall_seconds": 1012.0
+    },
+    {
+      "elapsed_seconds": 10730.932917063998,
+      "end_sha256": "130af03ef784b9cae4661fd61a799529265622ddb1177628ec21315b4e194ede",
+      "maximum_temperature_c": 85.0,
+      "mean_sampled_gpu_utilization_percent": 26.59390645115148,
+      "peak_memory_mib": 10383,
+      "phase": "utility_attempt_02",
+      "start_sha256": "16153faf9369f6aae1842532d385d937ce9deeb31fefe767f7c26f86c77b4dce",
+      "status": "COMPLETE",
+      "telemetry_sha256": "2ccd1de345afeaf7725cb07361418e0cba4e765294e062fb5514cbf8aaa4e39a",
+      "wrapper_wall_seconds": 11710.0
+    }
+  ],
+  "wrapper_command_records": [
+    {
+      "command": "timeout 3600 bash /mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.phase --limit 16 ",
+      "end": "2026-09-08T12:55:35-04:00",
+      "exit_status": 0,
+      "start": "2026-09-08T12:38:43-04:00",
+      "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T123843-8710.csv",
+      "wall_seconds": 1012.0
+    },
+    {
+      "command": "timeout 28800 bash /mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.phase --limit 368 ",
+      "end": "2026-09-08T16:17:09-04:00",
+      "exit_status": 0,
+      "start": "2026-09-08T13:01:59-04:00",
+      "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T130159-14987.csv",
+      "wall_seconds": 11710.0
+    },
+    {
+      "command": "timeout 900 bash /mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.qualification ",
+      "end": "2026-09-08T12:19:09-04:00",
+      "exit_status": 1,
+      "start": "2026-09-08T12:15:07-04:00",
+      "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T121507-3326.csv",
+      "wall_seconds": 242.0
+    },
+    {
+      "command": "timeout 900 bash /mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.qualification ",
+      "end": "2026-09-08T12:23:42-04:00",
+      "exit_status": 0,
+      "start": "2026-09-08T12:21:29-04:00",
+      "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T122129-4806.csv",
+      "wall_seconds": 133.0
+    },
+    {
+      "command": "timeout 900 bash /mnt/c/Users/bjw-0/Downloads/vlm-forge/bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.recovery_check ",
+      "end": "2026-09-08T13:00:01-04:00",
+      "exit_status": 0,
+      "start": "2026-09-08T12:55:53-04:00",
+      "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T125553-13404.csv",
+      "wall_seconds": 248.0
+    }
+  ],
+  "wrapper_command_records_identity": "f197b0944cf80ddec2ed7ee7366790a210bbd0971324b1cd05cff0d5eaa8b8d1"
+}

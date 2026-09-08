@@ -1,0 +1,17 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "MEASURED",
+  "status": "PRELIMINARY_PACKAGES_INVALID_FOR_RELEASE_RETAINED",
+  "finding": "The default Hatch source-distribution scope included historical artifacts. The earlier extension-only package audit did not establish the required namespace exclusion.",
+  "superseded_audit": "artifacts/v3.3/analysis/SOFTWARE_QUALITY.json package_exposure_violations",
+  "retained_preliminary_package_directories": [
+    "/home/bjw-0/vlm-forge-heavy/v3.3/package-build-initial",
+    "/home/bjw-0/vlm-forge-heavy/v3.3/f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3/software_quality/attempt_02/packages",
+    "/home/bjw-0/vlm-forge-heavy/v3.3/final-package-with-license-attempt_01"
+  ],
+  "correction": "Explicit sdist root allowlist; mandatory wheel and sdist license checks; final software matrix and package audit must pass separately.",
+  "required_replacement_evidence": "SOFTWARE_QUALITY_FINAL.json",
+  "historical_raw_outputs_modified": false,
+  "protected_outcomes_used_for_scientific_tuning": false,
+  "remote_publication": false
+}

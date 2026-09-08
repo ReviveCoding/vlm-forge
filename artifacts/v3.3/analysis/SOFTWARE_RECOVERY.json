@@ -1,0 +1,12 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "MEASURED",
+  "retained_attempts": [
+    {"attempt": "software_quality/attempt_01", "failure": "Ruff formatting of non-frozen recovery helper", "recovery": "Formatting only; measured helper source retained separately."},
+    {"attempt": "software_quality/attempt_03", "failure": "Strict source archive allowlist rejected Hatch's automatically included .gitignore", "recovery": "Permit project ignore-rule metadata; historical artifact namespaces remain forbidden."}
+  ],
+  "heavy_relative_paths": true,
+  "scientific_settings_changed": false,
+  "original_logs_retained": true,
+  "final_matrix_required": "SOFTWARE_QUALITY_FINAL.json"
+}

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import importlib.metadata
 import json
 import os
@@ -16,6 +17,9 @@ from vlmforge.v33.control import ART, ROOT, heavy, identity, now, read, write_on
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--final", action="store_true")
+    args = parser.parse_args()
     quality_root = heavy() / "software_quality"
     directory = quality_root / f"attempt_{len(list(quality_root.glob('attempt_*'))) + 1:02d}"
     directory.mkdir(parents=True)
@@ -98,7 +102,29 @@ def main() -> None:
         or "/data/canonical/" in name
         or "/.env" in name
     ]
+    allowed_sdist_roots = {
+        "src",
+        "tests",
+        "README.md",
+        "LICENSE",
+        "pyproject.toml",
+        "PKG-INFO",
+        ".gitignore",
+    }
+    violations += [
+        name
+        for name in sdist_names
+        if len(Path(name).parts) > 1 and Path(name).parts[1] not in allowed_sdist_roots
+    ]
+    if not any(name.endswith("/licenses/LICENSE") for name in wheel_names):
+        violations.append("wheel_license_missing")
+    if "vlmforge-3.3.0/LICENSE" not in sdist_names:
+        violations.append("sdist_license_missing")
     if violations:
+        write_once(
+            directory / "FAILED.json",
+            {**identity(), "checks": checks, "package_exposure_violations": violations},
+        )
         raise RuntimeError(f"Package exposure audit failed: {violations}")
     clean = directory / "clean_install"
     run("clean_venv", [sys.executable, "-m", "venv", str(clean)])
@@ -143,7 +169,8 @@ def main() -> None:
         "installed_distribution_versions": versions,
         "whole_pipeline_coverage_claim": False,
     }
-    write_once(ART / "analysis/SOFTWARE_QUALITY.json", result)
+    record_name = "SOFTWARE_QUALITY_FINAL.json" if args.final else "SOFTWARE_QUALITY.json"
+    write_once(ART / "analysis" / record_name, result)
     print(json.dumps({"status": "PASS", "wheel": str(wheel), "sdist": str(sdist)}, indent=2))
 
 

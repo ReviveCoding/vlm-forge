@@ -1,0 +1,83 @@
+{
+  "baseline_spearman": {
+    "gradient_alignment": -0.012466622493581,
+    "ground_truth_loss": 0.11675087314773999,
+    "student_entropy": 0.16479031738496489,
+    "student_teacher_jsd": 0.13137588586348378,
+    "teacher_correctness_diagnostic": -0.060969128875458065
+  },
+  "canonical_sha256": "c3794dccf29b623f4696f3fa6fcef5971ca63a9ecb6a49c661802076ffdc0d60",
+  "checks": {
+    "all_finite": true,
+    "harmful_mass": true,
+    "no_protected_access": true,
+    "positive_mass": true,
+    "prefix_hash_replay": true,
+    "raw_logits_hash_replay": true,
+    "scale_sign_agreement": true,
+    "scale_spearman": false,
+    "valid_labels": true
+  },
+  "decision": "SCIENTIFICALLY_VALID_NEGATIVE",
+  "evidence_class": "DERIVED",
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "labels": 384,
+  "mapping_sha256": "074f778688cb71e25140eaead578a5309a041068de89049a074ba760a9874059",
+  "material_harmful": 188,
+  "material_positive": 177,
+  "optional_baselines": "influence_and_reducible_holdout_loss_not_run_resource_priority",
+  "oracle_authorized": false,
+  "outlier_rate": 0.0,
+  "project": "VLM-Forge 3.3",
+  "protected_accessed": false,
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "raw_sha256": "2f51ddee57eaf77b74d7e9fe2077cbbbc87cf640149a1af908e792bb50c1f765",
+  "reference_summary": {
+    "25%": -0.013268550229440734,
+    "50%": -0.00039624970850127283,
+    "75%": 0.010436630752337805,
+    "count": 384.0,
+    "max": 0.10702341684373096,
+    "mean": -0.001363980728741332,
+    "min": -0.1118132434785366,
+    "std": 0.02355861491575417
+  },
+  "scale_magnitude_ratio_median": 1.2235585400830846,
+  "sign_agreement_between_scales": 0.6770833333333334,
+  "small_summary": {
+    "25%": -0.009473095662542619,
+    "50%": -0.0005184088104215334,
+    "75%": 0.009721645802414969,
+    "count": 384.0,
+    "max": 0.07146092864422826,
+    "mean": -0.0009086968892303796,
+    "min": -0.07341495573200518,
+    "std": 0.01912527869480521
+  },
+  "spearman_between_scales": 0.48695894510189547,
+  "update_norms": {
+    "eta_reference": {
+      "25%": 0.019999999543108812,
+      "50%": 0.019999999972301608,
+      "75%": 0.020000000387774816,
+      "count": 384.0,
+      "max": 0.02000000142830077,
+      "mean": 0.01999999996718838,
+      "min": 0.019999998689424984,
+      "std": 5.259889201304946e-10
+    },
+    "eta_small": {
+      "25%": 0.009999999789078583,
+      "50%": 0.009999999993149373,
+      "75%": 0.010000000188444193,
+      "count": 384.0,
+      "max": 0.010000000828991846,
+      "mean": 0.00999999999148863,
+      "min": 0.009999999307667123,
+      "std": 2.722410662092472e-10
+    }
+  }
+}

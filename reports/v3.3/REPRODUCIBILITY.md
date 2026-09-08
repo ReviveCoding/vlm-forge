@@ -38,3 +38,9 @@ terminal completed study.
 Unit tests verify data determinism/semantics and record-prefix integrity.
 GPU utility measurements remain empirical runtime evidence, not a claim of
 complete unit coverage. Hosted CPU checks do not represent GPU retraining.
+
+Final software/package checks are in `artifacts/v3.3/analysis/SOFTWARE_QUALITY_FINAL.json`.
+Earlier broad source archives are retained but invalid for release, as recorded
+in `PACKAGE_EXPOSURE_CORRECTION.json`. The corrected installable package includes
+source, tests, package metadata and license text only. The separate audited local
+research release includes the allowlisted V3.3 reports and control evidence.

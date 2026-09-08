@@ -59,7 +59,7 @@ def included(path: Path) -> bool:
 def build() -> dict[str, Any]:
     storage()
     terminal_analysis = read(ART / "analysis/FINAL_STATISTICS.json")
-    quality = read(ART / "analysis/SOFTWARE_QUALITY.json")
+    quality = read(ART / "analysis/SOFTWARE_QUALITY_FINAL.json")
     integrity = read(ART / "analysis/INTEGRITY_AUDITS.json")
     if not quality["all_required_checks_pass"] or integrity["status"] != "PASS":
         raise RuntimeError("Release requires completed software and integrity audits")

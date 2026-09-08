@@ -4,6 +4,21 @@ V3.3 is a new direct-counterfactual-held-out-utility protocol on `v3.3-followup`
 It tests utility stability, then an oracle's downstream benefit, before allowing
 learned gating or confirmatory training. Negative results are valid completion.
 
+## V3.3 result
+
+V3.3 concludes **COMPLETE_ITERATE_NEW_PROTOCOL** at CP02. All 384 planned
+counterfactual utility labels were measured. Cross-scale Spearman was **0.48696**,
+below the predeclared **0.50** minimum; sign agreement was 0.67708, with 177
+materially positive and 188 materially harmful cases. The stability gate did not
+pass, so oracle and learned-gate training were prohibited. This is not evidence
+of M20 efficacy or teacher efficiency. No V3.3 protected data was generated or
+accessed, and the threshold was not relaxed after seeing the result.
+
+See the [V3.3 technical report](reports/v3.3/VLM_FORGE_TECHNICAL_REPORT.md) and
+[claim ledger](reports/v3.3/CLAIM_LEDGER.md). The neighborhood and low-precision
+execution limitations are part of the result; this does not establish universal
+instability of direct training utility.
+
 The [V3.3 execution specification](VLMFORGE_CODEX_MASTER_V3_3.md) is authoritative.
 See [current checkpoint status](reports/v3.3/CHECKPOINT_STATUS.md),
 [resource review](reports/v3.3/RESOURCE_REVIEW.md), and

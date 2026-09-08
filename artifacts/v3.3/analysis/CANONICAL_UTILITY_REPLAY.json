@@ -1,0 +1,11 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "MEASURED",
+  "status": "PASS",
+  "records": 384,
+  "raw_sha256": "2f51ddee57eaf77b74d7e9fe2077cbbbc87cf640149a1af908e792bb50c1f765",
+  "parquet_sha256": "c3794dccf29b623f4696f3fa6fcef5971ca63a9ecb6a49c661802076ffdc0d60",
+  "duckdb_sha256": "21df7a3d616ffdc4a04351fea1c48f4ce805815ae19e40ff9c9b2bb45f594bd8",
+  "parquet_duckdb_raw_exact_replay": true,
+  "method": "Read-only DuckDB table and Parquet DataFrame exact equality; deserialize every canonical raw_record_json and compare in order with all raw JSONL records; replay qualification hashes."
+}

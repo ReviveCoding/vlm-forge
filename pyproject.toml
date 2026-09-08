@@ -49,6 +49,9 @@ vlmforge = "vlmforge.cli:main"
 [tool.hatch.build.targets.wheel]
 packages = ["src/vlmforge"]
 
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/LICENSE", "/pyproject.toml"]
+
 [tool.ruff]
 line-length = 100
 target-version = "py310"

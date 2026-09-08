@@ -1,0 +1,11 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "MEASURED",
+  "status": "FAILED_RETAINED",
+  "command": "bash bootstrap/vlmforge-v33-run.sh -m vlmforge.v33.release",
+  "exit_status": 1,
+  "exception": "FileNotFoundError: /mnt/c/Users/bjw-0/Downloads/vlm-forge/LICENSE",
+  "partial_directory": "/home/bjw-0/vlm-forge-heavy/v3.3/f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3/releases/.building-084tscrx",
+  "recovery": "Added the Apache-2.0 text already designated by project pyproject.toml and historical PROJECT_LICENSE_NOTICE.md; no license selection or scientific change.",
+  "historical_or_frozen_scientific_bytes_modified": false
+}

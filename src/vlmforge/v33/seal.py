@@ -88,7 +88,7 @@ def prepare_analysis_outputs() -> None:
 
 def main() -> None:
     statistics = read(ART / "analysis/FINAL_STATISTICS.json")
-    quality = read(ART / "analysis/SOFTWARE_QUALITY.json")
+    quality = read(ART / "analysis/SOFTWARE_QUALITY_FINAL.json")
     integrity = read(ART / "analysis/INTEGRITY_AUDITS.json")
     release = read(ART / "release/LOCAL_RELEASE.json")
     if (

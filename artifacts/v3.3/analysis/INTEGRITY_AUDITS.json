@@ -1,0 +1,20 @@
+{
+  "evidence_class": "MEASURED",
+  "failures": [],
+  "frozen_bytes_replayed": 13,
+  "heavy_free_gib": 816.7809638977051,
+  "historical_artifact_hashes_replayed": 22,
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "project": "VLM-Forge 3.3",
+  "project_checkpoints_replayed": 3,
+  "protected_data_accessed": false,
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "raw_utility_sha256": "2f51ddee57eaf77b74d7e9fe2077cbbbc87cf640149a1af908e792bb50c1f765",
+  "status": "PASS",
+  "timestamp": "2026-09-08T20:17:29.953507+00:00",
+  "utility_records_replayed": 384,
+  "windows_free_gib": 70.1740837097168
+}
