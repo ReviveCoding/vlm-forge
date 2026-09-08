@@ -1,0 +1,30 @@
+{
+  "canonical_duckdb_sha256": "34e2a70f216648cb59e9dd70eaeaec07bae5d9d0e0b9c4e02078306beb6f9433",
+  "config_sha256": "05750a54e48ddcd92ed7e4af9c89cb6d1aee9abad58f6c42f3ca5ca4fb345b13",
+  "created_at": "2026-09-08T16:36:21.218766+00:00",
+  "evidence_class": "MEASURED",
+  "gate_template_group_disjoint": true,
+  "generator_sha256": "7a9383931b5bf7a0dd4ce2eae582677063bf2219caadf2a4d168f37fbc023206",
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "neighborhood_exclusion_violations": 0,
+  "neighborhoods_sha256": "074f778688cb71e25140eaead578a5309a041068de89049a074ba760a9874059",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.3/f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3/data/development",
+  "project": "VLM-Forge 3.3",
+  "protected_rows_generated": 0,
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "roles": {
+    "v33_bridge": 4000,
+    "v33_candidates": 1000,
+    "v33_long_horizon": 1000,
+    "v33_neighborhood": 1000,
+    "v33_opd": 2000
+  },
+  "rows": 9000,
+  "rows_sha256": "7ff069bdf121dddeafe1a1104750507b67e53553c4083db3bfd5510cec0dae91",
+  "unique_image_hashes": 9000,
+  "unique_semantic_instances": 9000,
+  "utility_labels_planned": 384
+}

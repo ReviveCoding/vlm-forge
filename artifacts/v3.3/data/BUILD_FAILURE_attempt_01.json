@@ -1,0 +1,13 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "MEASURED",
+  "status": "MAPPING_NOT_FROZEN_DATA_ROWS_COMPLETE",
+  "error": "Insufficient eligible neighborhood for v33-v33_candidates-geometry-00000",
+  "complete_rows": 9000,
+  "rows_sha256": "7ff069bdf121dddeafe1a1104750507b67e53553c4083db3bfd5510cec0dae91",
+  "original_contract_sha256": "6713736174f07455f232bb3a8d49afc781be9ab1caa4f4cc5fa651e7ccedc034",
+  "geometry_diagnostic": {"neighbors": 125, "maximum_dhash_distance": 4, "maximum_pixel_mad": 0.0166794303804636, "eligible_visual_pairs": 0},
+  "utility_labels_measured": 0,
+  "protected_access": false,
+  "recovery": "Retain all raw rows and exclusion thresholds. Before label measurement, predeclare deterministic cross-family stratum fallback; independently replay final mapping."
+}

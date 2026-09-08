@@ -1,0 +1,31 @@
+{
+  "candidate_order_replay": true,
+  "cross_role_semantic_overlap": 0,
+  "evidence_class": "MEASURED",
+  "exact_mapping_replay": true,
+  "gate_template_groups_disjoint": true,
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "leakage_violations": 0,
+  "maximum_neighborhood_reuse": 11,
+  "neighborhoods": 384,
+  "project": "VLM-Forge 3.3",
+  "protected_access": false,
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "raw_mapping_sha256": "074f778688cb71e25140eaead578a5309a041068de89049a074ba760a9874059",
+  "rows": 9000,
+  "rows_sha256": "7ff069bdf121dddeafe1a1104750507b67e53553c4083db3bfd5510cec0dae91",
+  "same_task_neighbor_count_distribution": {
+    "0": 232,
+    "1": 17,
+    "2": 17,
+    "3": 4,
+    "4": 114
+  },
+  "semantic_instances": 9000,
+  "status": "PASS",
+  "timestamp": "2026-09-08T16:38:06.124802+00:00",
+  "unique_neighbors": 947
+}

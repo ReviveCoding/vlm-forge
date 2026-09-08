@@ -1,0 +1,22 @@
+schema_version: 1
+contract_id: v33-mc-conditional-option-likelihood-v1
+scope: [MMLU, ARC-Challenge]
+historical_semantics: research/v3.2/EVAL_CONTRACT.yaml
+score: mean_log_probability_of_candidate_option_label_continuation
+tie: lowest_index_and_record_tie
+labels: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+dtype: float32
+device: cuda:0
+fixtures: research/v3.2/eval_fixtures.json
+fixture_provenance: synthetic_development_only_no_protected_outputs
+repeat_tolerance: 0.000001
+batch_tolerance: 0.0001
+batch_sizes: [1, 4]
+minimum_accuracy: 0.75
+minimum_semantic_order_agreement: 0.75
+cpu_gpu_parity: synthetic_fp32_kernel_only
+cpu_gpu_tolerance: 0.000001
+parser: never_invoked
+answer_key: never_supplied_to_scoring_function
+missing_output: incorrect_and_retained
+nonfinite_output: invalidate

@@ -1,0 +1,27 @@
+schema_version: 1
+status: PREDECLARED_BEFORE_MEASUREMENT
+size: 8
+source_role: v33_neighborhood
+selection_seed: 3303307
+selection: deterministic_hash_order_with_family_difficulty_layout_strata
+preferred_composition: [2_same_family_same_difficulty, 2_same_family_other_difficulty, 4_other_families]
+unavailable_stratum_fallback: fill_to_eight_from_eligible_pool_by_lowest_family_count_then_lowest_difficulty_count_then_lowest_template_count_then_frozen_hash_order
+fallback_reason: strong_near_duplicate_exclusions_leave_no_same_family_geometry_neighbors
+fallback_decided_before_mapping_freeze_and_labels: true
+report_actual_composition: required
+interpretation: stratified_heldout_transfer_neighborhood_not_guaranteed_same_task_locality
+exclusions:
+  - candidate_id
+  - identical_semantic_template_instance_hash
+  - exact_image_sha256
+  - perceptual_dhash_distance_at_most_4
+  - normalized_image_mean_absolute_difference_below_0_015
+  - same_normalized_answer
+  - protected_data
+duplicate_definition: semantic_content_hash_excludes_cosmetic_layout_and_seed
+gate_groups: task_family_difficulty_layout_template
+gate_train_layouts: [0, 1]
+gate_calibration_layouts: [2]
+gate_test_layouts: [3]
+mapping_commit: immutable_JSON_plus_SHA256_before_any_CUDA_utility_measurement
+neighborhood_reuse: allowed_and_reported_no_independence_claim_for_shared_rows

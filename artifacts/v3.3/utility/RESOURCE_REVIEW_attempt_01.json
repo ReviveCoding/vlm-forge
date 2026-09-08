@@ -1,0 +1,18 @@
+{
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "evidence_class": "PROJECTED",
+  "basis": "Elapsed-time fields only from the first 16 measured candidates; no utility outcomes used for resource decisions",
+  "measured_candidates": 16,
+  "mean_candidate_seconds": 41.963249399687356,
+  "median_candidate_seconds": 51.210696990499855,
+  "remaining_candidates": 368,
+  "remaining_hours_at_observed_mean": 4.289576605301375,
+  "remaining_hours_at_slowest_observed": 7.293132598946686,
+  "limitation": "The initial frozen-order prefix is not representative of all task families; this is a projection, not a runtime guarantee",
+  "bounded_next_phase_hours": 8,
+  "decision": "Retain all 384 planned labels, both eta values, all exclusion rules and hard-gate thresholds. Optional influence/reducible-holdout-loss breadth remains deferred.",
+  "cpu_thread_change": false,
+  "separate_process_recovery": "EXACT_REPLAY_PASS",
+  "checkpointing": "Append-only fsynced complete-candidate records, chained prefix hash and fixed base adapter; each candidate is a recovery boundary",
+  "protected_access": false
+}

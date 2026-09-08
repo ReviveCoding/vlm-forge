@@ -21,6 +21,12 @@ data/canonical/
 # Large model artifacts
 checkpoints/
 artifacts/**/checkpoints/
+!artifacts/v3.3/checkpoints/
+!artifacts/v3.3/checkpoints/**/
+!artifacts/v3.3/checkpoints/**/*.json
+!artifacts/v3.3/checkpoints/**/*.jsonl
+!artifacts/v3.3/checkpoints/**/*.txt
+!artifacts/v3.3/checkpoints/**/*.md
 artifacts/**/large_outputs/
 *.safetensors
 *.ckpt

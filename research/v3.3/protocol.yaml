@@ -1,0 +1,12 @@
+schema_version: 1
+project: VLM-Forge 3.3
+protocol_name: direct-counterfactual-heldout-utility-v1
+historical_v32_commit: 0e5c1d794c9e4dc0792e0e80bc7e1ac6c8969fb4
+scientific_seed: 33033
+student_revision: 89644892e4d85e24eaac8bacfd4f463576704203
+teacher_revision: ebb281ec70b05090aa6165b016eac8ec08e71b17
+protected_generation_requires: V33-CP07
+primary_comparison: [M3, M20]
+secondary_comparison: [M3, M21]
+historical_protected_outcomes_forbidden: true
+remote_publication: false

@@ -1,0 +1,17 @@
+schema_version: 1
+seed: 33033
+roles:
+  v33_bridge: 4000
+  v33_opd: 2000
+  v33_candidates: 1000
+  v33_neighborhood: 1000
+  v33_long_horizon: 1000
+utility_splits: {train: 256, calibration: 64, test: 64}
+bridge:
+  steps: 64
+  seed: 330331
+  learning_rate: 0.0001
+  lora: {r: 8, alpha: 16, dropout: 0.10, targets: [q_proj, v_proj]}
+image_max_pixels: 50176
+max_completion_tokens: 16
+protected_rows: 0

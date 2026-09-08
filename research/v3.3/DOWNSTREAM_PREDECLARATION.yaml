@@ -1,0 +1,50 @@
+schema_version: 1
+status: PREDECLARED_DURING_LABEL_COLLECTION_BEFORE_AGGREGATE_OUTCOME_REVIEW
+oracle_optimizer:
+  method: normalized_gradient_descent
+  adapter_step_l2: 0.02
+  rationale: match_the_operator_defining_direct_utility
+  dropout_during_kd_gradient: 0.0
+  stochasticity: seed_specific_candidate_order
+oracle_policies:
+  drop_harmful: accept_fixed_base_utility_greater_than_minus_0_001
+  clipped_positive_soft_weight: sample_positive_candidates_weight_step_by_clip_utility_over_train_positive_median_0_1_2_0
+  top_utility: use_top_quartile_of_frozen_candidate_pool
+  selection_and_ties: frozen_candidate_id_order_then_seeded_shuffle
+  stale_label_disclosure: labels_remain_fixed_base_measurements_not_relabelled_strict_current_policy_utilities
+gate:
+  families:
+    ridge: {alpha: 1.0}
+    random_forest: {n_estimators: 200, max_depth: 6, min_samples_leaf: 5}
+    mlp: {hidden_layer_sizes: [32], alpha: 0.1, max_iter: 500}
+  random_seed: 330334
+  selection: minimum_calibration_RMSE_before_test_once
+  teacher_informed_features: [student_entropy, student_margin, teacher_entropy, teacher_margin, student_teacher_jsd, first_token_agreement, completion_length, task_family, difficulty]
+  student_only_features: [student_entropy, student_margin, completion_length, task_family, difficulty]
+  prohibited_deployable_features: [ground_truth_loss, teacher_correctness, gradient_alignment, direct_utility, answer]
+  heldout_minimum_spearman: 0.25
+  heldout_minimum_sign_accuracy: 0.60
+  heldout_minimum_material_harmful_rejection: 0.50
+  downstream_minimum_oracle_benefit_fraction: 0.50
+  downstream_minimum_relative_loss_improvement: 0.01
+  require_at_least_two_of_three_seeds_positive: true
+retention:
+  candidates: [none, text_replay, KL_anchor, replay_plus_KL]
+  select: lowest_overhead_strategy_meeting_development_retention_noninferiority
+  strategy_selection_requires_development_data_license_qualification: true
+long_horizon:
+  ladder: [32, 64, 128, 256]
+  selection_uses: uniform_M3_only
+  stop_rule: first_doubling_with_relative_development_CE_improvement_below_0_01_and_no_retention_regression
+  fallback: 256_if_no_plateau
+  compare_M20_at_selected_horizon: required
+confirmatory:
+  minimum_seed_count: 3
+  five_seeds_only_if_prefreeze_resource_review_permits: true
+  candidate_seeds: [330341, 330342, 330343, 330344, 330345]
+  final_seed_list_and_primary_endpoint: must_be_frozen_at_CP06_before_confirmatory_runs
+prohibited:
+  - oracle_before_CP02_PASS
+  - learned_gate_before_CP03_PASS
+  - full_M20_before_CP04_PASS
+  - protected_generation_or_access_before_CP07_PASS

@@ -1,0 +1,39 @@
+schema_version: 1
+unknown_policy: fail_closed
+verified_on: 2026-09-08
+records:
+  - asset: Qwen/Qwen3-VL-2B-Instruct
+    kind: model_weights
+    state: VERIFIED_ALLOWED
+    license: Apache-2.0
+    revision: 89644892e4d85e24eaac8bacfd4f463576704203
+    source: https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct/blob/89644892e4d85e24eaac8bacfd4f463576704203/README.md
+    training: true
+    evaluation: true
+    release_weights: false
+  - asset: Qwen/Qwen3-VL-4B-Instruct
+    kind: model_weights
+    state: VERIFIED_ALLOWED
+    license: Apache-2.0
+    revision: ebb281ec70b05090aa6165b016eac8ec08e71b17
+    source: https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/blob/ebb281ec70b05090aa6165b016eac8ec08e71b17/README.md
+    training: true
+    evaluation: true
+    release_weights: false
+  - asset: ForgeMM-V3.3
+    kind: project_generated_code_and_data
+    state: VERIFIED_ALLOWED
+    license: Apache-2.0
+    source: LICENSE
+    training: true
+    evaluation: true
+    redistribution: true
+  - asset: Transformers_TRL_PEFT
+    kind: library_code
+    state: VERIFIED_ALLOWED
+    license: Apache-2.0
+    source: installed_distribution_license_metadata_and_files
+    note: Recheck installed versions in CP01; no official TRL backend support claim.
+excluded:
+  - {asset: We-Math 2.0, state: UNKNOWN, used: false}
+  - {asset: MathVision_MMLU_ARC, state: PENDING_V33_LICENSE_REQUALIFICATION, used: false}

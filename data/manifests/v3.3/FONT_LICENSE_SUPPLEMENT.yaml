@@ -1,0 +1,10 @@
+schema_version: 1
+asset: DejaVuSans.ttf
+kind: rendering_font
+path: /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+license_source: /usr/share/doc/fonts-dejavu-core/copyright
+license: Bitstream-Vera-with-public-domain-DejaVu-changes
+state: VERIFIED_ALLOWED
+scope: use_installed_unmodified_font_to_render_synthetic_images
+font_redistribution_in_release: false
+debian_packaging_code_redistributed: false

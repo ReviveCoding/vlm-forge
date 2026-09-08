@@ -1,0 +1,1042 @@
+{
+  "backend": {
+    "adapter_hashes": {
+      "README.md": "8cbef28f616a601964c94bd444dea3bd48a08c2b1f9acd1aaecdba135e7c42e7",
+      "adapter_config.json": "e112de94a3a7326c17d97202365c7d154d5a93ef4dc9ea61eb227c16c6f57a97",
+      "adapter_model.safetensors": "3c1245a4cd942a495e10bc929c4248927e3c0fbde8805de2f8dafab68bed2693"
+    },
+    "adapter_reload_generation_equal": true,
+    "adapter_saved": true,
+    "all_finite": true,
+    "backward": true,
+    "candidate_id": "v33_qwen3_vl_engineering_requalification",
+    "chat_template_correct": true,
+    "config_hash": "f77d36eb8a478a52037cecb1d49f5c32c707f6dbf75588ec478d4378fc113eff",
+    "device": "cuda:0",
+    "device_name": "NVIDIA GeForce RTX 4090 Laptop GPU",
+    "distillation_divergence": "JSD_beta_0.5",
+    "distillation_loss": 2.1028810692769184e-08,
+    "downstream_quality_consulted": false,
+    "elapsed_seconds": 37.692312,
+    "evidence_class": "MEASURED",
+    "forward": true,
+    "gradient_norm": 8.0355414411315e-07,
+    "lora_injection": true,
+    "optimizer_step": true,
+    "parameter_update_norm": 1.6603515859969775e-06,
+    "peak_allocated_bytes": 7648045056,
+    "peak_reserved_bytes": 8845787136,
+    "processor_correct": true,
+    "scientific_backend": "transformers_trl_peft",
+    "student": {
+      "dtype": "bfloat16",
+      "expected_output_vocab_size": 151936,
+      "local_path": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-2B-Instruct-89644892",
+      "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+      "peft": {
+        "alpha": 16,
+        "dropout": 0.0,
+        "method": "LoRA",
+        "r": 8,
+        "targets": [
+          "q_proj",
+          "v_proj"
+        ]
+      },
+      "revision": "89644892e4d85e24eaac8bacfd4f463576704203"
+    },
+    "student_completion_token_ids": [
+      [
+        22,
+        151645
+      ]
+    ],
+    "student_generation_deterministic": true,
+    "student_output": [
+      "7"
+    ],
+    "student_snapshot_hash": "259f27e95b5034972f4cf65258745bf6fd28f7df06b63af9daccf18f47d24186",
+    "student_tokenizer": {
+      "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+      "eos_token_id": 151645,
+      "length": 151669,
+      "pad_token_id": 151643,
+      "vocab_size": 151643,
+      "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+    },
+    "teacher": {
+      "expected_output_vocab_size": 151936,
+      "local_path": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-4B-Instruct-ebb281ec",
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "quantization": {
+        "bits": 4,
+        "compute_dtype": "bfloat16",
+        "type": "nf4"
+      },
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+    },
+    "teacher_scoring": true,
+    "teacher_snapshot_hash": "0cf77b6ef4825c00ec60a3e16d7c3933d2dacecee33272503a000456ce1e322b",
+    "teacher_tokenizer": {
+      "chat_template_hash": "03f40b433e3c55503d6ce2ec4678e01dcd2c67fb958d9df0b4deb636a8da20a1",
+      "eos_token_id": 151645,
+      "length": 151669,
+      "pad_token_id": 151643,
+      "vocab_size": 151643,
+      "vocabulary_hash": "c96fa22dee2dd9c98c4f0c73ea423e21907bc96abda81fa5c6b2e24a670c66bf"
+    },
+    "timestamp_end": "2026-09-08T16:23:27.982696+00:00",
+    "timestamp_start": "2026-09-08T16:22:50.290384+00:00",
+    "token_state_alignment": true,
+    "torch": "2.14.0+cu130",
+    "trainable_parameters": 1605632,
+    "transformers": "5.16.1",
+    "trl": "1.12.0",
+    "vocab_compatible": true
+  },
+  "checks": {
+    "accuracy": true,
+    "adapter_reload_generation_equal": true,
+    "all_finite": true,
+    "backward": true,
+    "batch": true,
+    "choice_order": true,
+    "finite": true,
+    "forward": true,
+    "jsd_kl_finite_gradient": true,
+    "kernel_parity": true,
+    "no_answer_key_argument": true,
+    "optimizer_step": true,
+    "parser_independent": true,
+    "qlora": true,
+    "repeat": true,
+    "token_state_alignment": true,
+    "vocab_compatible": true,
+    "vram_below_physical": true
+  },
+  "code_license_metadata": {
+    "peft": "Apache",
+    "transformers": "Apache 2.0 License",
+    "trl": ""
+  },
+  "evaluator": {
+    "checks": {
+      "accuracy": true,
+      "batch": true,
+      "choice_order": true,
+      "finite": true,
+      "kernel_parity": true,
+      "no_answer_key_argument": true,
+      "parser_independent": true,
+      "repeat": true
+    },
+    "parity": {
+      "cpu_values": [
+        -0.40699949860572815,
+        -0.9245234131813049
+      ],
+      "gpu_values": [
+        -0.40699949860572815,
+        -0.9245234131813049
+      ],
+      "maximum_absolute_difference": 0.0,
+      "method": "synthetic_float32_log_softmax_gather"
+    },
+    "raw_sha256": "dedcbdc514af7f600ca06f782733f98001a2a4f6da6f01ac47b19532998522ff",
+    "records": [
+      {
+        "answer_key_passed_to_scorer": false,
+        "batch_drift": 1.33514404296875e-05,
+        "correct": true,
+        "finite": true,
+        "fixture_id": "mmlu_shape_arithmetic",
+        "identity_files": {
+          "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+          "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+        },
+        "original": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -23.309328079223633
+            ],
+            [
+              0.0
+            ],
+            [
+              -27.02773666381836
+            ],
+            [
+              -25.336383819580078
+            ]
+          ],
+          "normalized_option_scores": [
+            -23.309328079223633,
+            0.0,
+            -27.02773666381836,
+            -25.336383819580078
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is 2 + 2?\nA. 3\nB. 4\nC. 5\nD. 6\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "c1208a060cba3f1c0ed6c7c4a54d328dde7fbb271a04aeb336c51d1c18ddab9c",
+          "tie": false
+        },
+        "parser_calls": 0,
+        "project": "VLM-Forge 3.3",
+        "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+        "repeat": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -23.309328079223633
+            ],
+            [
+              0.0
+            ],
+            [
+              -27.02773666381836
+            ],
+            [
+              -25.336383819580078
+            ]
+          ],
+          "normalized_option_scores": [
+            -23.309328079223633,
+            0.0,
+            -27.02773666381836,
+            -25.336383819580078
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is 2 + 2?\nA. 3\nB. 4\nC. 5\nD. 6\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "c1208a060cba3f1c0ed6c7c4a54d328dde7fbb271a04aeb336c51d1c18ddab9c",
+          "tie": false
+        },
+        "repeat_drift": 0.0,
+        "reverse": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -24.752763748168945
+            ],
+            [
+              -24.094600677490234
+            ],
+            [
+              0.0
+            ],
+            [
+              -21.802350997924805
+            ]
+          ],
+          "normalized_option_scores": [
+            -24.752763748168945,
+            -24.094600677490234,
+            0.0,
+            -21.802350997924805
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is 2 + 2?\nA. 6\nB. 5\nC. 4\nD. 3\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "cc73e096c4596897bc38dc80f6fc020e5932f0d2e3110172fa8105d049ab7b36",
+          "tie": false
+        },
+        "reverse_correct": true,
+        "semantic_agreement": true,
+        "singleton": {
+          "batch_size": 1,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -23.30933380126953
+            ],
+            [
+              0.0
+            ],
+            [
+              -27.027727127075195
+            ],
+            [
+              -25.33637046813965
+            ]
+          ],
+          "normalized_option_scores": [
+            -23.30933380126953,
+            0.0,
+            -27.027727127075195,
+            -25.33637046813965
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is 2 + 2?\nA. 3\nB. 4\nC. 5\nD. 6\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "c1208a060cba3f1c0ed6c7c4a54d328dde7fbb271a04aeb336c51d1c18ddab9c",
+          "tie": false
+        }
+      },
+      {
+        "answer_key_passed_to_scorer": false,
+        "batch_drift": 1.52587890625e-05,
+        "correct": true,
+        "finite": true,
+        "fixture_id": "mmlu_shape_geography",
+        "identity_files": {
+          "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+          "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+        },
+        "original": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.63836669921875
+            ],
+            [
+              -29.48278045654297
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.054851531982422
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.63836669921875,
+            -29.48278045654297,
+            0.0,
+            -25.054851531982422
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is the capital city of France?\nA. Berlin\nB. Madrid\nC. Paris\nD. Rome\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3749aa6bb928119abd36568118f34ce8a2a7b07744fe50e657b258b97a4a88dd",
+          "tie": false
+        },
+        "parser_calls": 0,
+        "project": "VLM-Forge 3.3",
+        "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+        "repeat": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.63836669921875
+            ],
+            [
+              -29.48278045654297
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.054851531982422
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.63836669921875,
+            -29.48278045654297,
+            0.0,
+            -25.054851531982422
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is the capital city of France?\nA. Berlin\nB. Madrid\nC. Paris\nD. Rome\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3749aa6bb928119abd36568118f34ce8a2a7b07744fe50e657b258b97a4a88dd",
+          "tie": false
+        },
+        "repeat_drift": 0.0,
+        "reverse": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -27.334917068481445
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.40151596069336
+            ],
+            [
+              -25.81499671936035
+            ]
+          ],
+          "normalized_option_scores": [
+            -27.334917068481445,
+            0.0,
+            -25.40151596069336,
+            -25.81499671936035
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is the capital city of France?\nA. Rome\nB. Paris\nC. Madrid\nD. Berlin\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "be6da31120bb3be37d75f301a32b4b491fd73c724ab30eb55e38137534e79928",
+          "tie": false
+        },
+        "reverse_correct": true,
+        "semantic_agreement": true,
+        "singleton": {
+          "batch_size": 1,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.638381958007812
+            ],
+            [
+              -29.4827938079834
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.05484962463379
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.638381958007812,
+            -29.4827938079834,
+            0.0,
+            -25.05484962463379
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhat is the capital city of France?\nA. Berlin\nB. Madrid\nC. Paris\nD. Rome\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3749aa6bb928119abd36568118f34ce8a2a7b07744fe50e657b258b97a4a88dd",
+          "tie": false
+        }
+      },
+      {
+        "answer_key_passed_to_scorer": false,
+        "batch_drift": 2.6702880859375e-05,
+        "correct": true,
+        "finite": true,
+        "fixture_id": "arc_shape_science",
+        "identity_files": {
+          "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+          "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+        },
+        "original": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.291858673095703
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.385774612426758
+            ],
+            [
+              -25.722204208374023
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.291858673095703,
+            0.0,
+            -25.385774612426758,
+            -25.722204208374023
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich formula represents water?\nA. CO2\nB. H2O\nC. NaCl\nD. O2\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3bd632e18a018f641f3e06cd34382b3d8110d9f87aee44299b17ebc9c91b1ef8",
+          "tie": false
+        },
+        "parser_calls": 0,
+        "project": "VLM-Forge 3.3",
+        "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+        "repeat": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.291858673095703
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.385774612426758
+            ],
+            [
+              -25.722204208374023
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.291858673095703,
+            0.0,
+            -25.385774612426758,
+            -25.722204208374023
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich formula represents water?\nA. CO2\nB. H2O\nC. NaCl\nD. O2\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3bd632e18a018f641f3e06cd34382b3d8110d9f87aee44299b17ebc9c91b1ef8",
+          "tie": false
+        },
+        "repeat_drift": 0.0,
+        "reverse": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -25.940719604492188
+            ],
+            [
+              -28.720735549926758
+            ],
+            [
+              0.0
+            ],
+            [
+              -24.4815616607666
+            ]
+          ],
+          "normalized_option_scores": [
+            -25.940719604492188,
+            -28.720735549926758,
+            0.0,
+            -24.4815616607666
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich formula represents water?\nA. O2\nB. NaCl\nC. H2O\nD. CO2\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "bf0111b23b816b0e70e20d8c86efc7e56c6741c6f87469024386fe6ab5c12a31",
+          "tie": false
+        },
+        "reverse_correct": true,
+        "semantic_agreement": true,
+        "singleton": {
+          "batch_size": 1,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -26.29186248779297
+            ],
+            [
+              0.0
+            ],
+            [
+              -25.385801315307617
+            ],
+            [
+              -25.72222900390625
+            ]
+          ],
+          "normalized_option_scores": [
+            -26.29186248779297,
+            0.0,
+            -25.385801315307617,
+            -25.72222900390625
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich formula represents water?\nA. CO2\nB. H2O\nC. NaCl\nD. O2\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "3bd632e18a018f641f3e06cd34382b3d8110d9f87aee44299b17ebc9c91b1ef8",
+          "tie": false
+        }
+      },
+      {
+        "answer_key_passed_to_scorer": false,
+        "batch_drift": 2.86102294921875e-05,
+        "correct": true,
+        "finite": true,
+        "fixture_id": "arc_shape_classification",
+        "identity_files": {
+          "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+          "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+        },
+        "original": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -21.318435668945312
+            ],
+            [
+              -26.318439483642578
+            ],
+            [
+              -1.1920928244535389e-07
+            ],
+            [
+              -23.614397048950195
+            ]
+          ],
+          "normalized_option_scores": [
+            -21.318435668945312,
+            -26.318439483642578,
+            -1.1920928244535389e-07,
+            -23.614397048950195
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich number is odd?\nA. 2\nB. 4\nC. 7\nD. 8\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "edf0502ca97579bdc7d9459e9cb72b325237ad314125d96eb5b4236c4fa85667",
+          "tie": false
+        },
+        "parser_calls": 0,
+        "project": "VLM-Forge 3.3",
+        "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+        "repeat": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -21.318435668945312
+            ],
+            [
+              -26.318439483642578
+            ],
+            [
+              -1.1920928244535389e-07
+            ],
+            [
+              -23.614397048950195
+            ]
+          ],
+          "normalized_option_scores": [
+            -21.318435668945312,
+            -26.318439483642578,
+            -1.1920928244535389e-07,
+            -23.614397048950195
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich number is odd?\nA. 2\nB. 4\nC. 7\nD. 8\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "edf0502ca97579bdc7d9459e9cb72b325237ad314125d96eb5b4236c4fa85667",
+          "tie": false
+        },
+        "repeat_drift": 0.0,
+        "reverse": {
+          "batch_size": 4,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -21.735715866088867
+            ],
+            [
+              -1.1920928244535389e-07
+            ],
+            [
+              -22.65455436706543
+            ],
+            [
+              -22.6253719329834
+            ]
+          ],
+          "normalized_option_scores": [
+            -21.735715866088867,
+            -1.1920928244535389e-07,
+            -22.65455436706543,
+            -22.6253719329834
+          ],
+          "prediction_index": 1,
+          "prediction_label": "B",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich number is odd?\nA. 8\nB. 7\nC. 4\nD. 2\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "76c29c7a61df344d5eedd1e175295ecbb567ae4dce6b970cb7d24ca97bf2d05c",
+          "tie": false
+        },
+        "reverse_correct": true,
+        "semantic_agreement": true,
+        "singleton": {
+          "batch_size": 1,
+          "candidate_token_ids": [
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "candidate_token_log_probabilities": [
+            [
+              -21.318449020385742
+            ],
+            [
+              -26.31846809387207
+            ],
+            [
+              -1.1920928244535389e-07
+            ],
+            [
+              -23.614421844482422
+            ]
+          ],
+          "normalized_option_scores": [
+            -21.318449020385742,
+            -26.31846809387207,
+            -1.1920928244535389e-07,
+            -23.614421844482422
+          ],
+          "prediction_index": 2,
+          "prediction_label": "C",
+          "prompt": "Select the best answer to the multiple-choice question.\n\nWhich number is odd?\nA. 2\nB. 4\nC. 7\nD. 8\n\nRespond with only the letter of the correct option.",
+          "prompt_sha256": "edf0502ca97579bdc7d9459e9cb72b325237ad314125d96eb5b4236c4fa85667",
+          "tie": false
+        }
+      }
+    ],
+    "scope": "synthetic_development_fixtures_not_absolute_benchmark_capability"
+  },
+  "evidence_class": "MEASURED",
+  "identity_files": {
+    "VLMFORGE_CODEX_MASTER_V3_3.md": "8fde44ef7c0feb953b0acad75959083edcab082abb0023e22ef85c67031e7687",
+    "research/v3.3/protocol.yaml": "d805f998b24dc60268f03a693189eb38a13a16d71de6e0301989a2671aaf05be"
+  },
+  "model_manifests": {
+    "student": {
+      "directory": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-2B-Instruct-89644892",
+      "evidence_class": "MEASURED",
+      "files": {
+        ".gitattributes": {
+          "bytes": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+        },
+        "README.md": {
+          "bytes": 7136,
+          "sha256": "5fc5be1ca9a3910399bd6239ee5086ab5d82a2a59c5d2b00e887a8835cc110e4"
+        },
+        "chat_template.json": {
+          "bytes": 5502,
+          "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+        },
+        "config.json": {
+          "bytes": 1505,
+          "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+        },
+        "generation_config.json": {
+          "bytes": 269,
+          "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+        },
+        "merges.txt": {
+          "bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        "model.safetensors": {
+          "bytes": 4255140312,
+          "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+        },
+        "preprocessor_config.json": {
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        "tokenizer.json": {
+          "bytes": 7032403,
+          "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+        },
+        "tokenizer_config.json": {
+          "bytes": 10868,
+          "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+        },
+        "video_preprocessor_config.json": {
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      },
+      "manifest_hash": "130c255ceea5c1a65a59fc34c46192b8075d521d003fc58ce523467e4fe6753c",
+      "timestamp": "2026-09-07T14:34:14.965188+00:00",
+      "total_bytes": 4266648961
+    },
+    "teacher": {
+      "directory": "/home/bjw-0/vlm-forge-heavy/models/Qwen3-VL-4B-Instruct-ebb281ec",
+      "evidence_class": "MEASURED",
+      "files": {
+        ".gitattributes": {
+          "bytes": 1519,
+          "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+        },
+        "README.md": {
+          "bytes": 7133,
+          "sha256": "a884e5e78f7d6f7bfe237f909dbc41a126542e259dc79d8ab33cc8980580ff79"
+        },
+        "chat_template.json": {
+          "bytes": 5502,
+          "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+        },
+        "config.json": {
+          "bytes": 1505,
+          "sha256": "edac7703329133edfc53e46ac0081835144c99d7eebf28b71c732694d435224d"
+        },
+        "generation_config.json": {
+          "bytes": 269,
+          "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44"
+        },
+        "merges.txt": {
+          "bytes": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+        },
+        "model-00001-of-00002.safetensors": {
+          "bytes": 4967229296,
+          "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 3908490048,
+          "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+        },
+        "model.safetensors.index.json": {
+          "bytes": 64742,
+          "sha256": "58a7841d7bff2548dd91577d216274a83cf1b500bc6a534b809d6c1b1707cf2b"
+        },
+        "preprocessor_config.json": {
+          "bytes": 390,
+          "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+        },
+        "tokenizer.json": {
+          "bytes": 7032403,
+          "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+        },
+        "tokenizer_config.json": {
+          "bytes": 10868,
+          "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+        },
+        "video_preprocessor_config.json": {
+          "bytes": 385,
+          "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      },
+      "manifest_hash": "28bff229422a7350fbdb5d533630ed189b41080c1b96fe864373fede8d034fd6",
+      "timestamp": "2026-09-07T14:47:43.669026+00:00",
+      "total_bytes": 8887292732
+    }
+  },
+  "project": "VLM-Forge 3.3",
+  "protected_data_accessed": false,
+  "protocol_id": "f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3",
+  "qlora": {
+    "after_hash": "fb07f103f66a2747c876b95b25d410bf7da2a6814f5b5b55d3018fa6675703f5",
+    "before_hash": "6eed39caaa6b47d9eacef7d4aaf09c4dcbda440595d79f83730966beb0971c72",
+    "gradient_norm": 3.5260435993222927e-07,
+    "loss": 0.0,
+    "nf4_qlora_forward_backward_update": true,
+    "scope": "disposable_engineering_fixture_not_scientific_training"
+  },
+  "scientific_training_performed": false,
+  "status": "PASS",
+  "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260908T122129-4806.csv",
+  "timestamp_end": "2026-09-08T16:23:33.674638+00:00",
+  "timestamp_start": "2026-09-08T16:21:37.896785+00:00",
+  "versions": {
+    "bitsandbytes": "0.50.2",
+    "peft": "0.20.0",
+    "torch": "2.14.0",
+    "transformers": "5.16.1",
+    "trl": "1.12.0"
+  }
+}

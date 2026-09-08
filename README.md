@@ -1,4 +1,18 @@
-# VLM-Forge 3.2
+# VLM-Forge 3.3
+
+V3.3 is a new direct-counterfactual-held-out-utility protocol on `v3.3-followup`.
+It tests utility stability, then an oracle's downstream benefit, before allowing
+learned gating or confirmatory training. Negative results are valid completion.
+
+The [V3.3 execution specification](VLMFORGE_CODEX_MASTER_V3_3.md) is authoritative.
+See [current checkpoint status](reports/v3.3/CHECKPOINT_STATUS.md),
+[resource review](reports/v3.3/RESOURCE_REVIEW.md), and
+[engineering decisions](reports/v3.3/ENGINEERING_DECISIONS.md).
+All V3.3 heavy evidence is isolated under `/home/bjw-0/vlm-forge-heavy/v3.3/`.
+Protected V3.3 rows may be generated only after V33-CP07 PASS.
+
+V3.1 and V3.2 are closed historical studies. Their local tags, protocol files,
+reports, claim ledgers and scientific evidence remain immutable.
 
 VLM-Forge 3.2 is a negative-but-valid follow-up to the immutable V3.1 baseline. V3.1 remains archived at local tag `vlm-forge-v3.1.0`; its scientific results are unchanged.
 
@@ -23,9 +37,13 @@ The authoritative repository is this directory. Large models, datasets, checkpoi
 ```bash
 export VLMFORGE_HEAVY_ROOT=/home/bjw-0/vlm-forge-heavy
 source "$VLMFORGE_HEAVY_ROOT/venvs/vlmforge/bin/activate"
-python -m vlmforge.controller run-all --resume
 pytest
 ```
+
+The historical `vlmforge.controller` runs the archived protocol and is not a V3.3
+resume entrypoint. V3.3 phase commands and immutable recovery requirements are
+documented in its execution specification and reports. Do not rerun a completed
+phase over an existing evidence namespace.
 
 GPU commands must use reviewed escalation through `bootstrap/vlmforge-gpu-run.sh`. Protected artifacts are immutable and protocol-bound. The archived V3.1 materials remain in `reports/final/`.
 
