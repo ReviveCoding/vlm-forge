@@ -19,6 +19,10 @@ updates, adapter reload and VRAM on one RTX 4090 Laptop GPU. It does not claim
 official TRL support for this backend. Conditional-option likelihood is validated
 on synthetic development fixtures, not absolute MMLU or ARC capability scores.
 
+The scientific loops are explicit PyTorch/Transformers/PEFT code. Qualification
+imports TRL and records its installed version; it does not certify a TRL trainer
+API for this VLM pair.
+
 No supported claim is made for SOTA, production readiness, Apple deployment or
 affiliation, device latency, multi-GPU performance or general safety. The final
 technical report and claim ledger determine which scientific hypotheses were

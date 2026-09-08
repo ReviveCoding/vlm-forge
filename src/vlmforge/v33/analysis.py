@@ -9,12 +9,33 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from vlmforge.io import atomic_write_text, sha256_file
-from vlmforge.v33.control import ART, REPORT, heavy, identity, now, read, write_once
+from vlmforge.io import atomic_write_text, canonical_sha256, sha256_file
+from vlmforge.v33.control import ART, HEAVY, REPORT, heavy, identity, now, read, write_once
 from vlmforge.v33.integrity import replay
 
 
 def compute_ledger() -> dict[str, Any]:
+    wrapper_jobs: dict[str, dict[str, Any]] = {}
+    current: dict[str, Any] = {}
+    ending = False
+    for line in (HEAVY / "logs/gpu-owner.log").read_text().splitlines():
+        if line == "GPU JOB START":
+            current = {}
+            ending = False
+        elif line == "GPU JOB END":
+            ending = True
+        elif line.startswith("time=") and current is not None:
+            current["end" if ending else "start"] = line.split("=", 1)[1]
+        elif line.startswith("command="):
+            current["command"] = line.split("=", 1)[1]
+        elif line.startswith("telemetry="):
+            current["telemetry"] = line.split("=", 1)[1]
+        elif line.startswith("exit_code=") and "telemetry" in current:
+            current["exit_status"] = int(line.split("=", 1)[1])
+            current["wall_seconds"] = (
+                datetime.fromisoformat(current["end"]) - datetime.fromisoformat(current["start"])
+            ).total_seconds()
+            wrapper_jobs[current["telemetry"]] = dict(current)
     phases = []
     for start_path in sorted((heavy() / "phases").glob("*/START.json")):
         start = read(start_path)
@@ -27,6 +48,7 @@ def compute_ledger() -> dict[str, Any]:
                 "phase": start_path.parent.name,
                 "status": end.get("status", "INTERRUPTED"),
                 "elapsed_seconds": end.get("elapsed_seconds"),
+                "wrapper_wall_seconds": wrapper_jobs[str(telemetry)]["wall_seconds"],
                 "start_sha256": sha256_file(start_path),
                 "end_sha256": sha256_file(end_path) if end_path.exists() else None,
                 "telemetry_sha256": sha256_file(telemetry),
@@ -56,6 +78,16 @@ def compute_ledger() -> dict[str, Any]:
     recovery_seconds = sum(r["elapsed_seconds"] for r in record["results"].values())
     utility_seconds = sum(float(p["elapsed_seconds"] or 0) for p in phases)
     qualification_seconds = sum(float(p["elapsed_seconds"]) for p in qualification)
+    selected_telemetry = [
+        str(read(p)["telemetry"]) for p in sorted((heavy() / "phases").glob("*/START.json"))
+    ]
+    selected_telemetry += [
+        str(read(p)["telemetry"])
+        for p in sorted((heavy() / "qualification").glob("attempt_*/START.json"))
+    ]
+    selected_telemetry.append(record["telemetry"])
+    selected_jobs = [wrapper_jobs[path] for path in selected_telemetry]
+    wrapper_total = sum(job["wall_seconds"] for job in selected_jobs)
     return {
         **identity(),
         "evidence_class": "DERIVED",
@@ -68,10 +100,17 @@ def compute_ledger() -> dict[str, Any]:
             utility_seconds + qualification_seconds + recovery_seconds
         )
         / 3600,
+        "total_wrapper_wall_gpu_hours": wrapper_total / 3600,
+        "wrapper_command_records": selected_jobs,
+        "wrapper_command_records_identity": canonical_sha256(selected_jobs),
+        "clock_accounting_note": "Both monotonic subphase elapsed time and wrapper UTC wall "
+        "duration are retained; they can differ with host/VM clock adjustment or suspension. "
+        "Use wrapper wall duration for reserved-GPU accounting and do not conflate it with "
+        "utilization-integrated active GPU time.",
         "accounting_scope": "elapsed owned GPU phases including model load and host overhead; "
         "not utilization-integrated GPU execution time; wrapper acquisition overhead excluded",
-        "study_A_total_budget_matched_efficacy": "UNSUPPORTED_IF_NOT_RUN",
-        "study_B_teacher_budget_efficiency": "UNSUPPORTED_IF_NOT_RUN",
+        "study_A_total_budget_matched_efficacy": "UNSUPPORTED_NOT_RUN",
+        "study_B_teacher_budget_efficiency": "UNSUPPORTED_NOT_RUN",
         "teacher_efficiency_claim_allowed": False,
     }
 
@@ -168,6 +207,7 @@ def main() -> None:
     )
     axes[0].set_xscale("symlog", linthresh=0.001)
     axes[0].set_yscale("symlog", linthresh=0.001)
+    axes[0].legend(fontsize=6, ncol=2)
     axes[1].hist(frame.reference, bins=40, color="steelblue")
     axes[1].axvline(-0.001, color="darkred", linestyle="--", label="Material thresholds")
     axes[1].axvline(0.001, color="darkgreen", linestyle="--")
@@ -283,9 +323,9 @@ protected outcome is substituted for a new V3.3 comparator.
 
 ## Compute, engineering and recovery
 
-Recorded GPU-phase time, including bridge/load/host overhead and separate
+Recorded wrapper wall-clock GPU reservation, including bridge/load/host overhead and separate
 qualification/recovery diagnostics, is
-{result["compute"]["total_recorded_gpu_phase_hours"]:.4f} hours. The compute ledger
+{result["compute"]["total_wrapper_wall_gpu_hours"]:.4f} hours. The compute ledger
 reports individual phase durations and telemetry, including failed engineering
 attempts. These are mining costs, not a measured quality/compute frontier between
 M3 and M20. Teacher-efficiency Study B was not run.

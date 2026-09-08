@@ -1,0 +1,28 @@
+schema_version: 1
+protocol_id: f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3
+evidence_class: MEASURED
+scope: exact_installed_license_file_replay_for_declared_Hugging_Face_stack
+historical_or_CP01_records_modified: false
+note: TRL has an empty legacy License metadata field in CP01; its installed license file identifies Apache-2.0. This supplement records that file explicitly, without changing the original qualification evidence.
+records:
+  - package: trl
+    version: 1.12.0
+    license: Apache-2.0
+    state: VERIFIED_ALLOWED
+    path: /home/bjw-0/vlm-forge-heavy/venvs/vlmforge/lib/python3.10/site-packages/trl-1.12.0.dist-info/licenses/LICENSE
+    sha256: 1bf614b1fdc40fbd344aa58d00d17d5fd0d252ea333a05be018a38959c8b2998
+  - package: peft
+    version: 0.20.0
+    license: Apache-2.0
+    state: VERIFIED_ALLOWED
+    path: /home/bjw-0/vlm-forge-heavy/venvs/vlmforge/lib/python3.10/site-packages/peft-0.20.0.dist-info/LICENSE
+    sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+  - package: transformers
+    version: 5.16.1
+    license: Apache-2.0
+    state: VERIFIED_ALLOWED
+    path: /home/bjw-0/vlm-forge-heavy/venvs/vlmforge/lib/python3.10/site-packages/transformers-5.16.1.dist-info/licenses/LICENSE
+    sha256: 77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049
+redistributed_library_source_or_binaries: false
+model_weight_permissions: separate_LICENSE_LEDGER_records
+official_TRL_backend_certification_claim: false

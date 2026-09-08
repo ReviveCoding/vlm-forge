@@ -48,6 +48,7 @@ def main() -> None:
     for threads in [16, 1]:
         torch.set_num_threads(threads)
         namespace = root / f"cpu_threads_{threads}"
+
         def namespace_root(path: Path = namespace) -> Path:
             return path
 
