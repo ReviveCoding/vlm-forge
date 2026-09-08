@@ -1,0 +1,36 @@
+{
+  "checks": {
+    "all_reports_present": true,
+    "boundary_near_beginning": true,
+    "historical_terminal_unchanged": true,
+    "layout_gate_split_confounding_disclosed": true,
+    "multiplicity_disclosed": true,
+    "no_causal_coefficient_claim": true,
+    "no_effectively_passed_claim": true,
+    "no_threshold_rescue": true,
+    "protected_absent": true,
+    "shared_neighbor_dependence_disclosed": true,
+    "small_n_disclosed": true,
+    "two_scale_limit_disclosed": true,
+    "v34_not_started": true
+  },
+  "conclusion": "Post-hoc localization only; V3.3 CP02 FAIL unchanged.",
+  "evidence_class": "POSTHOC_DERIVED",
+  "reviewed_sources": [
+    "GLOBAL_METRICS",
+    "SLICE_METRICS",
+    "CURVATURE_SUMMARY",
+    "SIGN_TRANSITION_COHORTS",
+    "SAME_VS_CROSS_TASK_STABILITY",
+    "NEIGHBOR_GRAPH_SUMMARY",
+    "PROXY_DIAGNOSTICS",
+    "EXPLANATORY_MODEL_RESULTS",
+    "MULTIPLE_TESTING_LEDGER",
+    "V3_4_RESEARCH_IMPLICATIONS.md"
+  ],
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "status": "PASS",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "timestamp": "2026-09-08T22:43:59.512123+00:00"
+}

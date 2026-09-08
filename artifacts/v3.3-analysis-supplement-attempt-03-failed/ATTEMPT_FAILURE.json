@@ -1,0 +1,14 @@
+{
+  "attempt_protocol_id": "a5af47205df6aad0d77c8497f874b82a2f3bc7e6ffa9c226de6eb902d3e99683",
+  "classification": "EXTENDED_REVIEW_NOT_RELEASED",
+  "evidence_class": "POSTHOC_DERIVED",
+  "completed_checkpoint": "AS-CP04_PROXY_EXPLANATORY_COMPLETE",
+  "reason": "Extended review found incomplete exploratory evidence-class metadata, a misleading overlap-count label, and omitted cluster-SE comparison and archived-bootstrap/MAD diagnostics.",
+  "source_manifest": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-03/SOURCE_EVIDENCE_MANIFEST.json",
+  "preserved_artifacts": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-03",
+  "preserved_reports": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/a5af47205df6aad0d77c8497f874b82a2f3bc7e6ffa9c226de6eb902d3e99683-attempt-03-reports",
+  "scientific_source_modified": false,
+  "scientific_result": "NOT_RELEASED",
+  "new_gpu_work": false,
+  "protected_access": false
+}

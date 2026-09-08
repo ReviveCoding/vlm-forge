@@ -1,0 +1,16 @@
+{
+  "checksum_replay": "PASS",
+  "checksums_sha256": "77d03f09d89ec93124ed448ca8a5aa9501e5a10f0459918d6f583e3da80d453f",
+  "evidence_class": "POSTHOC_DERIVED",
+  "exposure_audit": "PASS",
+  "files": 105,
+  "local_only": true,
+  "manifest_sha256": "c5eb07130fc85ff2bf9841cb799504a9bb0a9361da4de5cd49a61fa4774c077a",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/release/vlm-forge-v3.3-analysis-supplement-v1",
+  "remote_publication": false,
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "status": "PASS",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "timestamp": "2026-09-08T22:45:05.837106+00:00"
+}

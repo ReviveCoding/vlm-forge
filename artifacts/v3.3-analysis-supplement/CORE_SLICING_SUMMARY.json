@@ -1,0 +1,148 @@
+{
+  "evidence_class": "POSTHOC_DERIVED",
+  "outlier_sensitivity": {
+    "evidence_class": "POSTHOC_SENSITIVITY",
+    "extreme_utility_top20_excluded_spearman": 0.42914793798978096,
+    "mad_score_definition": "(x - median(x)) / (1.4826 * median_absolute_deviation)",
+    "official_untrimmed_spearman": 0.48695894510189547,
+    "robust_rank_correlation_kendall_tau_b": 0.34802001740644034,
+    "robust_rank_correlation_spearman": 0.48695894510189547,
+    "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+    "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+    "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+    "winsorized_1_99_spearman": 0.48693337995782604
+  },
+  "quartile_cutpoints": {
+    "completion_length": [
+      2.0,
+      3.0,
+      4.0,
+      16.0
+    ],
+    "gradient_alignment": [
+      -0.9997501969337463,
+      0.6125512272119522,
+      0.9944013357162476,
+      0.9998844712972641,
+      0.9999573826789856
+    ],
+    "ground_truth_loss": [
+      1.5645740859326907e-05,
+      0.0021665202220901847,
+      0.1472688838839531,
+      1.407590627670288,
+      6.6270318031311035
+    ],
+    "kd_gradient_norm": [
+      8.793661269353056e-05,
+      0.017310176079985137,
+      0.5331271840976047,
+      1.5646926079439163,
+      9.276930499406518
+    ],
+    "student_entropy": [
+      0.0001952105958480388,
+      0.00961372279562056,
+      0.13972896337509155,
+      0.6027301400899887,
+      2.1275634765625
+    ],
+    "student_teacher_jsd": [
+      3.2744487725722138e-06,
+      0.0005025872524129227,
+      0.03318130783736706,
+      0.20712047815322876,
+      0.4539065361022949
+    ]
+  },
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "tables": {
+    "LEAVE_ONE_CANDIDATE_OUT": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/LEAVE_ONE_CANDIDATE_OUT.csv",
+      "csv_sha256": "3eb2c21fa58303fb514fb24ca9d80ca1443fb7fd2114f27f6b92eb1228b30037",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/LEAVE_ONE_CANDIDATE_OUT.parquet",
+      "parquet_sha256": "2d63e06a2c081a1c641c604f343eed7c95436ef4dd2a9853b9e0183c8cb54ff3",
+      "rows": 384
+    },
+    "LEAVE_ONE_SLICE_OUT": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/LEAVE_ONE_SLICE_OUT.csv",
+      "csv_sha256": "aa0e4f76f8b4ebf6fdd7af5a0ba7d7c13a2e850f8029cb7c61e0f18c5ccd1885",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/LEAVE_ONE_SLICE_OUT.parquet",
+      "parquet_sha256": "080b0b5d4ab03902fe677dfffa0d24ccaa5a405fcd9e49e0263354962add41f5",
+      "rows": 16
+    },
+    "MATERIALITY_SENSITIVITY": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/MATERIALITY_SENSITIVITY.csv",
+      "csv_sha256": "70a05accac8295c7bddfd374e53ad69a280d207b6533b95f69daaff83cecbb8c",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/MATERIALITY_SENSITIVITY.parquet",
+      "parquet_sha256": "ebf6e15e27e4fb42a486ccc8b0f15ffc1b8373dcae46b2693ba30d70cce782ab",
+      "rows": 11
+    },
+    "OUTLIER_SENSITIVITY_TOP20": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/OUTLIER_SENSITIVITY_TOP20.csv",
+      "csv_sha256": "a8f1b90760599bfce5ff8806b02b2ff66375fbdc23c8d7b2458b7aca76750a67",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/OUTLIER_SENSITIVITY_TOP20.parquet",
+      "parquet_sha256": "3d1c845ffb64906bf6a00bdb7ea52ba79ad949c969ac0d590fe8764a422423ce",
+      "rows": 80
+    },
+    "RANK_SHIFT_TOP20": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/RANK_SHIFT_TOP20.csv",
+      "csv_sha256": "c1a53d1de15d0976e377c279f196111935a5d4a3116c8b4ac645b81ad9326ba9",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/RANK_SHIFT_TOP20.parquet",
+      "parquet_sha256": "b23da2753a9aa6a154316970b04f1b3c07b23e9bce5ffa9a67a7c39b4f315360",
+      "rows": 20
+    },
+    "SAME_TASK_NEIGHBOR_METRICS": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/SAME_TASK_NEIGHBOR_METRICS.csv",
+      "csv_sha256": "35b5e8b1564837c3d752846e0b1734a473b34fbdcfc2121a981d00bd57b35979",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/SAME_TASK_NEIGHBOR_METRICS.parquet",
+      "parquet_sha256": "dbce3149f63b8b3096339f5e2f1dd7524e51bad51fd162cf7fd4ac599d7895cc",
+      "rows": 9
+    },
+    "SIGN_TRANSITIONS": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/SIGN_TRANSITIONS.csv",
+      "csv_sha256": "487d90af9d45f05f889d5299b1f31b1cf5432660024b53b37c58b0183b2f8a10",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/SIGN_TRANSITIONS.parquet",
+      "parquet_sha256": "8090c11ef920a79e8997a7628d9f990ba64460769d620da095bcfbc646366c16",
+      "rows": 9
+    },
+    "SIGN_TRANSITION_COHORTS": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/SIGN_TRANSITION_COHORTS.csv",
+      "csv_sha256": "9bff41920154fa6859c1c0be76a9641b997eb30ea068e08bfbe8ac3526fe14a6",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/SIGN_TRANSITION_COHORTS.parquet",
+      "parquet_sha256": "94ae3a4015232d8259de9346f0e0c82edfe5ad79b020abdffcaa013a4ac97bc3",
+      "rows": 9
+    },
+    "SLICE_METRICS": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/SLICE_METRICS.csv",
+      "csv_sha256": "90ef815a5145667d78087df2e457c8b6a1192a1564a7c02778bc175528eb4202",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/SLICE_METRICS.parquet",
+      "parquet_sha256": "1a44bb694471ad50496f8407e9ea44de9a802f01cd840b6772ae21c2b9588c92",
+      "rows": 54
+    },
+    "TASK_DIFFICULTY_METRICS": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/TASK_DIFFICULTY_METRICS.csv",
+      "csv_sha256": "3c6843717fb2ad58df8ae5321fe16ed6775045f269772fd0f2b60732d63d136f",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/TASK_DIFFICULTY_METRICS.parquet",
+      "parquet_sha256": "a1c23b92f49083a4389f4bdf8df3d037aadfc3e72b7d50687ead2964b89c222c",
+      "rows": 24
+    },
+    "TOPK_STABILITY": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/TOPK_STABILITY.csv",
+      "csv_sha256": "0138eaaffd562b7a9eb5ccd52ab977c89c9e296ab31e327a5d63f5a09a0532da",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/TOPK_STABILITY.parquet",
+      "parquet_sha256": "eba6242228cac53ee6ca5782441e676d2f0c87d12a1ffe14a82e9b68085325cc",
+      "rows": 12
+    },
+    "TOP_INFLUENTIAL_CANDIDATES": {
+      "csv": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.3-analysis-supplement/tables/TOP_INFLUENTIAL_CANDIDATES.csv",
+      "csv_sha256": "e0f56bbba118fd0da2445a601b602a4317db77b2d4f307d36fdf4cd5fd99d379",
+      "parquet": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/tables/TOP_INFLUENTIAL_CANDIDATES.parquet",
+      "parquet_sha256": "2ffd24557d2c6f6c113c3b7eda1b75346a46bf3fbc9121cd7dedc9e9c36415c5",
+      "rows": 20
+    }
+  },
+  "timestamp": "2026-09-08T22:36:30.154853+00:00"
+}

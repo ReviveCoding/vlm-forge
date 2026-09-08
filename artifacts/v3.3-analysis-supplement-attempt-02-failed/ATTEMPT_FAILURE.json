@@ -1,0 +1,13 @@
+{
+  "attempt_protocol_id": "f15b144c79ece40301ab9a4dfdacf99d082f41051e8f8b61e0391b554dc3c0e5",
+  "classification": "SOFTWARE_FAIL_CLOSED",
+  "evidence_class": "POSTHOC_DERIVED",
+  "failed_before_checkpoint": "AS-CP04_PROXY_EXPLANATORY_COMPLETE",
+  "reason": "A correctly undefined constant-predictor metric was represented as NaN and rejected by the strict nonfinite-JSON serializer.",
+  "source_manifest": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-02/SOURCE_EVIDENCE_MANIFEST.json",
+  "preserved_artifacts": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-02",
+  "scientific_source_modified": false,
+  "scientific_result": "NONE",
+  "new_gpu_work": false,
+  "protected_access": false
+}

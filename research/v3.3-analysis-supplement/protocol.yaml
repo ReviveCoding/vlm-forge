@@ -1,0 +1,15 @@
+schema_version: 1
+project: VLM-Forge 3.3 Advanced Analysis Supplement
+protocol_id: 69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20
+source_tag: vlm-forge-v3.3.0
+source_commit: e893572f694e95c582606a1bc414bf38b4fb5f6a
+source_v33_protocol_id: f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3
+analysis_seed: 33034001
+workers: min_8_cpu_count_minus_2
+material_threshold: 0.001
+evidence_classes: [POSTHOC_DERIVED, POSTHOC_EXPLORATORY_MODEL, POSTHOC_SENSITIVITY]
+multiple_testing: {core: Holm, exploratory: Benjamini-Hochberg}
+bootstrap_iterations: 5000
+permutation_iterations: 5000
+model_split: {train: 256, calibration: 64, test: 64}
+prohibited: [new_CUDA, model_inference, model_training, KD, OPD, oracle_M18, learned_V3_3_gate, protected_access, V3_4_execution, historical_mutation, threshold_rescue]

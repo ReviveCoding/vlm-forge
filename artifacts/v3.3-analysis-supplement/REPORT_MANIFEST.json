@@ -1,0 +1,76 @@
+{
+  "evidence_class": "POSTHOC_DERIVED",
+  "figures": {
+    "01_global_eta_scatter_by_task.png": "05ecfcdf7eee157461409106d2a1d0d4ac6f437e37691adefe66014224907aa6",
+    "02_eta_scatter_by_difficulty.png": "a0762409f1699d667b0231479571a421df957669ad96d6a97f8747bc937518a9",
+    "03_slice_spearman_forest.png": "213a7748aceafb4e4022e3e8717a824188f0fe54cf3171312c3d80315a507eb9",
+    "04_task_difficulty_spearman_heatmap.png": "9f7e9e52be47d6f452b549b54ea34e05497bedf928cfeef5b91d4460d9dd27c1",
+    "05_same_task_neighbor_stability.png": "7453a29405ff97ee4975c04f2e7e20de5bd54cc59f48d6d60840fc01d67fd4c1",
+    "06_sign_transition_heatmap.png": "5737ccbddecdb22d65d39eacc84368eac727b82c0d95d4ddf1f640be5aeb7a04",
+    "07_topk_overlap_curves.png": "92a71634a59261669e408d1d140d1bf9b04c9322eba7ffaabc8bd3048cd42c40",
+    "08_rank_shift_distribution.png": "cb3156e4ba4e830485aa0ae6049aa3519c8033e57b70a49549e47e64b212b38d",
+    "09_leave_one_task_out_rho.png": "987273d1c13beb300b778e4bba3ebc95544ee7bcaca9faa4a78da9722c2e7004",
+    "10_curvature_distribution.png": "3e6375e7d96f126221724e8935d3b15604d979674ac4e78ee972eed2b2b36edc",
+    "11_curvature_vs_jsd.png": "366da62b593c5960fa3ccc8d669f3e87184be242a2c77d6b88ad2bc237aac648",
+    "12_curvature_by_task.png": "d9d17dd669ff2dd30cf21180e2722211b8a237492318aa3f4a8264428b211be7",
+    "13_cross_task_transfer_reference.png": "17d570d569bee15a4cbcde62cb60313489f008128a20bae574841ea70ac2d26b",
+    "14_cross_task_scale_change.png": "db435bbe904a990abc6b43b00b5df4b8dbc13dd1ea2302845cf08b6922eca78c",
+    "15_difficulty_transfer.png": "75e969e078277d4dfb42b332148d52ffaeac7010a1e92671e3b8c25a81209031",
+    "16_neighbor_reuse_distribution.png": "6f63f2fe4e67ccdb4fac71e266df5d378d67e08242962aa5c9423bacdc7ac443",
+    "17_neighbor_overlap_vs_utility_similarity.png": "368c458c0c46b08b1c86cf0c3048423d54f3c041dd00fb56dedf6965af0f789c",
+    "18_proxy_correlation_heatmap.png": "39923956bf5e2f36f12279acf175a418e858b45d76ebf0a33d8ce69bc70956d7",
+    "19_proxy_harmful_roc_pr.png": "efdb6312d67e9d406e587422633fa70a24460853e7ea2f84c6a270d79575f51b",
+    "20_explanatory_model_predictions.png": "8e9633c5e561c9bb61c6a236d3b43684ae86feeb90e26e3b499c5a780e6a511c",
+    "21_materiality_sensitivity.png": "88eceb149eed542da3e2dbcb8b83262ec982228360b937cb9198a83d9aaa9fef",
+    "22_same_vs_cross_task_stability.png": "e7a6a5d2d20859259f3d4cd24e41c925a1699d9fdfe871ac498c1a39b64de342"
+  },
+  "mechanism_classification": {
+    "claim_limit": "Localization is post-hoc and cannot revise CP02 or establish causal mechanisms.",
+    "evidence": [
+      {
+        "contrary": "every task contains both utility signs",
+        "mechanism": "B",
+        "n": "48 per task",
+        "support": "task rho range 0.218 to 0.724",
+        "uncertainty": "descriptive 5000-resample intervals"
+      },
+      {
+        "contrary": "only two eta scales; curvature is a finite-difference diagnostic",
+        "mechanism": "A",
+        "n": 384,
+        "support": "absolute curvature versus rank shift rho 0.5854",
+        "uncertainty": "continuous response not identified"
+      }
+    ],
+    "evidence_class": "POSTHOC_DERIVED",
+    "selected": [
+      "B_SLICE_CONCENTRATED_INSTABILITY",
+      "A_GLOBAL_NONLINEARITY",
+      "G_MIXED_NO_SINGLE_SIMPLE_MECHANISM"
+    ],
+    "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+    "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+    "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+    "timestamp": "2026-09-08T22:39:02.116882+00:00"
+  },
+  "reports": {
+    "ADVANCED_ANALYSIS_REPORT.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/ADVANCED_ANALYSIS_REPORT.md",
+    "CLAIM_BOUNDARY.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/CLAIM_BOUNDARY.md",
+    "CURVATURE_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/CURVATURE_ANALYSIS.md",
+    "DEPENDENCE_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/DEPENDENCE_ANALYSIS.md",
+    "EXECUTIVE_SUMMARY.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/EXECUTIVE_SUMMARY.md",
+    "EXPLANATORY_MODEL_DIAGNOSTICS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/EXPLANATORY_MODEL_DIAGNOSTICS.md",
+    "MULTIPLE_TESTING_REPORT.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/MULTIPLE_TESTING_REPORT.md",
+    "PROXY_DIAGNOSTICS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/PROXY_DIAGNOSTICS.md",
+    "RANK_STABILITY_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/RANK_STABILITY_ANALYSIS.md",
+    "REPRODUCIBILITY.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/REPRODUCIBILITY.md",
+    "SAME_VS_CROSS_TASK_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/SAME_VS_CROSS_TASK_ANALYSIS.md",
+    "SIGN_FLIP_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/SIGN_FLIP_ANALYSIS.md",
+    "SLICE_ANALYSIS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/SLICE_ANALYSIS.md",
+    "V3_4_RESEARCH_IMPLICATIONS.md": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/reports/v3.3-analysis-supplement/V3_4_RESEARCH_IMPLICATIONS.md"
+  },
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "timestamp": "2026-09-08T22:39:02.587243+00:00"
+}

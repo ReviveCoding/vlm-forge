@@ -1,0 +1,29 @@
+{
+  "claim_limit": "Localization is post-hoc and cannot revise CP02 or establish causal mechanisms.",
+  "evidence": [
+    {
+      "contrary": "every task contains both utility signs",
+      "mechanism": "B",
+      "n": "48 per task",
+      "support": "task rho range 0.218 to 0.724",
+      "uncertainty": "descriptive 5000-resample intervals"
+    },
+    {
+      "contrary": "only two eta scales; curvature is a finite-difference diagnostic",
+      "mechanism": "A",
+      "n": 384,
+      "support": "absolute curvature versus rank shift rho 0.5854",
+      "uncertainty": "continuous response not identified"
+    }
+  ],
+  "evidence_class": "POSTHOC_DERIVED",
+  "selected": [
+    "B_SLICE_CONCENTRATED_INSTABILITY",
+    "A_GLOBAL_NONLINEARITY",
+    "G_MIXED_NO_SINGLE_SIMPLE_MECHANISM"
+  ],
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "timestamp": "2026-09-08T22:39:02.116882+00:00"
+}

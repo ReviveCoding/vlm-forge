@@ -1,0 +1,93 @@
+{
+  "archived_candidate_bootstrap": {
+    "confirmatory_for_cp02": false,
+    "descriptive_95_interval": [
+      0.40138847764403246,
+      0.5670161354987646
+    ],
+    "iterations": 2000,
+    "nondegenerate": 2000,
+    "source": "artifacts/v3.3/analysis/FINAL_STATISTICS.json"
+  },
+  "archived_candidate_bootstrap_95_interval": [
+    0.40138847764403246,
+    0.5670161354987646
+  ],
+  "evidence_class": "POSTHOC_DERIVED",
+  "kendall_raw_p": 2.35598110001189e-24,
+  "kendall_tau_b": 0.34802001740644034,
+  "material_harmful": 188,
+  "material_neutral": 19,
+  "material_positive": 177,
+  "median_magnitude_ratio": 1.2235585400830846,
+  "n": 384,
+  "official_gate_decision": "FAIL_UNCHANGED",
+  "official_gate_threshold": 0.5,
+  "outlier_rate_archived_rule": 0.0,
+  "pearson_magnitude_diagnostic": 0.6022774925318259,
+  "pearson_raw_p": 2.841723277328487e-39,
+  "permutation_iterations": 5000,
+  "permutation_two_sided_p": 0.0001999600079984003,
+  "reference_distribution": {
+    "iqr": 0.02370518098177854,
+    "mean": -0.001363980728741332,
+    "median": -0.00039624970850127283,
+    "quantiles": {
+      "0": -0.1118132434785366,
+      "0.01": -0.06717133425751853,
+      "0.05": -0.040941225641518024,
+      "0.1": -0.02817599416757729,
+      "0.25": -0.013268550229440734,
+      "0.5": -0.00039624970850127283,
+      "0.75": 0.010436630752337805,
+      "0.9": 0.024395846162769876,
+      "0.95": 0.038744934241003635,
+      "0.99": 0.05499110441956876,
+      "1": 0.10702341684373096
+    },
+    "std": 0.02355861491575417
+  },
+  "sign_agreement": 0.6770833333333334,
+  "small_distribution": {
+    "iqr": 0.019194741464957588,
+    "mean": -0.0009086968892303796,
+    "median": -0.0005184088104215334,
+    "quantiles": {
+      "0": -0.07341495573200518,
+      "0.01": -0.053561569760267956,
+      "0.05": -0.0350235956553206,
+      "0.1": -0.022281144934277106,
+      "0.25": -0.009473095662542619,
+      "0.5": -0.0005184088104215334,
+      "0.75": 0.009721645802414969,
+      "0.9": 0.021505522556253705,
+      "0.95": 0.029524313154797685,
+      "0.99": 0.0446941524862815,
+      "1": 0.07146092864422826
+    },
+    "std": 0.01912527869480521
+  },
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "spearman": 0.48695894510189547,
+  "spearman_raw_p": 2.935795533809596e-24,
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "task_stratified_bootstrap_95_interval": [
+    0.3978686591042763,
+    0.5714319192495652
+  ],
+  "task_stratified_bootstrap_valid": 5000,
+  "timestamp": "2026-09-08T22:33:03.166437+00:00",
+  "update_norm_reference": {
+    "max": 0.02000000142830077,
+    "mean": 0.01999999996718838,
+    "min": 0.019999998689424984,
+    "std": 5.259889201304946e-10
+  },
+  "update_norm_small": {
+    "max": 0.010000000828991846,
+    "mean": 0.00999999999148863,
+    "min": 0.009999999307667123,
+    "std": 2.722410662092472e-10
+  }
+}

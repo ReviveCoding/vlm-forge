@@ -1,0 +1,13 @@
+{
+  "attempt_protocol_id": "e99602717cd0de23c2facc48939c7649e129514857cc2f5bc6176eea362a8132",
+  "classification": "SOFTWARE_FAIL_CLOSED",
+  "evidence_class": "POSTHOC_DERIVED",
+  "failed_before_checkpoint": "AS-CP03_CURVATURE_DEPENDENCE_COMPLETE",
+  "reason": "The required 8x8 task-transfer table emitted observed cells only; empty structural cells were omitted rather than retained with pair_count=0 and undefined effects.",
+  "source_manifest": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-01/SOURCE_EVIDENCE_MANIFEST.json",
+  "preserved_artifacts": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-repo-artifacts-attempt-01",
+  "scientific_source_modified": false,
+  "scientific_result": "NONE",
+  "new_gpu_work": false,
+  "protected_access": false
+}

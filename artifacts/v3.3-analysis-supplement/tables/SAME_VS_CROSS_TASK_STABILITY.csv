@@ -1,0 +1,3 @@
+supplement_protocol_id,source_manifest,evidence_class,component,candidate_n,spearman,kendall_tau_b,sign_agreement
+69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20,artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json,POSTHOC_DERIVED,cross_task,384,0.4672592909701265,0.33885443864229764,0.6510416666666666
+69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20,artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json,POSTHOC_DERIVED,same_task,152,0.6537701870570465,0.5101080515859185,0.743421052631579

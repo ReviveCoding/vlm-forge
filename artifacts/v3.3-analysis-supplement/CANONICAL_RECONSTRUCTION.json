@@ -1,0 +1,15 @@
+{
+  "candidate_parquet_sha256": "3ca276a526fbad3c014781c14cf6979860504a947839b59a5f0e089e19460a2c",
+  "candidate_rows": 384,
+  "duckdb_sha256": "c91f9aed0a4c3bdad35aade650c1c1a1e55d8e5778ba29d4145865c5ebf3108a",
+  "evidence_class": "POSTHOC_DERIVED",
+  "maximum_pair_to_candidate_aggregation_error": 0.0,
+  "pair_parquet_sha256": "8d683292b71ebcf35041cfac39d82dbcc9ffb3d89cb07f2a767fee99fe4fa85a",
+  "pair_rows": 6144,
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "student_correct_diagnostic_supported": true,
+  "student_correct_method": "decode archived rollout IDs only; no model forward pass",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "timestamp": "2026-09-08T22:31:56.203745+00:00"
+}

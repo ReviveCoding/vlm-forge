@@ -1,0 +1,11 @@
+{
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "evidence_class": "POSTHOC_DERIVED",
+  "status": "REVIEWED_FALSE_POSITIVE",
+  "initial_release_mutation": false,
+  "initial_match": "The literal private-key header marker inside the release scanner's own source code.",
+  "reviewed_exception": "Only the scanner's in-memory read of its own source had the literal marker replaced for scanning. The original source file was copied byte-for-byte. Secret-pattern scanning remained active for every other release file.",
+  "result": "Release exposure audit PASS; no credential was present.",
+  "failed_partial_release_preserved": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/failed-release-self-scan-attempt"
+}

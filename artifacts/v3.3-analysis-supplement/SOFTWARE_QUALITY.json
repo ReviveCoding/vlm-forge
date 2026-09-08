@@ -1,0 +1,147 @@
+{
+  "all_required_checks_pass": true,
+  "checks": {
+    "analysis_replay": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "vlmforge.v33_analysis.cli",
+        "replay"
+      ],
+      "elapsed_seconds": 5.046215836002375,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/analysis_replay.log",
+      "log_sha256": "c25cdad15a271cf4fe21e4302fa552cae3373163039d98b9009ba4804440d251"
+    },
+    "clean_import": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_install/bin/python",
+        "-I",
+        "-c",
+        "import vlmforge.v33_analysis; print(vlmforge.v33_analysis.PROTOCOL_ID)"
+      ],
+      "elapsed_seconds": 0.07438628200179664,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_import.log",
+      "log_sha256": "5078eb1e58d943a19500412767cdaccbc771ea2ca4527f0efa2407bfe37cb69e"
+    },
+    "clean_install": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_install/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "--no-deps",
+        "--no-index",
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/package/vlmforge-3.3.0-py3-none-any.whl"
+      ],
+      "elapsed_seconds": 1.3410160319981514,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_install.log",
+      "log_sha256": "b1865e71cd7856d03408978b4631a9293e8ad29da05ae26b022ee24e7d6c906b"
+    },
+    "clean_venv": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "venv",
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_install"
+      ],
+      "elapsed_seconds": 4.711323684998206,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/clean_venv.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "mypy_strict": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/mypy",
+        "--strict",
+        "--cache-dir",
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/cache/mypy",
+        "src/vlmforge/v33_analysis",
+        "tests/v3_3_analysis_supplement"
+      ],
+      "elapsed_seconds": 81.1516378679953,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/mypy_strict.log",
+      "log_sha256": "8f3f4c0ebcb835e848682f2c6610a1bf32c86a993bdb626d9ff36e3a49408398"
+    },
+    "package_build": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "build",
+        "--outdir",
+        "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/package"
+      ],
+      "elapsed_seconds": 22.28032338400226,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/package_build.log",
+      "log_sha256": "f69229f3fb411c23d5b481b9aa5c1465d1e999e84410c7989729bc4aa3cc1817"
+    },
+    "pytest": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/pytest",
+        "-q",
+        "--no-cov",
+        "-o",
+        "cache_dir=/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/cache/pytest",
+        "tests/v3_3_analysis_supplement"
+      ],
+      "elapsed_seconds": 5.277585021001869,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/pytest.log",
+      "log_sha256": "4191865041bf735705b193c394d9f4d0b78e8754bbe4a749df7f93502b7abca0"
+    },
+    "ruff_check": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/ruff",
+        "check",
+        "src/vlmforge/v33_analysis",
+        "tests/v3_3_analysis_supplement"
+      ],
+      "elapsed_seconds": 0.35903174300619867,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/ruff_check.log",
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    "ruff_format": {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/ruff",
+        "format",
+        "--check",
+        "src/vlmforge/v33_analysis",
+        "tests/v3_3_analysis_supplement"
+      ],
+      "elapsed_seconds": 0.239606223993178,
+      "exit_status": 0,
+      "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/ruff_format.log",
+      "log_sha256": "04eb0d6e6734823dcd2b2b704729e976f683df7a8f334da7216520ef1cb319bf"
+    }
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "new_gpu_owner_jobs": 0,
+  "new_model_inference_training_kd_opd": false,
+  "new_scientific_gpu_work": false,
+  "package_sha256": "8c8826c1318f6327ad9fc1b969dce4d9343d4d9b58a180eeaca43785e877a75c",
+  "source_integrity_replay": "PASS",
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "source_v33_commit": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+  "status": "PASS",
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "tests": {
+    "command": [
+      "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/pytest",
+      "-q",
+      "--no-cov",
+      "-o",
+      "cache_dir=/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/cache/pytest",
+      "tests/v3_3_analysis_supplement"
+    ],
+    "elapsed_seconds": 5.277585021001869,
+    "exit_status": 0,
+    "log": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/software_quality/pytest.log",
+    "log_sha256": "4191865041bf735705b193c394d9f4d0b78e8754bbe4a749df7f93502b7abca0"
+  },
+  "timestamp": "2026-09-08T22:42:56.384905+00:00"
+}

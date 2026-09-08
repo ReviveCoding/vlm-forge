@@ -1,0 +1,24 @@
+{
+  "supplement_protocol_id": "69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20",
+  "source_manifest": "artifacts/v3.3-analysis-supplement/SOURCE_EVIDENCE_MANIFEST.json",
+  "evidence_class": "POSTHOC_DERIVED",
+  "status": "PASS",
+  "scope": "CPU analysis dependencies in the existing VLM-Forge virtual environment; dependency packages are not bundled in the local supplement release",
+  "licenses": {
+    "duckdb-1.5.5": "MIT",
+    "matplotlib-3.10.9": "Matplotlib License (permissive)",
+    "networkx-3.4.2": "BSD-3-Clause",
+    "numpy-2.2.6": "BSD-3-Clause",
+    "pandas-2.3.3": "BSD-3-Clause",
+    "patsy-1.0.3": "BSD-2-Clause",
+    "pyarrow-25.0.1": "Apache-2.0",
+    "scikit-learn-1.7.2": "BSD-3-Clause",
+    "scipy-1.15.3": "BSD-3-Clause with bundled-component notices",
+    "statsmodels-0.14.6": "BSD-3-Clause"
+  },
+  "verification": "Exact installed versions, license-file paths, and license-file SHA256 values are recorded in SOURCE_EVIDENCE_MANIFEST.json; each license file was inspected. No UNKNOWN license was used.",
+  "newly_installed_for_supplement": {
+    "statsmodels": "0.14.6",
+    "patsy": "1.0.3"
+  }
+}
