@@ -1,0 +1,20 @@
+{
+  "branch": "v3.4-followup",
+  "evidence_class": "MEASURED",
+  "expected_premature_sha256": "cc5bfccce3d00d9d8eafa793b0b0d3a2eb104593f70f0731970c27a06a72c10c",
+  "finalized_sha256": "2cb340343db9fc5dd321ac9e5cf0fe3b20653f606240b3b45d39b3e2fc58fff7",
+  "gpu_rerun_performed": false,
+  "invalid_checkpoint": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/checkpoints/V34-CP01_BACKEND_LICENSE_REQUALIFIED_attempt_01",
+  "invalid_evidence_retained": true,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "Checkpoint hashed telemetry before the GPU wrapper appended final samples.",
+  "scientific_measurements_changed": false,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "status": "INVALID_TRANSACTION_ORDERING",
+  "telemetry": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T002852-113344.csv",
+  "timestamp": "2026-09-09T04:39:04.916305+00:00"
+}

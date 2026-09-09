@@ -1,0 +1,8 @@
+version: 1
+horizons: [32, 64, 128, 256]
+sequential_rule: run_in_ascending_order
+selection_rule: select_smallest_horizon_with_two_consecutive_nonnegative_uc_opd_minus_uniform_endpoints_and_absolute_increment_below_0_002
+run_all_automatically: false
+retention_options: [none, text_replay, kl_anchor, replay_plus_kl]
+selection_data: development_only
+minimum_seed_variability_runs: 3

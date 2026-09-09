@@ -1,0 +1,15 @@
+{
+  "evidence_class": "MEASURED",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "timestamp": "2026-09-09T04:45:00Z",
+  "status": "FAILED_ENGINEERING_PRE_FREEZE",
+  "failure_stage": "strict_neighborhood_construction",
+  "exception": "RuntimeError",
+  "message": "Strict same-task neighborhood unavailable: v34-utility_candidates-geometry-00019",
+  "corrective_action": "Regenerate all rows with deterministic answer-independent visual identity markers in unused border regions; retain all frozen neighborhood thresholds.",
+  "labels_generated": false,
+  "scientific_outcomes_exposed": false,
+  "thresholds_changed": false,
+  "partial_attempt_preserved": true,
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_02-failed"
+}

@@ -1,0 +1,16 @@
+{
+  "evidence_class": "MEASURED",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "timestamp": "2026-09-09T04:36:00Z",
+  "status": "FAILED_ENGINEERING_PRE_FREEZE",
+  "failure_stage": "pre_freeze_generation",
+  "exception": "RuntimeError",
+  "message": "Encoded image identity collision",
+  "root_cause": "The initial generator compared a raw-pixel digest against the set of encoded-file digests.",
+  "corrective_action": "Track raw-pixel and encoded-file identities in separate sets; preserve this partial attempt and restart generation under a new attempt path.",
+  "labels_generated": false,
+  "scientific_outcomes_exposed": false,
+  "thresholds_changed": false,
+  "partial_attempt_preserved": true,
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_01-failed"
+}

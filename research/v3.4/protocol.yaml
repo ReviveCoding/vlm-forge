@@ -1,0 +1,22 @@
+protocol: VLM-Forge-3.4
+method: UC-OPD
+new_scientific_protocol: true
+source_tag: vlm-forge-v3.3-analysis-supplement-v1
+branch: v3.4-followup
+student: Qwen/Qwen3-VL-2B-Instruct
+teacher: Qwen/Qwen3-VL-4B-Instruct
+bridge_seeds: [3401, 3402, 3403]
+eta: [0.005, 0.010, 0.020, 0.040]
+tasks:
+  - geometry
+  - charts
+  - tables
+  - ocr
+  - counting
+  - spatial_relations
+  - transformations
+  - diagram_reasoning
+candidate_cohorts:
+  development: 192
+  sealed_replication: 64
+protected_access_before_cp09: prohibited

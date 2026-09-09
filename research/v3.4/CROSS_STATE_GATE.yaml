@@ -1,0 +1,13 @@
+version: 1
+cohort: sealed_replication
+planned_measurements: 768
+replication_pooled_median_adjacent_spearman_min: 0.50
+replication_median_adjacent_sign_agreement_min: 0.65
+median_cross_state_spearman_min: 0.50
+median_cross_state_sign_agreement_min: 0.65
+individual_cross_state_spearman_min: 0.20
+regime_label_agreement_min: 0.60
+regime_label_agreement_definition: mean_pairwise_exact_agreement_of_per_state_four_scale_regimes
+integrity_leakage_protected_checks: required
+replication_may_tune_protocol: false
+failure_action: terminal_measurement_study_no_oracle

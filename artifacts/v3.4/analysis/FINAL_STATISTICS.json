@@ -1,0 +1,223 @@
+{
+  "branch": "v3.4-followup",
+  "confirmatory_training": "UNSUPPORTED_NOT_RUN",
+  "cp04_metrics": {
+    "complete_twelve_cell_candidate_fraction": 1.0,
+    "median_nine_adjacent_sign_agreement": 0.890625,
+    "median_nine_state_adjacent_spearman": 0.875768046550742,
+    "minimum_pooled_adjacent_spearman": 0.7724694195363323,
+    "per_state_median_adjacent_spearman": {
+      "S1": 0.87922679922958,
+      "S2": 0.8742302579822588,
+      "S3": 0.875768046550742
+    },
+    "task_median_adjacent_spearman": {
+      "charts": 0.6130434782608695,
+      "counting": 0.917391304347826,
+      "diagram_reasoning": 0.917391304347826,
+      "geometry": 0.8939130434782607,
+      "ocr": 0.6069565217391303,
+      "spatial_relations": 0.9860869565217389,
+      "tables": 0.9321739130434782,
+      "transformations": 0.9608695652173912
+    },
+    "valid_candidates_by_task": {
+      "charts": 24,
+      "counting": 24,
+      "diagram_reasoning": 24,
+      "geometry": 24,
+      "ocr": 24,
+      "spatial_relations": 24,
+      "tables": 24,
+      "transformations": 24
+    },
+    "valid_measurement_fraction": 1.0
+  },
+  "cp04_status": "PASS",
+  "cp05_metrics": {
+    "cross_state": [
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.16666666666666666,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.625,
+        "spearman": 0.22829670329670326
+      },
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.05555555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.578125,
+        "spearman": 0.0706043956043956
+      },
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.10515873015873016,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.578125,
+        "spearman": 0.15856227106227105
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.20436507936507933,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.6875,
+        "spearman": 0.2566391941391941
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.24305555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.671875,
+        "spearman": 0.3148351648351648
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.2708333333333333,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.671875,
+        "spearman": 0.32467948717948714
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.251984126984127,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.734375,
+        "spearman": 0.29134615384615387
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.30158730158730157,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.734375,
+        "spearman": 0.34981684981684974
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.3234126984126984,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.71875,
+        "spearman": 0.4087912087912087
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.24305555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.734375,
+        "spearman": 0.28836996336996334
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.3412698412698412,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.75,
+        "spearman": 0.3755494505494505
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.2251984126984127,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.703125,
+        "spearman": 0.2805860805860806
+      }
+    ],
+    "median_cross_state_sign_agreement": 0.6953125,
+    "median_cross_state_spearman": 0.2898580586080586,
+    "minimum_cross_state_spearman": 0.0706043956043956,
+    "pooled_adjacent": [
+      {
+        "kendall_tau_b": 0.6014397905759162,
+        "left_eta": 0.005,
+        "n": 192,
+        "right_eta": 0.01,
+        "sign_agreement": 0.8177083333333334,
+        "spearman": 0.7440743428369911
+      },
+      {
+        "kendall_tau_b": 0.7517452006980804,
+        "left_eta": 0.01,
+        "n": 192,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.894021444266609
+      },
+      {
+        "kendall_tau_b": 0.8263525305410122,
+        "left_eta": 0.02,
+        "n": 192,
+        "right_eta": 0.04,
+        "sign_agreement": 0.9010416666666666,
+        "spearman": 0.9359978162385049
+      }
+    ],
+    "regime_counts": {
+      "ROBUST_HARMFUL": 3,
+      "ROBUST_HELPFUL": 11,
+      "SCALE_OR_STATE_SENSITIVE": 40,
+      "UNCERTAIN_MIXED": 10
+    },
+    "regime_label_agreement": 0.5,
+    "replication_median_adjacent_sign_agreement": 0.875,
+    "replication_pooled_median_adjacent_spearman": 0.894021444266609
+  },
+  "cp05_status": "FAIL",
+  "development_transactions": 2304,
+  "etas": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "evidence_class": "DERIVED",
+  "failed_requirements": [
+    "median_cross_state_spearman",
+    "no_cross_state_spearman_below_0_20",
+    "regime_label_agreement"
+  ],
+  "failed_scientific_gate": "V34-CP05_CROSS_STATE_REPLICATION_VALID",
+  "heavy_free_gib": 813.6581878662109,
+  "learned_uc_opd": "UNSUPPORTED_NOT_RUN",
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "oracle_actionability": "UNSUPPORTED_NOT_RUN",
+  "project": "VLM-Forge 3.4",
+  "protected_data_generated_or_accessed": false,
+  "protected_public_evaluation": "UNSUPPORTED_NOT_RUN",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "sealed_replication_transactions": 768,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "states": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "thresholds_or_protocol_definitions_changed_after_results": false,
+  "timestamp": "2026-09-09T19:52:11.372612+00:00",
+  "windows_free_gib": 57.823944091796875
+}

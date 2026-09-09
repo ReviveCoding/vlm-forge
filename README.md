@@ -1,4 +1,26 @@
-# VLM-Forge 3.3
+# VLM-Forge 3.4
+
+V3.4 is a new task-local, multi-scale, state-conditioned empirical distillation
+utility protocol on `v3.4-followup`. It concludes
+**COMPLETE_ITERATE_NEW_PROTOCOL** at the frozen CP05 cross-state replication
+gate. CP04 passed on all 2,304 development measurements, but the complete 768-cell
+sealed replication failed three cross-state requirements: median cross-state
+Spearman was 0.289858 (required at least 0.50), the minimum was 0.070604
+(required at least 0.20), and regime-label agreement was 0.50 (required at least
+0.60).
+
+Oracle actionability, learned UC-OPD, long-horizon and confirmatory training, and
+protected/public evaluation were therefore prohibited. They are unsupported, not
+measured zeros. No V3.4 protected data was generated or accessed, and no gate,
+eta, neighborhood, bridge state, cohort, threshold, statistic, or sign definition
+was changed after observing results.
+
+See the [V3.4 technical report](reports/v3.4/VLM_FORGE_V3_4_TECHNICAL_REPORT.md),
+[claim ledger](reports/v3.4/CLAIM_LEDGER.md), and
+[checkpoint status](reports/v3.4/CHECKPOINT_STATUS.md). The
+[V3.4 execution specification](VLMFORGE_CODEX_MASTER_V3_4.md) is authoritative.
+
+## V3.3 archived result
 
 V3.3 is a new direct-counterfactual-held-out-utility protocol on `v3.3-followup`.
 It tests utility stability, then an oracle's downstream benefit, before allowing

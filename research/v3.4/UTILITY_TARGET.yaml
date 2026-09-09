@@ -1,0 +1,12 @@
+version: 1
+primary_target: mean held-out same-task answer-token loss improvement
+formula: "u_local(i,s,k)=mean_j[L_j(theta_s)-L_j(theta_prime_i_s_k)]"
+positive_direction: improvement
+answer_token_normalization: mean_nats_per_answer_token
+material_threshold: 0.001
+etas: [0.005, 0.010, 0.020, 0.040]
+normalization: adapter_update_global_l2
+achieved_norm_relative_tolerance: 0.01
+same_example_post_update_is_target: false
+full_distribution_requirement: compatible tokenizer vocabulary and semantics
+evidence_rows: pair_level_pre_post_losses_preserved

@@ -1,0 +1,24 @@
+version: 1
+cohort: development
+planned_measurements: 2304
+integrity:
+  minimum_valid_fraction: 0.95
+  minimum_valid_candidates_per_task: 22
+  protected_access: prohibited
+  leakage_violations: 0
+  nonfinite_primary_utilities: 0
+  append_hash_replay: required
+  achieved_norm_relative_tolerance: 0.01
+rank_stability:
+  median_nine_state_adjacent_spearman_min: 0.60
+  per_state_median_adjacent_spearman_min: 0.50
+  pooled_adjacent_spearman_min: 0.30
+directional_stability:
+  sign_definition: sign_of_raw_utility_with_exact_zero_neutral
+  median_nine_adjacent_sign_agreement_min: 0.70
+task_coverage:
+  tasks_with_median_adjacent_spearman_ge_0_45_min: 6
+  task_family_median_adjacent_spearman_min: 0.10
+curve_usability:
+  complete_finite_twelve_cell_candidate_fraction_min: 0.90
+failure_action: terminal_measurement_study_no_replication_no_oracle

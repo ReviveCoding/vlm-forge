@@ -1,0 +1,116 @@
+{
+  "all_required_checks_pass": true,
+  "branch": "v3.4-followup",
+  "checks": [
+    {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/vlmforge/v34/terminal.py",
+        "src/vlmforge/v34/release.py",
+        "tests/v3_4"
+      ],
+      "exit_status": 0,
+      "output_tail": "3 files already formatted\n"
+    },
+    {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "exit_status": 0,
+      "output_tail": "All checks passed!\n"
+    },
+    {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "mypy",
+        "--follow-imports=skip",
+        "src/vlmforge/v34/terminal.py",
+        "src/vlmforge/v34/release.py"
+      ],
+      "exit_status": 0,
+      "output_tail": "Success: no issues found in 2 source files\n"
+    },
+    {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "pytest",
+        "tests/v3_4",
+        "-q",
+        "--no-cov"
+      ],
+      "exit_status": 0,
+      "output_tail": "......                                                                   [100%]\n6 passed in 7.50s\n"
+    },
+    {
+      "command": [
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-m",
+        "build"
+      ],
+      "exit_status": 0,
+      "output_tail": "Successfully built vlmforge-3.4.0.tar.gz and vlmforge-3.4.0-py3-none-any.whl\n* Creating isolated environment: venv+pip...\n* Installing packages in isolated environment:\n  - hatchling>=1.26\n* Getting build dependencies for sdist...\n* Installed build dependency versions:\n  - hatchling==1.32.0\n* Building sdist...\n* Building wheel from sdist\n* Creating isolated environment: venv+pip...\n* Installing packages in isolated environment:\n  - hatchling>=1.26\n* Getting build dependencies for wheel...\n* Installed build dependency versions:\n  - hatchling==1.32.0\n* Building wheel...\n"
+    },
+    {
+      "command": [
+        "/usr/bin/pip3",
+        "install",
+        "--no-deps",
+        "--target",
+        "/home/bjw-0/vlm-forge-heavy/tmp/vlmforge-v34-install-hquo6ej1/site",
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/dist/vlmforge-3.4.0-py3-none-any.whl"
+      ],
+      "exit_status": 0,
+      "output_tail": "Processing ./dist/vlmforge-3.4.0-py3-none-any.whl\nInstalling collected packages: vlmforge\nSuccessfully installed vlmforge-3.4.0\n"
+    },
+    {
+      "command": [
+        "/usr/bin/env",
+        "-u",
+        "PYTHONPATH",
+        "/home/bjw-0/vlm-forge-heavy/venvs/vlmforge/bin/python",
+        "-c",
+        "import vlmforge; from vlmforge.v34.analysis import material; assert material(0.001) == 'HELPFUL'"
+      ],
+      "exit_status": 0,
+      "output_tail": ""
+    }
+  ],
+  "cuda_acquisition_rerun": false,
+  "evidence_class": "MEASURED",
+  "format_scope_note": "Outcome-producing CP04/CP05 source is frozen and was not reformatted after measurement; format checking covers new terminal/release code and V3.4 tests, while Ruff lint covers all source and tests.",
+  "heavy_free_gib": 813.6537742614746,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "preserved_terminal_engineering_attempts": [
+    {
+      "action": "analyze",
+      "scientific_evidence_changed": false,
+      "status": "RESUME_COLLISION_AFTER_PRIOR_COMPLETION"
+    },
+    {
+      "action": "quality_clean_install_smoke",
+      "scientific_evidence_changed": false,
+      "status": "FAILED_BEFORE_QUALITY_VERDICT_TEMPORARY_CWD_MISSING"
+    }
+  ],
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "strict_mypy_scope_note": "Strict mypy covers the post-analysis terminal and release controllers with imports skipped to avoid rewriting frozen scientific modules. The full V3.4 source audit was retained as a non-gating debt finding.",
+  "supersedes_failed_attempt": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/analysis/SOFTWARE_QUALITY_FINAL.json",
+  "timestamp": "2026-09-09T20:10:44.706616+00:00",
+  "windows_free_gib": 57.618675231933594
+}

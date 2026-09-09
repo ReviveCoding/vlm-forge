@@ -1,0 +1,462 @@
+{
+  "accounting_scope": "exclusive-wrapper wall phases including model loading, host overhead, and GPU work; not utilization-integrated execution time",
+  "all_phases_terminal": true,
+  "all_success_or_explicitly_preserved": true,
+  "branch": "v3.4-followup",
+  "evidence_class": "DERIVED",
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "phase_count": 17,
+  "phases": [
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/bridge.py"
+      ],
+      "elapsed_seconds": null,
+      "ended_at": "2026-09-09T05:31:18.778262+00:00",
+      "exit_status": null,
+      "phase": "bridge_attempt_01",
+      "start_sha256": "8a71c4887a968d1bd71e8adf3f9a923768fd877084dd40db56e061267c79d74a",
+      "started_at": "2026-09-09T05:16:38.128137+00:00",
+      "status": "FAILED",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 97.0,
+        "maximum_temperature_c": 84.0,
+        "mean_gpu_utilization_percent": 39.94224924012158,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T011624-117386.csv",
+        "peak_memory_mib": 6899,
+        "samples": 329,
+        "sha256": "9af5720ad53772b60000d6eb33745c043bbc97e74001c9b2ecedc3ec321d5919"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/bridge_attempt_01/FAILURE.json",
+      "terminal_sha256": "5257a43d6c8e41a02955423f8667f79edcefbe813017427a40b2f81de16dbd56"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/bridge.py"
+      ],
+      "elapsed_seconds": 814.2737947950081,
+      "ended_at": "2026-09-09T05:46:21.413294+00:00",
+      "exit_status": 0,
+      "phase": "bridge_attempt_02",
+      "start_sha256": "462ea1b623fe3de1c8fb51e4b405a3322ee5a637c27c0256ae08050e72ebcafd",
+      "started_at": "2026-09-09T05:32:47.087509+00:00",
+      "status": "PASS",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 93.0,
+        "maximum_temperature_c": 84.0,
+        "mean_gpu_utilization_percent": 41.85950413223141,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T013236-119988.csv",
+        "peak_memory_mib": 6899,
+        "samples": 242,
+        "sha256": "ac5c92cd548d2a1dd8b84de265e3411c0d53b7d835e1f7a063d15649a5f991f2"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/bridge_attempt_02/END.json",
+      "terminal_sha256": "7425e1837a726d7d137eb97b7ea9a6d6caa4d806173647d10b1ecfa8bb75a7b8"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 3346.5768221659964,
+      "ended_at": "2026-09-09T07:31:20.491514+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_01",
+      "start_sha256": "683ad8b978608dcae126c4e2e48aeeffb77f6b6a0cb44d48776e3ebb8899235a",
+      "started_at": "2026-09-09T06:35:33.897449+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 44.45933014354067,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T023513-128963.csv",
+        "peak_memory_mib": 9953,
+        "samples": 1254,
+        "sha256": "7a5406d0235b1452072877dce8402cc42464d06c720c227e10b86a082791161b"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_01/END.json",
+      "terminal_sha256": "7e292d57fea089236b521227071a4d1794607d5fd2d1bac34d963738e450626a"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2165.2661401270016,
+      "ended_at": "2026-09-09T08:08:22.492646+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_02",
+      "start_sha256": "79144ad4968e42976610ec6084bbd526cd4c4a8602cf85ed4ee7491582dd99f6",
+      "started_at": "2026-09-09T07:32:17.225944+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 86.0,
+        "mean_gpu_utilization_percent": 40.969494756911345,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T033155-136294.csv",
+        "peak_memory_mib": 9921,
+        "samples": 1049,
+        "sha256": "f1c7eacc28eea240f96d090df7ea2d379405988cf92bbf1bb03664b6dc091af8"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_02/END.json",
+      "terminal_sha256": "4b6b61d20bfdacc44fe5c66c6d87a0bf764e3d86982219794d7ea07c80a3f78d"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 3216.799380520999,
+      "ended_at": "2026-09-09T09:03:44.877414+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_03",
+      "start_sha256": "02af61fa3726f20b38b693a7cfcb21f83d45934c43c615ddf886e01d8281491c",
+      "started_at": "2026-09-09T08:10:08.075804+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 49.64576271186441,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T040941-142826.csv",
+        "peak_memory_mib": 9923,
+        "samples": 590,
+        "sha256": "0825d75943e5b10ccfb59c646b3f4967a89c03dbb5c669f24b2001f160769a4c"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_03/END.json",
+      "terminal_sha256": "531bf5793a02717cf00e286b85bb311eaa3c04d8066295bffc0a153e2f34898d"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 3017.337678371987,
+      "ended_at": "2026-09-09T10:32:44.307797+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_04",
+      "start_sha256": "6d0449461d517969fefb2de1fc8b27bc1237fd3a083ce090dc38ab47873fca6d",
+      "started_at": "2026-09-09T09:42:21.391066+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 100.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 44.99079189686925,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T054151-146427.csv",
+        "peak_memory_mib": 9893,
+        "samples": 543,
+        "sha256": "5a55ba549216a7e7f6f7459d3e2aa113c16f92a9c9045befd7e5eb279f0d3551"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_04/END.json",
+      "terminal_sha256": "acba6c01bb21788152a69bb827684af8151f1a42b41d57b9c97ccef42d5b1a58"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2963.673333925006,
+      "ended_at": "2026-09-09T11:24:03.927777+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_05",
+      "start_sha256": "8cc4979efe5eb8db1bae864f49ccb3400262f275c8d8b25e765a9e46bcebaa39",
+      "started_at": "2026-09-09T10:33:53.090330+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 44.38491295938105,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T063314-150284.csv",
+        "peak_memory_mib": 9929,
+        "samples": 517,
+        "sha256": "73689e15bd6fd025bc68e776e36cf456689dbf121703c638bd31eb7c86d532ca"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_05/END.json",
+      "terminal_sha256": "413c1f3065af4ffe83e7194682c0f112411aeed06dce3eef5be2e2327702c526"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2954.595435772004,
+      "ended_at": "2026-09-09T12:24:33.889888+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_06",
+      "start_sha256": "015d39a54537c0b8bb9ee7d840b7e2b23e9b6efafbbd36163e869c2444341bf1",
+      "started_at": "2026-09-09T11:34:11.958994+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 86.0,
+        "mean_gpu_utilization_percent": 40.61290322580645,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T073335-154139.csv",
+        "peak_memory_mib": 9881,
+        "samples": 465,
+        "sha256": "5b34ca004fcf3c8be67e6091406a2cf4db2348a6b76bca5fb2a79e5486368b4b"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_06/END.json",
+      "terminal_sha256": "2c7183c90ac10e5485456117ea24c5c1e03b8b5a1a75296a1098ade6a9478efc"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 3022.017610707,
+      "ended_at": "2026-09-09T13:18:38.444100+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_07",
+      "start_sha256": "8e875ae057ae8ec0b228cbed38e505face5cf9c8f3b68cdbeea18e855394a9e8",
+      "started_at": "2026-09-09T12:26:55.052930+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 100.0,
+        "maximum_temperature_c": 86.0,
+        "mean_gpu_utilization_percent": 39.229166666666664,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T082612-157660.csv",
+        "peak_memory_mib": 9903,
+        "samples": 480,
+        "sha256": "8355a02048ac63227e94e2c2c8a80adbb7c3fdbe4ed227fac586f935da270a70"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_07/END.json",
+      "terminal_sha256": "7d193c0f1b0fbfda8a5f0c04f60fbd8c6f2bc7cf5e48e2efc0d55b3d57e00bfa"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 3107.576784095989,
+      "ended_at": "2026-09-09T14:13:24.725492+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_08",
+      "start_sha256": "8812de0b1c63456521f41992e08365a12ed7f443da8d21e4380ea878ccc0f103",
+      "started_at": "2026-09-09T13:20:07.876549+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 100.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 34.819477434679335,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T091914-161366.csv",
+        "peak_memory_mib": 9889,
+        "samples": 421,
+        "sha256": "0750557c22f20ad5fbb6e185c93b28bab4f193e600a3aa2af12ab240d894e04a"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_08/END.json",
+      "terminal_sha256": "2a8c539bd9313dfc8ea12639b9783c8d17d84f55149af748f6a8876d9a3ba453"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "development",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 1935.344873140988,
+      "ended_at": "2026-09-09T15:17:53.029497+00:00",
+      "exit_status": 0,
+      "phase": "utility_development_attempt_09",
+      "start_sha256": "f17980f45160c5370c1563d05223bb999606d6e86343c11eb12d3ad6bbebaf8e",
+      "started_at": "2026-09-09T14:44:46.422786+00:00",
+      "status": "COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 98.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 31.165853658536584,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T104329-164293.csv",
+        "peak_memory_mib": 10151,
+        "samples": 615,
+        "sha256": "7e7a507852f515287b9e13c9583b6cd4c46392d5ab65390bc4b85e1bbb295473"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_development_attempt_09/END.json",
+      "terminal_sha256": "574a0a9935ec3f3c35856bd46487913db10d0af07495388de5c7369c70a6e1ce"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "qualification",
+        "--max-transactions",
+        "5"
+      ],
+      "elapsed_seconds": 341.9464130119886,
+      "ended_at": "2026-09-09T05:54:05.692206+00:00",
+      "exit_status": 0,
+      "phase": "utility_qualification_attempt_01",
+      "start_sha256": "d159608d90d72d5cf00357e3f8a60657c004d6c5a9048e7ba09e733ac94cb966",
+      "started_at": "2026-09-09T05:48:23.721451+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 97.0,
+        "maximum_temperature_c": 83.0,
+        "mean_gpu_utilization_percent": 29.960975609756098,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T014807-121948.csv",
+        "peak_memory_mib": 9809,
+        "samples": 205,
+        "sha256": "b30c7764fc64448c68d3551776525d5b9eae63ccad92b30b9a5fc82587589f53"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_01/END.json",
+      "terminal_sha256": "4310d63e56320c9866c58d068593c792288930c081c6b66d37c701dfb251f6c4"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "qualification"
+      ],
+      "elapsed_seconds": 2250.974995958997,
+      "ended_at": "2026-09-09T06:33:36.971254+00:00",
+      "exit_status": 0,
+      "phase": "utility_qualification_attempt_02",
+      "start_sha256": "8e523455a32cac65583c3bc85281ad723cdcdbb2cbe2a0a54de6198c0a37b0c0",
+      "started_at": "2026-09-09T05:56:05.969347+00:00",
+      "status": "COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 98.0,
+        "maximum_temperature_c": 84.0,
+        "mean_gpu_utilization_percent": 49.26955074875208,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T015528-123633.csv",
+        "peak_memory_mib": 9879,
+        "samples": 601,
+        "sha256": "0223920e800091bb8d4ec58b3d5fd5be7bd2d249c922fe034a5fc78ec00ce238"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_02/END.json",
+      "terminal_sha256": "bf39f1f700168adb71d42e9983675ad9a4acf9045bbcd14910054b8318ea13c2"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "sealed_replication",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2384.699547002994,
+      "ended_at": "2026-09-09T17:43:50.699564+00:00",
+      "exit_status": 0,
+      "phase": "utility_sealed_replication_attempt_01",
+      "start_sha256": "840efb6c4c99a5b77af81adc122c574e845ae888cbfc1ed014a249d8cbf2d9db",
+      "started_at": "2026-09-09T17:02:22.387122+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 95.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 35.33506044905008,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T130208-169575.csv",
+        "peak_memory_mib": 9939,
+        "samples": 579,
+        "sha256": "df8ed25c2b4ac8d32b552622205e576490b1e3aaec5c7efe2d3d41f921c3bd67"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_sealed_replication_attempt_01/END.json",
+      "terminal_sha256": "e7de84a41bc46288a32e4d572d3975613c641e3598a023db8bb46fd353fcee07"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "sealed_replication",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2313.809535446999,
+      "ended_at": "2026-09-09T18:56:42.908560+00:00",
+      "exit_status": 0,
+      "phase": "utility_sealed_replication_attempt_02",
+      "start_sha256": "6f666782b2842bbdce3f40a33559bf218070182d2a6fcc98d0af1b3ded682138",
+      "started_at": "2026-09-09T18:16:20.731557+00:00",
+      "status": "PARTIAL_COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 99.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 35.44368600682594,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T141603-173188.csv",
+        "peak_memory_mib": 9911,
+        "samples": 586,
+        "sha256": "56f764f6184dec1834974ae6da25c1c74275fa5e9dfa34af2ba650ea5a3fe257"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_sealed_replication_attempt_02/END.json",
+      "terminal_sha256": "8031f4e4ad52b8e8e37c0f8bbfaa8351388fff96f301bb065430d1723f91a04a"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/utility.py",
+        "--cohort",
+        "sealed_replication",
+        "--max-transactions",
+        "256"
+      ],
+      "elapsed_seconds": 2243.3681885029946,
+      "ended_at": "2026-09-09T19:38:39.960747+00:00",
+      "exit_status": 0,
+      "phase": "utility_sealed_replication_attempt_03",
+      "start_sha256": "275cb5b3957ac3e8f239f8531a3f3b47934af34ec9309a6b6d1e28d03c85f74f",
+      "started_at": "2026-09-09T18:59:26.733443+00:00",
+      "status": "COMPLETE",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 100.0,
+        "maximum_temperature_c": 85.0,
+        "mean_gpu_utilization_percent": 34.99496644295302,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T145858-177144.csv",
+        "peak_memory_mib": 9909,
+        "samples": 596,
+        "sha256": "439200823b802eb730a2ea07f5f48836a7699292fc847422399d70e3a5a12235"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_sealed_replication_attempt_03/END.json",
+      "terminal_sha256": "a66adf5a28eec2529d43c19ac0071593421e42b81e4a5ff33eba28d0cee8ede0"
+    },
+    {
+      "command": [
+        "/mnt/c/Users/bjw-0/Downloads/vlm-forge/src/vlmforge/v34/qualification.py"
+      ],
+      "elapsed_seconds": 237.91343772200344,
+      "ended_at": "2026-09-09T04:33:25.176463+00:00",
+      "exit_status": 0,
+      "phase": "gpu_attempt_01",
+      "start_sha256": "b0a9b41be1eca9723de8d32c5df1d5ec481b2b021589441db3bb3dd2484d2f17",
+      "started_at": "2026-09-09T04:29:03.694287+00:00",
+      "status": "PASS",
+      "telemetry": {
+        "maximum_gpu_utilization_percent": 87.0,
+        "maximum_temperature_c": 82.0,
+        "mean_gpu_utilization_percent": 27.928571428571427,
+        "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T002852-113344.csv",
+        "peak_memory_mib": 9855,
+        "samples": 196,
+        "sha256": "2cb340343db9fc5dd321ac9e5cf0fe3b20653f606240b3b45d39b3e2fc58fff7"
+      },
+      "terminal_path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/qualification/gpu_attempt_01/END.json",
+      "terminal_sha256": "a1c41125ae133d9285de3671ed41707de7c020406f77473c4f12b7031aa796de"
+    }
+  ],
+  "project": "VLM-Forge 3.4",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "recorded_phase_gpu_hours": 10.087826103129988,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1"
+}

@@ -1,0 +1,16 @@
+dataset_id: ForgeMM-V3.4
+seed: 3400400
+roles:
+  bridge_train: 6000
+  opd_train_pool: 3000
+  task_local_neighbor_pool: 3000
+  cross_task_neighbor_pool: 2000
+  long_horizon_dev: 2000
+  structural_eval_dev: 1000
+  utility_candidates: 256
+  recovery_qualification: 8
+protected_rows: 0
+image_size: [224, 224]
+difficulties: [easy, medium, hard]
+layouts: 4
+answer_normalization: strip_casefold_collapse_whitespace

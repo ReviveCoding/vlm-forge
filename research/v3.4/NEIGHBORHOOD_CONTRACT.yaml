@@ -1,0 +1,27 @@
+version: 1
+candidate_total: 256
+development_total: 192
+sealed_replication_total: 64
+candidate_balance_per_task: 32
+development_per_task: 24
+replication_per_task: 8
+candidate_order_seed: 344256
+local:
+  size: 8
+  same_task_required: true
+  same_difficulty_preferred: true
+  adjacent_difficulty_fallback_only: true
+  cross_task_fallback: prohibited
+  distinct_template_instance: true
+  distinct_semantic_identity: true
+  distinct_image_identity: true
+  answer_equivalence: prohibited
+  near_image_hamming_min_exclusive: 4
+  near_image_mean_pixel_l1_min: 0.015
+cross:
+  size: 4
+  cross_task_required: true
+  scientific_role: secondary_diagnostic_only
+  score_cohort: sealed_replication_only
+  score_etas: [0.010, 0.020]
+  earliest_access: after_cp05_pass

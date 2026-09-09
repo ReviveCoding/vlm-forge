@@ -1,0 +1,56 @@
+{
+  "append_hash_replay": true,
+  "bounded_interruption_restart": true,
+  "branch": "v3.4-followup",
+  "canonical_hashes": {
+    "cells_parquet_sha256": "dde2937def4281230980603d28b7d310f8d63e71a1b646f95ac5ae44b62a089c",
+    "duckdb_sha256": "68e4a375e79fb44769b7e422356148fc9ee219d0577ade992cee6c29621d8278",
+    "pairs_parquet_sha256": "b90f0a69ace15f69d078c957399a84711062e4a78963fde7953152bf378357b1",
+    "transactions_jsonl_sha256": "7cc3d0aa86a788dbe339283629f396ba8b834cc67662cab04b445f3c6a322f27"
+  },
+  "duplicate_gpu_owner": false,
+  "etas": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "evidence_class": "MEASURED",
+  "exact_restoration": true,
+  "heavy_free_gib": 815.0755233764648,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "maximum_eta_relative_error": 5.613402104254206e-08,
+  "pair_rows": 768,
+  "phase_paths": [
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_01",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_02"
+  ],
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "qualification_candidates": 8,
+  "qualification_rows_excluded_from_science": true,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "states": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "status": "PASS",
+  "telemetry": [
+    {
+      "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T014807-121948.csv",
+      "sha256": "b30c7764fc64448c68d3551776525d5b9eae63ccad92b30b9a5fc82587589f53"
+    },
+    {
+      "path": "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T015528-123633.csv",
+      "sha256": "0223920e800091bb8d4ec58b3d5fd5be7bd2d249c922fe034a5fc78ec00ce238"
+    }
+  ],
+  "timestamp": "2026-09-09T06:34:22.260937+00:00",
+  "transaction_ordering": "commit_after_all_eight_post_losses_norm_and_restoration",
+  "transactions": 96,
+  "windows_free_gib": 58.32184600830078
+}

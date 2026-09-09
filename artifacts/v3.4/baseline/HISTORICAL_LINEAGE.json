@@ -1,0 +1,46 @@
+{
+  "branch": "v3.4-followup",
+  "evidence_class": "MEASURED",
+  "heavy_free_gib": 815.8224678039551,
+  "historical_tags": {
+    "vlm-forge-v3.1.0": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+    "vlm-forge-v3.2.0": "0e5c1d794c9e4dc0792e0e80bc7e1ac6c8969fb4",
+    "vlm-forge-v3.3-analysis-supplement-v1": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+    "vlm-forge-v3.3.0": "e893572f694e95c582606a1bc414bf38b4fb5f6a"
+  },
+  "historical_worktree_diff": [],
+  "master_frozen_before_scientific_outcomes": true,
+  "master_path": "/mnt/c/Users/bjw-0/Downloads/vlm-forge/VLMFORGE_CODEX_MASTER_V3_4.md",
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "repo_toplevel": "/mnt/c/Users/bjw-0/Downloads/vlm-forge",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "starting_head": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "status": "PASS",
+  "supplement_release": {
+    "checksum_ledger_sha256": "77d03f09d89ec93124ed448ca8a5aa9501e5a10f0459918d6f583e3da80d453f",
+    "files_replayed": 104,
+    "manifest_sha256": "c5eb07130fc85ff2bf9841cb799504a9bb0a9361da4de5cd49a61fa4774c077a",
+    "path": "/home/bjw-0/vlm-forge-heavy/v3.3-analysis-supplement/69600cd6a17c7de1d98112ce9d89e04f1633926494b0672de5f279e596877e20/release/vlm-forge-v3.3-analysis-supplement-v1",
+    "status": "PASS"
+  },
+  "supplement_source_v33_cp02": "FAIL_UNCHANGED",
+  "supplement_source_v33_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "supplement_terminal_state": "COMPLETE_POSTHOC_DIAGNOSTIC_SUPPLEMENT",
+  "timestamp": "2026-09-09T04:23:01.523983+00:00",
+  "v33_cp02_decision": "ITERATE",
+  "v33_failed_gate": "V33-CP02",
+  "v33_release": {
+    "checksum_ledger_sha256": "3150c79a53bbbfb5c6a79867219450b8547e9aacbf4128eb2b6d9d24c9a57706",
+    "files_replayed": 120,
+    "manifest_sha256": "422010df83236f9bbf954b142e14f67fcf6d019d1d6e9a3fc4effa7af32b0537",
+    "path": "/home/bjw-0/vlm-forge-heavy/v3.3/f96fd90d6ac148503072428080e51e8868959836f2680058e17b0256c17d85c3/releases/vlmforge-3.3.0-attempt_01",
+    "status": "PASS"
+  },
+  "v33_terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "windows_free_gib": 57.32703399658203
+}

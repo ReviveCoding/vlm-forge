@@ -1,0 +1,14 @@
+{
+  "branch": "v3.4-followup",
+  "evidence_class": "UNSUPPORTED",
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "measured_zero": false,
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "Downstream expansion prohibited by V34-CP05_CROSS_STATE_REPLICATION_VALID; no experiment was run.",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "status": "SCIENTIFICALLY_INAPPLICABLE"
+}

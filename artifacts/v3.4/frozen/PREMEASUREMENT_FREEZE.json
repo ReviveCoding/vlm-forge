@@ -1,0 +1,80 @@
+{
+  "adapter_trees": {
+    "S1": {
+      "files": {
+        "README.md": "8cbef28f616a601964c94bd444dea3bd48a08c2b1f9acd1aaecdba135e7c42e7",
+        "adapter_config.json": "e112de94a3a7326c17d97202365c7d154d5a93ef4dc9ea61eb227c16c6f57a97",
+        "adapter_model.safetensors": "59ee9dab63fe0b9f91f468aa1acca859d639a898596373324d4bb0bdc2c75061"
+      },
+      "sha256": "d909834e926e17574e055d2ce9d3a771ded1fc542fa5b9816b79f00d49ba39b0"
+    },
+    "S2": {
+      "files": {
+        "README.md": "8cbef28f616a601964c94bd444dea3bd48a08c2b1f9acd1aaecdba135e7c42e7",
+        "adapter_config.json": "e112de94a3a7326c17d97202365c7d154d5a93ef4dc9ea61eb227c16c6f57a97",
+        "adapter_model.safetensors": "b1cdb83f500b59fa677aafa9fd2b7ee45272593422b4e49d31673517192595b2"
+      },
+      "sha256": "106a8bbc8f0835ed3e246024b11457f2287ea237bf73bb2a7dd0460b75c83cb8"
+    },
+    "S3": {
+      "files": {
+        "README.md": "8cbef28f616a601964c94bd444dea3bd48a08c2b1f9acd1aaecdba135e7c42e7",
+        "adapter_config.json": "e112de94a3a7326c17d97202365c7d154d5a93ef4dc9ea61eb227c16c6f57a97",
+        "adapter_model.safetensors": "f34f86764949e328d1a0da87ec0e3ebafe1937f605ef2b78ba4ae7dcd795c187"
+      },
+      "sha256": "6c3e48a1d9bc63736566017bf736ed4fabaf7a4e549f33e6c04a7851bffdf838"
+    }
+  },
+  "branch": "v3.4-followup",
+  "bridge_states": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "candidate_order_sha256": "10f0f23b234b61ec45d7abd6ff704c51bdb46ca46a216e18b955422fe28055b7",
+  "cp04_cp05_thresholds_frozen": true,
+  "development_candidates": 192,
+  "etas": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "evidence_class": "MEASURED",
+  "hash_set_sha256": "c34ed295e90ec787f9e27a4462b16eed6847ec4518e5f432368be529fee1fc67",
+  "hashes": {
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_03/DATA_AUDIT.json": "c3fbe8bb922871de47b28d6745f68d205e5ab8fd21f06cd9b0ad449646a609f1",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_03/NEIGHBORHOODS.json": "f0c42fa3cf0a0f15a83c6a0ddcb5cf7490219220d60a530291b8c9aae3d80c51",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_03/RECOVERY_NEIGHBORHOODS.json": "8228e5ba70631194934c4e0a5932aeb9d7265134bd0145a83dd59cf19f4dba65",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_03/canonical.duckdb": "f91ff921bf68a58ac8102b696ca2564a5742af0239b8d9817329b0df4f2f59aa",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/data/forgemm_v34_attempt_03/rows.parquet": "cfc1d08852641a13b1ed97ce86a73b234a543ba08081990cb84cc2f0b7ea718b",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/VLMFORGE_CODEX_MASTER_V3_4.md": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/configs/v3.4/backend.yaml": "a0cfaadddba9bae61d7bb858bdc8bed4274bd7d8f121e485bdabaaa80bf29435",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/configs/v3.4/data.yaml": "ec720d5d24f4d6aba311792d046cfd9bdf88afe69d84e50ae8ddc3fa18e23839",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/BRIDGE_STATE_CONTRACT.yaml": "97f589265c9029110f101eb1600885f6214e74ff6b04b29da185e75099a13273",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/CROSS_STATE_GATE.yaml": "110b45a2db510fe88b760f07c71995e5c7f067204c0a308b3b6e8ce4a33ce5dd",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/LEARNED_POLICY_GATE.yaml": "380b58800d6e878927938ffeac4e1bb902af7524decca9132b1ab5f4838027f1",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/LONG_HORIZON_GATE.yaml": "ecf991b02eb5f9f1642130a894a6f0a8425716446ab1788b7abea689af2eccc6",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/MULTISCALE_GATE.yaml": "de7021bd6b2f0f1e9e020de223e612755a77bc970bc1f3339cad3ca370a1fbc4",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/NEIGHBORHOOD_CONTRACT.yaml": "a50c11b64478a879688fa999a832d0c8fdcd6cbef8e62a14ecb74f6139c11479",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/ORACLE_ENDPOINT.yaml": "df616038bd75ee2c96dd9840683cc046ff9cd13ddd726eddf1dbe6f10c30fc7c",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/UTILITY_TARGET.yaml": "dce16771b01106ceba23618a236d9207c3fe5daf2277f67b15acfd2b8da6d51a",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4/protocol.yaml": "d69759169116df55bd4277d0523cc66eb604fa06b3162bb77295225c1bff4cff"
+  },
+  "heavy_free_gib": 815.1219596862793,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "material_threshold": 0.001,
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "recovery_semantics_frozen": true,
+  "sealed_replication_candidates": 64,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "statistics_frozen": true,
+  "status": "FROZEN_BEFORE_UTILITY_LABELS",
+  "timestamp": "2026-09-09T05:47:36.549983+00:00",
+  "utility_labels_present_at_freeze": false,
+  "windows_free_gib": 58.593353271484375
+}

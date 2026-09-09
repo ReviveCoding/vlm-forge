@@ -1,0 +1,23 @@
+{
+  "branch": "v3.4-followup",
+  "checksum_replay": "PASS",
+  "checksums_sha256": "4f88839869f1a1d540cdf616a4201bd362ba8054354e59920070816611c48aba",
+  "credential_exclusion": "PASS",
+  "evidence_class": "MEASURED",
+  "files": 155,
+  "local_only": true,
+  "manifest_sha256": "e3af9a69af4a38f8c23f2c5b590b2be04dda4b6778c5787e4aee78929f4710a9",
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/releases/vlmforge-3.4.0-attempt_01",
+  "preserved_failed_build_directories": [
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/releases/.building-zo4wqznl"
+  ],
+  "project": "VLM-Forge 3.4",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "public_protected_weight_raw_exclusion": "PASS",
+  "remote_publication": false,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "timestamp": "2026-09-09T20:13:46.745373+00:00"
+}

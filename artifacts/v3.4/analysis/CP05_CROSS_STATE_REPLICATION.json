@@ -1,0 +1,1278 @@
+{
+  "branch": "v3.4-followup",
+  "canonical_hashes": {
+    "cells_parquet_sha256": "9a8ae35e18cece882b09e2da98d33755a1eb4cb3998a5788bc6caa579d0b6256",
+    "duckdb_sha256": "326d5128f9480d6ca4d7ccb642fd22ecaefb0208e8f95a7acdd420948237ab4b",
+    "pairs_parquet_sha256": "346ad70024ad6378e8232800e6da3d4cdabb077c76f8d099a4acc42caa40b7fe",
+    "transactions_jsonl_sha256": "87307e0bdb8a9fa4092f464e670f11c624d1e7ab92134f45ad3038c1e1ee28f0"
+  },
+  "checkpoint": "V34-CP05_CROSS_STATE_REPLICATION_VALID",
+  "checks": {
+    "achieved_norms_within_tolerance": true,
+    "all_finite": true,
+    "median_cross_state_sign_agreement": true,
+    "median_cross_state_spearman": false,
+    "no_cross_state_spearman_below_0_20": false,
+    "planned_measurements_complete": true,
+    "regime_label_agreement": false,
+    "replication_median_adjacent_sign_agreement": true,
+    "replication_pooled_median_adjacent_spearman": true,
+    "zero_leakage": true,
+    "zero_protected_access": true
+  },
+  "evidence_class": "MEASURED",
+  "heavy_free_gib": 813.6586685180664,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "metrics": {
+    "cross_state": [
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.16666666666666666,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.625,
+        "spearman": 0.22829670329670326
+      },
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.05555555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.578125,
+        "spearman": 0.0706043956043956
+      },
+      {
+        "eta": 0.005,
+        "kendall_tau_b": 0.10515873015873016,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.578125,
+        "spearman": 0.15856227106227105
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.20436507936507933,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.6875,
+        "spearman": 0.2566391941391941
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.24305555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.671875,
+        "spearman": 0.3148351648351648
+      },
+      {
+        "eta": 0.01,
+        "kendall_tau_b": 0.2708333333333333,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.671875,
+        "spearman": 0.32467948717948714
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.251984126984127,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.734375,
+        "spearman": 0.29134615384615387
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.30158730158730157,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.734375,
+        "spearman": 0.34981684981684974
+      },
+      {
+        "eta": 0.02,
+        "kendall_tau_b": 0.3234126984126984,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.71875,
+        "spearman": 0.4087912087912087
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.24305555555555555,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S2",
+        "sign_agreement": 0.734375,
+        "spearman": 0.28836996336996334
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.3412698412698412,
+        "left_state": "S1",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.75,
+        "spearman": 0.3755494505494505
+      },
+      {
+        "eta": 0.04,
+        "kendall_tau_b": 0.2251984126984127,
+        "left_state": "S2",
+        "n": 64,
+        "right_state": "S3",
+        "sign_agreement": 0.703125,
+        "spearman": 0.2805860805860806
+      }
+    ],
+    "median_cross_state_sign_agreement": 0.6953125,
+    "median_cross_state_spearman": 0.2898580586080586,
+    "minimum_cross_state_spearman": 0.0706043956043956,
+    "pooled_adjacent": [
+      {
+        "kendall_tau_b": 0.6014397905759162,
+        "left_eta": 0.005,
+        "n": 192,
+        "right_eta": 0.01,
+        "sign_agreement": 0.8177083333333334,
+        "spearman": 0.7440743428369911
+      },
+      {
+        "kendall_tau_b": 0.7517452006980804,
+        "left_eta": 0.01,
+        "n": 192,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.894021444266609
+      },
+      {
+        "kendall_tau_b": 0.8263525305410122,
+        "left_eta": 0.02,
+        "n": 192,
+        "right_eta": 0.04,
+        "sign_agreement": 0.9010416666666666,
+        "spearman": 0.9359978162385049
+      }
+    ],
+    "regime_counts": {
+      "ROBUST_HARMFUL": 3,
+      "ROBUST_HELPFUL": 11,
+      "SCALE_OR_STATE_SENSITIVE": 40,
+      "UNCERTAIN_MIXED": 10
+    },
+    "regime_label_agreement": 0.5,
+    "replication_median_adjacent_sign_agreement": 0.875,
+    "replication_pooled_median_adjacent_spearman": 0.894021444266609
+  },
+  "multiscale": {
+    "global_regime_counts": {
+      "ROBUST_HARMFUL": 3,
+      "ROBUST_HELPFUL": 11,
+      "SCALE_OR_STATE_SENSITIVE": 40,
+      "UNCERTAIN_MIXED": 10
+    },
+    "global_regimes": {
+      "v34-utility_candidates-charts-00009": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-charts-00013": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-charts-00014": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-charts-00015": "ROBUST_HARMFUL",
+      "v34-utility_candidates-charts-00019": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-charts-00021": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-charts-00028": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-charts-00031": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00002": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00010": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00011": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00013": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00015": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00029": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-counting-00031": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-diagram_reasoning-00014": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-diagram_reasoning-00015": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-diagram_reasoning-00016": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-diagram_reasoning-00019": "ROBUST_HELPFUL",
+      "v34-utility_candidates-diagram_reasoning-00020": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-diagram_reasoning-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-diagram_reasoning-00023": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-diagram_reasoning-00031": "ROBUST_HELPFUL",
+      "v34-utility_candidates-geometry-00005": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-geometry-00008": "ROBUST_HARMFUL",
+      "v34-utility_candidates-geometry-00010": "ROBUST_HARMFUL",
+      "v34-utility_candidates-geometry-00013": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-geometry-00014": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-geometry-00015": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-geometry-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-geometry-00030": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00001": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-ocr-00005": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00012": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00021": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00023": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00025": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-ocr-00026": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-spatial_relations-00002": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-spatial_relations-00010": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-spatial_relations-00015": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-spatial_relations-00019": "ROBUST_HELPFUL",
+      "v34-utility_candidates-spatial_relations-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-spatial_relations-00023": "ROBUST_HELPFUL",
+      "v34-utility_candidates-spatial_relations-00028": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-spatial_relations-00031": "ROBUST_HELPFUL",
+      "v34-utility_candidates-tables-00005": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00007": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00013": "ROBUST_HELPFUL",
+      "v34-utility_candidates-tables-00016": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00018": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00021": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00022": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-tables-00028": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-transformations-00002": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-transformations-00005": "ROBUST_HELPFUL",
+      "v34-utility_candidates-transformations-00008": "ROBUST_HELPFUL",
+      "v34-utility_candidates-transformations-00009": "SCALE_OR_STATE_SENSITIVE",
+      "v34-utility_candidates-transformations-00010": "ROBUST_HELPFUL",
+      "v34-utility_candidates-transformations-00015": "UNCERTAIN_MIXED",
+      "v34-utility_candidates-transformations-00017": "ROBUST_HELPFUL",
+      "v34-utility_candidates-transformations-00027": "ROBUST_HELPFUL"
+    },
+    "pooled_adjacent": [
+      {
+        "kendall_tau_b": 0.6014397905759162,
+        "left_eta": 0.005,
+        "n": 192,
+        "right_eta": 0.01,
+        "sign_agreement": 0.8177083333333334,
+        "spearman": 0.7440743428369911
+      },
+      {
+        "kendall_tau_b": 0.7517452006980804,
+        "left_eta": 0.01,
+        "n": 192,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.894021444266609
+      },
+      {
+        "kendall_tau_b": 0.8263525305410122,
+        "left_eta": 0.02,
+        "n": 192,
+        "right_eta": 0.04,
+        "sign_agreement": 0.9010416666666666,
+        "spearman": 0.9359978162385049
+      }
+    ],
+    "state_adjacent": [
+      {
+        "kendall_tau_b": 0.6021825396825397,
+        "left_eta": 0.005,
+        "n": 64,
+        "right_eta": 0.01,
+        "sign_agreement": 0.828125,
+        "spearman": 0.7396062271062269,
+        "state_id": "S1"
+      },
+      {
+        "kendall_tau_b": 0.6626984126984127,
+        "left_eta": 0.01,
+        "n": 64,
+        "right_eta": 0.02,
+        "sign_agreement": 0.828125,
+        "spearman": 0.8242216117216117,
+        "state_id": "S1"
+      },
+      {
+        "kendall_tau_b": 0.8432539682539681,
+        "left_eta": 0.02,
+        "n": 64,
+        "right_eta": 0.04,
+        "sign_agreement": 0.90625,
+        "spearman": 0.9577838827838827,
+        "state_id": "S1"
+      },
+      {
+        "kendall_tau_b": 0.566468253968254,
+        "left_eta": 0.005,
+        "n": 64,
+        "right_eta": 0.01,
+        "sign_agreement": 0.796875,
+        "spearman": 0.7285256410256409,
+        "state_id": "S2"
+      },
+      {
+        "kendall_tau_b": 0.8055555555555556,
+        "left_eta": 0.01,
+        "n": 64,
+        "right_eta": 0.02,
+        "sign_agreement": 0.90625,
+        "spearman": 0.9347527472527472,
+        "state_id": "S2"
+      },
+      {
+        "kendall_tau_b": 0.8561507936507935,
+        "left_eta": 0.02,
+        "n": 64,
+        "right_eta": 0.04,
+        "sign_agreement": 0.9375,
+        "spearman": 0.9386446886446885,
+        "state_id": "S2"
+      },
+      {
+        "kendall_tau_b": 0.613095238095238,
+        "left_eta": 0.005,
+        "n": 64,
+        "right_eta": 0.01,
+        "sign_agreement": 0.828125,
+        "spearman": 0.7386904761904761,
+        "state_id": "S3"
+      },
+      {
+        "kendall_tau_b": 0.7748015873015873,
+        "left_eta": 0.01,
+        "n": 64,
+        "right_eta": 0.02,
+        "sign_agreement": 0.890625,
+        "spearman": 0.8968864468864468,
+        "state_id": "S3"
+      },
+      {
+        "kendall_tau_b": 0.7817460317460316,
+        "left_eta": 0.02,
+        "n": 64,
+        "right_eta": 0.04,
+        "sign_agreement": 0.859375,
+        "spearman": 0.9030219780219779,
+        "state_id": "S3"
+      }
+    ],
+    "state_regimes": {
+      "v34-utility_candidates-charts-00009": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-charts-00013": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-charts-00014": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-charts-00015": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-charts-00019": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-charts-00021": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-charts-00028": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-charts-00031": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-counting-00002": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-counting-00010": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-counting-00011": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-counting-00013": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-counting-00015": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-counting-00022": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-counting-00029": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-counting-00031": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-diagram_reasoning-00014": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-diagram_reasoning-00015": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-diagram_reasoning-00016": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-diagram_reasoning-00019": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-diagram_reasoning-00020": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-diagram_reasoning-00022": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-diagram_reasoning-00023": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-diagram_reasoning-00031": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-geometry-00005": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-geometry-00008": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-geometry-00010": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-geometry-00013": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-geometry-00014": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-geometry-00015": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-geometry-00022": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-geometry-00030": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-ocr-00001": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-ocr-00005": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-ocr-00012": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-ocr-00021": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-ocr-00022": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-ocr-00023": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-ocr-00025": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-ocr-00026": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-spatial_relations-00002": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-spatial_relations-00010": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-spatial_relations-00015": {
+        "S1": "UNCERTAIN_MIXED",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-spatial_relations-00019": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-spatial_relations-00022": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-spatial_relations-00023": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-spatial_relations-00028": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-spatial_relations-00031": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-tables-00005": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-tables-00007": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-tables-00013": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-tables-00016": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-tables-00018": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-tables-00021": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-tables-00022": {
+        "S1": "ROBUST_HARMFUL",
+        "S2": "SCALE_OR_STATE_SENSITIVE",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-tables-00028": {
+        "S1": "SCALE_OR_STATE_SENSITIVE",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "SCALE_OR_STATE_SENSITIVE"
+      },
+      "v34-utility_candidates-transformations-00002": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-transformations-00005": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-transformations-00008": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-transformations-00009": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HARMFUL",
+        "S3": "ROBUST_HARMFUL"
+      },
+      "v34-utility_candidates-transformations-00010": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "ROBUST_HELPFUL",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-transformations-00015": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "UNCERTAIN_MIXED"
+      },
+      "v34-utility_candidates-transformations-00017": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "ROBUST_HELPFUL"
+      },
+      "v34-utility_candidates-transformations-00027": {
+        "S1": "ROBUST_HELPFUL",
+        "S2": "UNCERTAIN_MIXED",
+        "S3": "ROBUST_HELPFUL"
+      }
+    },
+    "task_adjacent": [
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.875,
+        "spearman": 0.4761904761904762,
+        "state_id": "S1",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.5476190476190477,
+        "state_id": "S1",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.9523809523809524,
+        "state_id": "S1",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.1666666666666667,
+        "state_id": "S2",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.75,
+        "spearman": 0.7619047619047621,
+        "state_id": "S2",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.9047619047619048,
+        "state_id": "S2",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.875,
+        "spearman": 0.8095238095238096,
+        "state_id": "S3",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.625,
+        "spearman": 0.6904761904761906,
+        "state_id": "S3",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.880952380952381,
+        "state_id": "S3",
+        "task_family": "charts"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.5714285714285715,
+        "state_id": "S1",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.75,
+        "spearman": 0.9523809523809524,
+        "state_id": "S1",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S1",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S2",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.8095238095238096,
+        "state_id": "S2",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.9285714285714287,
+        "state_id": "S2",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.625,
+        "spearman": 0.261904761904762,
+        "state_id": "S3",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.8095238095238096,
+        "state_id": "S3",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.75,
+        "spearman": 0.9285714285714287,
+        "state_id": "S3",
+        "task_family": "counting"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S1",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.9523809523809524,
+        "state_id": "S1",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S1",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.4047619047619048,
+        "state_id": "S2",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S2",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.8571428571428572,
+        "state_id": "S2",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.8571428571428572,
+        "state_id": "S3",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "diagram_reasoning"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.875,
+        "spearman": 0.8571428571428572,
+        "state_id": "S1",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.625,
+        "spearman": 0.6190476190476191,
+        "state_id": "S1",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.9047619047619048,
+        "state_id": "S1",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.6904761904761906,
+        "state_id": "S2",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 1.0,
+        "state_id": "S2",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.9761904761904763,
+        "state_id": "S2",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "geometry"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.5,
+        "spearman": 0.19047619047619052,
+        "state_id": "S1",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.5952380952380953,
+        "state_id": "S1",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.75,
+        "spearman": 0.9761904761904763,
+        "state_id": "S1",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.38095238095238104,
+        "state_id": "S2",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.75,
+        "spearman": 0.7142857142857144,
+        "state_id": "S2",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.9285714285714287,
+        "state_id": "S2",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.5,
+        "spearman": 0.04761904761904763,
+        "state_id": "S3",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.75,
+        "spearman": 0.38095238095238104,
+        "state_id": "S3",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.625,
+        "spearman": 0.6904761904761906,
+        "state_id": "S3",
+        "task_family": "ocr"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.875,
+        "spearman": 0.3333333333333334,
+        "state_id": "S1",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.6428571428571429,
+        "state_id": "S1",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 1.0,
+        "state_id": "S1",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.28571428571428575,
+        "state_id": "S2",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 1.0,
+        "state_id": "S2",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.875,
+        "spearman": 0.5000000000000001,
+        "state_id": "S2",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.9523809523809524,
+        "state_id": "S3",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.9523809523809524,
+        "state_id": "S3",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 1.0,
+        "state_id": "S3",
+        "task_family": "spatial_relations"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.6666666666666669,
+        "state_id": "S1",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.625,
+        "spearman": 0.7380952380952381,
+        "state_id": "S1",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.75,
+        "spearman": 0.9285714285714287,
+        "state_id": "S1",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.875,
+        "spearman": 0.8333333333333335,
+        "state_id": "S2",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.9761904761904763,
+        "state_id": "S2",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S2",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.625,
+        "spearman": 0.5952380952380953,
+        "state_id": "S3",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.880952380952381,
+        "state_id": "S3",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 0.75,
+        "spearman": 0.9047619047619048,
+        "state_id": "S3",
+        "task_family": "tables"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S1",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S1",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.880952380952381,
+        "state_id": "S1",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 0.75,
+        "spearman": 0.880952380952381,
+        "state_id": "S2",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 0.875,
+        "spearman": 0.9761904761904763,
+        "state_id": "S2",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 1.0,
+        "state_id": "S2",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.005,
+        "right_eta": 0.01,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.01,
+        "right_eta": 0.02,
+        "sign_agreement": 1.0,
+        "spearman": 0.9523809523809524,
+        "state_id": "S3",
+        "task_family": "transformations"
+      },
+      {
+        "left_eta": 0.02,
+        "right_eta": 0.04,
+        "sign_agreement": 1.0,
+        "spearman": 0.9761904761904763,
+        "state_id": "S3",
+        "task_family": "transformations"
+      }
+    ],
+    "task_median_adjacent_spearman": {
+      "charts": 0.7619047619047621,
+      "counting": 0.880952380952381,
+      "diagram_reasoning": 0.880952380952381,
+      "geometry": 0.9761904761904763,
+      "ocr": 0.5952380952380953,
+      "spatial_relations": 0.9523809523809524,
+      "tables": 0.880952380952381,
+      "transformations": 0.9761904761904763
+    }
+  },
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "status": "FAIL",
+  "timestamp": "2026-09-09T19:42:25.521092+00:00",
+  "windows_free_gib": 57.817745208740234
+}

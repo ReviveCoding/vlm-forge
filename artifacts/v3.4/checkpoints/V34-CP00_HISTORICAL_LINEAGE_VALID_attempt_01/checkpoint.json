@@ -1,0 +1,24 @@
+{
+  "artifact_hashes": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/VLMFORGE_CODEX_MASTER_V3_4.md": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/PROTOCOL_IDENTITY.json": "a4fc9fa7a8d19279db7876fe844dbaa7c2fc7ff640134dd97a40d838147548fc",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/baseline/HISTORICAL_LINEAGE.json": "906bbf8187fbbebd1bcfd747db737c6b99ca87702bb449a76e4554e51216ccd8"
+  },
+  "attempt": 1,
+  "branch": "v3.4-followup",
+  "checkpoint_id": "V34-CP00_HISTORICAL_LINEAGE_VALID",
+  "decision": "PASS",
+  "git_branch": "v3.4-followup",
+  "git_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "heavy_free_gib": 815.8224678039551,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "Exact repository and four historical tags verified; V3.3 remains COMPLETE_ITERATE_NEW_PROTOCOL with V33-CP02 failed; both local release checksum ledgers replayed; V3.4 master hash frozen before outcomes.",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "timestamp": "2026-09-09T04:23:02.830536+00:00",
+  "windows_free_gib": 57.327030181884766
+}

@@ -1,0 +1,46 @@
+{
+  "branch": "v3.4-followup",
+  "claims": [
+    {
+      "claim": "CP04 task-local multi-scale validity passed.",
+      "evidence_class": "MEASURED",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "CP05 cross-state replication validity passed.",
+      "evidence_class": "MEASURED",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "claim": "Utility is causally actionable through an Oracle.",
+      "evidence_class": "UNSUPPORTED",
+      "status": "NOT_RUN"
+    },
+    {
+      "claim": "A learned UC-OPD policy is valid or deployable.",
+      "evidence_class": "UNSUPPORTED",
+      "status": "NOT_RUN"
+    },
+    {
+      "claim": "UC-OPD improves confirmatory or protected endpoints.",
+      "evidence_class": "UNSUPPORTED",
+      "status": "NOT_RUN"
+    }
+  ],
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "prohibited_claims": [
+    "SOTA",
+    "production-ready",
+    "Apple deployment or affiliation",
+    "Apple-device latency",
+    "multi-GPU speedup",
+    "universal utility",
+    "general safety"
+  ],
+  "project": "VLM-Forge 3.4",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL"
+}

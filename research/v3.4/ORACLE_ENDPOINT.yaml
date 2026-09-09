@@ -1,0 +1,14 @@
+version: 1
+pilot_opportunities_per_arm_per_state: 32
+global_eta_harmful_rate_tolerance: 0.02
+states: [S1, S2, S3]
+uniform_arm: strict_opd_frozen_global_eta
+oracle_arm: development_maximin_adaptive_eta_or_skip
+endpoint: mean_change_in_prespecified_long_horizon_dev_answer_token_loss
+practical_margin_nats_per_answer_token: 0.002
+positive_states_required: 2
+retention:
+  evaluators: [MMLU, ARC-Challenge]
+  accuracy_noninferiority_margin: 0.02
+integrity_required: true
+failure_action: prohibit_learned_policy_and_terminalize

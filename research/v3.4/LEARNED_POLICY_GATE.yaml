@@ -1,0 +1,21 @@
+version: 1
+training_cohort: development_only
+evaluation_cohort: sealed_replication_only
+group_disjoint_by: candidate_id
+model_families: [regularized_multinomial_logistic, gradient_boosted_trees, small_mlp]
+maximum_model_configurations: 9
+predictive_requirements:
+  regime_macro_f1_min: 0.40
+  harmful_recall_min: 0.70
+  robust_helpful_precision_min: 0.65
+  scale_sensitive_recall_min: 0.50
+  expected_selected_measured_utility_above_uniform: true
+downstream_requirements:
+  reproduce_oracle_improvement_fraction_min: 0.50
+  retention_accuracy_noninferiority_margin: 0.02
+prohibited_features:
+  - direct_utility
+  - ground_truth_loss
+  - answer_label_teacher_correctness
+  - future_post_update_loss
+  - ground_truth_success_gradient_alignment

@@ -1,0 +1,23 @@
+{
+  "evidence_class": "MEASURED",
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "timestamp": "2026-09-09T05:25:00Z",
+  "status": "FAILED_ENGINEERING_PRE_FREEZE",
+  "failure_stage": "save_reload_trainable_hash_validation",
+  "root_cause": "PeftModel.from_pretrained defaulted to inference-only, so the reload trainable-parameter set was empty.",
+  "measured_facts": {
+    "states_completed": 3,
+    "optimizer_updates_per_state": 64,
+    "distinct_adapter_hashes": true,
+    "distinct_data_order_hashes": true,
+    "finite_losses_and_gradients": true,
+    "save_reload_generation_equal": true,
+    "reload_trainable_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "corrective_action": "Reload the adapter with is_trainable=true before computing the validation hash; rerun all matched states under unchanged settings.",
+  "utility_labels_generated": false,
+  "scientific_outcomes_exposed": false,
+  "thresholds_changed": false,
+  "failed_attempt_preserved": true,
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/runs/bridge_attempt_01_failed"
+}

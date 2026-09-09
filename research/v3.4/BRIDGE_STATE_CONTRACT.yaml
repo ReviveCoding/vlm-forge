@@ -1,0 +1,23 @@
+version: 1
+states:
+  - {id: S1, seed: 3401}
+  - {id: S2, seed: 3402}
+  - {id: S3, seed: 3403}
+optimizer_updates: 64
+recovery_interval_updates: 16
+matched_hyperparameters: true
+distinct_data_order_required: true
+select_best_state: prohibited
+student_base_dtype: bfloat16
+adapter_dtype: float32
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.0
+  targets: [q_proj, v_proj]
+optimizer:
+  name: AdamW
+  learning_rate: 0.0001
+  gradient_clip_norm: 10.0
+save_reload_equivalence_required: true
+protected_data: prohibited

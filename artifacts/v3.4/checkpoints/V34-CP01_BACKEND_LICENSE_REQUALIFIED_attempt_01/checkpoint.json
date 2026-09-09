@@ -1,0 +1,25 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T002852-113344.csv": "cc5bfccce3d00d9d8eafa793b0b0d3a2eb104593f70f0731970c27a06a72c10c",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/qualification/BACKEND_LICENSE_REQUALIFIED.json": "0b004028bb7fb56e51a4de107eadcf4fc6f703576d0f9dbf72d406318ba1d5e7",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/configs/v3.4/backend.yaml": "a0cfaadddba9bae61d7bb858bdc8bed4274bd7d8f121e485bdabaaa80bf29435",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/data/manifests/v3.4/MODEL_BACKEND_LICENSE_LEDGER.yaml": "3bb8f08e97b249fd94ff31151fe85fbab97ddb36605224326adad039deaebfb3"
+  },
+  "attempt": 1,
+  "branch": "v3.4-followup",
+  "checkpoint_id": "V34-CP01_BACKEND_LICENSE_REQUALIFIED",
+  "decision": "PASS",
+  "git_branch": "v3.4-followup",
+  "git_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "heavy_free_gib": 815.8157997131348,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "Pinned Apache-2.0 Qwen3-VL student/teacher independently passed multimodal generation, aligned full-distribution JSD, LoRA update/reload, normalized adapter update, and strict eight-neighbor H_local engineering checks. Current TRL docs do not explicitly list Qwen3-VL; no official-support claim is made.",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "timestamp": "2026-09-09T04:33:26.874355+00:00",
+  "windows_free_gib": 57.09604263305664
+}

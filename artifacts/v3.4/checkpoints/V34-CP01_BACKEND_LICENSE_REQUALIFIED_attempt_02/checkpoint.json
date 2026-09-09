@@ -1,0 +1,30 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T002852-113344.csv": "2cb340343db9fc5dd321ac9e5cf0fe3b20653f606240b3b45d39b3e2fc58fff7",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/qualification/gpu_attempt_01/END.json": "a1c41125ae133d9285de3671ed41707de7c020406f77473c4f12b7031aa796de",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/qualification/gpu_attempt_01/START.json": "b0a9b41be1eca9723de8d32c5df1d5ec481b2b021589441db3bb3dd2484d2f17",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/qualification/BACKEND_LICENSE_REQUALIFIED.json": "0b004028bb7fb56e51a4de107eadcf4fc6f703576d0f9dbf72d406318ba1d5e7",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/qualification/CP01_CHECKPOINT_ATTEMPT_01_INVALID.json": "fb699169dd4685b249b5baa62aa2bc7925833946618797e7c8532edaa85c9c3e",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/configs/v3.4/backend.yaml": "a0cfaadddba9bae61d7bb858bdc8bed4274bd7d8f121e485bdabaaa80bf29435",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/data/manifests/v3.4/MODEL_BACKEND_LICENSE_LEDGER.yaml": "3bb8f08e97b249fd94ff31151fe85fbab97ddb36605224326adad039deaebfb3"
+  },
+  "attempt": 2,
+  "branch": "v3.4-followup",
+  "checkpoint_id": "V34-CP01_BACKEND_LICENSE_REQUALIFIED",
+  "decision": "PASS",
+  "git_branch": "v3.4-followup",
+  "git_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "heavy_free_gib": 815.8152008056641,
+  "invalid_prior_attempt_retained": true,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "CP01 independently passed. Attempt 01 is retained as transaction-order invalid because it hashed active telemetry; attempt 02 hashes the finalized wrapper output and unchanged measured qualification without a GPU rerun.",
+  "rescored_or_remeasured": false,
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "timestamp": "2026-09-09T04:39:05.548524+00:00",
+  "windows_free_gib": 57.09189987182617
+}

@@ -1,0 +1,32 @@
+{
+  "artifact_hashes": {
+    "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T014807-121948.csv": "b30c7764fc64448c68d3551776525d5b9eae63ccad92b30b9a5fc82587589f53",
+    "/home/bjw-0/vlm-forge-heavy/logs/gpu-telemetry-20260909T015528-123633.csv": "0223920e800091bb8d4ec58b3d5fd5be7bd2d249c922fe034a5fc78ec00ce238",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/qualification/canonical.duckdb": "68e4a375e79fb44769b7e422356148fc9ee219d0577ade992cee6c29621d8278",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/qualification/cells.parquet": "dde2937def4281230980603d28b7d310f8d63e71a1b646f95ac5ae44b62a089c",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/qualification/pairs.parquet": "b90f0a69ace15f69d078c957399a84711062e4a78963fde7953152bf378357b1",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/qualification/transactions.jsonl": "7cc3d0aa86a788dbe339283629f396ba8b834cc67662cab04b445f3c6a322f27",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_01/END.json": "4310d63e56320c9866c58d068593c792288930c081c6b66d37c701dfb251f6c4",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_01/START.json": "d159608d90d72d5cf00357e3f8a60657c004d6c5a9048e7ba09e733ac94cb966",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_02/END.json": "bf39f1f700168adb71d42e9983675ad9a4acf9045bbcd14910054b8318ea13c2",
+    "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/phases/utility_qualification_attempt_02/START.json": "8e523455a32cac65583c3bc85281ad723cdcdbb2cbe2a0a54de6198c0a37b0c0",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4/recovery/PROCESS_RECOVERY_QUALIFICATION.json": "f58160e574e927a826854b8c1495928dbecf8aad9913b1b0444f73f81d04c035"
+  },
+  "attempt": 1,
+  "branch": "v3.4-followup",
+  "checkpoint_id": "V34-CP03_MEASUREMENT_RECOVERY_VALID",
+  "decision": "PASS",
+  "git_branch": "v3.4-followup",
+  "git_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "heavy_free_gib": 815.0755233764648,
+  "master_sha256": "309350541440ba270db3ae4a631b18aea2d20f1f7bb2af4a83a7a47bd18b4f2c",
+  "project": "VLM-Forge 3.4",
+  "protected_data_accessed": false,
+  "protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "protocol_version": "3.4",
+  "reason": "All 8 outcome-blind qualification candidates completed 3 states x 4 eta with exact restoration, normalized-update tolerance, pair aggregation, append/hash replay, and a bounded partial-run/resume demonstration under exclusive GPU telemetry.",
+  "source_commit": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+  "source_tag": "vlm-forge-v3.3-analysis-supplement-v1",
+  "timestamp": "2026-09-09T06:34:23.213763+00:00",
+  "windows_free_gib": 58.32161331176758
+}
