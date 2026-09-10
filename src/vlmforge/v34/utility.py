@@ -108,9 +108,7 @@ def validate_prefix(
     prior = "GENESIS"
     bridge = read(ART / "bridge/BRIDGE_STATES.json")
     adapter_hashes = {item["state_id"]: item["adapter_hash"] for item in bridge["states"]}
-    mapping_hashes = {
-        str(item["candidate_id"]): str(item["h_local_hash"]) for item in mappings
-    }
+    mapping_hashes = {str(item["candidate_id"]): str(item["h_local_hash"]) for item in mappings}
     for index, record in enumerate(records):
         state_id, candidate_id, eta = keys[index]
         payload = {key: value for key, value in record.items() if key != "record_hash"}
@@ -138,9 +136,7 @@ def neighbor_losses(
     values: list[float] = []
     with torch.no_grad():
         for example_id in neighbor_ids:
-            inputs, answer, prompt_length = _answer_inputs(
-                processor, indexed.loc[example_id]
-            )
+            inputs, answer, prompt_length = _answer_inputs(processor, indexed.loc[example_id])
             loss = _ground_truth_loss(model, inputs, answer, prompt_length)
             values.append(float(loss.detach()))
             del inputs, answer, loss
@@ -296,8 +292,7 @@ def measure_candidate(
         records.append(payload)
         committed += 1
         print(
-            f"{cohort} transactions={len(records)} "
-            f"{state_id} {row.example_id} eta={eta}",
+            f"{cohort} transactions={len(records)} {state_id} {row.example_id} eta={eta}",
             flush=True,
         )
     restore(parameters, base)
@@ -386,8 +381,7 @@ def run(cohort: str, max_transactions: int | None) -> None:
                 completed = {
                     float(record["eta_requested"])
                     for record in records
-                    if record["state_id"] == state_id
-                    and record["candidate_id"] == candidate_id
+                    if record["state_id"] == state_id and record["candidate_id"] == candidate_id
                 }
                 remaining = [eta for eta in ETAS if eta not in completed]
                 if not remaining:

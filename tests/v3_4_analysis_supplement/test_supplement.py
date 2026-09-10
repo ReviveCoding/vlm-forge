@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from vlmforge.v34_analysis.constants import HEAVY, ROOT, SOURCE_COMMIT
+from vlmforge.v34_analysis.constants import FINAL_TAG, HEAVY, ROOT, SOURCE_COMMIT
 from vlmforge.v34_analysis.io import git, sha256_file
 from vlmforge.v34_analysis.metrics import (
     adjust_pvalues,
@@ -28,6 +28,7 @@ def test_historical_source_and_tags_are_immutable() -> None:
         git(
             "diff",
             "vlm-forge-v3.4.0",
+            FINAL_TAG,
             "--",
             "artifacts/v3.4",
             "reports/v3.4",
@@ -94,6 +95,7 @@ def test_material_and_multiplicity() -> None:
     assert adjust_pvalues([0.001, 0.01, 0.2], "holm") == pytest.approx([0.003, 0.02, 0.2])
 
 
+@pytest.mark.scientific_replay
 def test_canonical_counts_pair_aggregation_and_guards() -> None:
     canonical = HEAVY / "canonical"
     if not canonical.exists():
@@ -125,6 +127,7 @@ def test_checkpoint_and_replication_guards() -> None:
     assert model.replication_evaluations.max() == 1
 
 
+@pytest.mark.scientific_replay
 def test_source_hashes_match_archived_checkpoint() -> None:
     cp05 = json.loads(
         (ROOT / "artifacts/v3.4/analysis/CP05_CROSS_STATE_REPLICATION.json").read_text()

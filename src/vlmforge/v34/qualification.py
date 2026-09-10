@@ -243,8 +243,7 @@ def main() -> None:
                 "single_cuda_device": torch.cuda.device_count() == 1,
                 "physical_vram_respected": int(backend["peak_reserved_bytes"])
                 < torch.cuda.get_device_properties(0).total_memory,
-                "full_distribution_semantics": backend["distillation_divergence"]
-                == "JSD_beta_0.5",
+                "full_distribution_semantics": backend["distillation_divergence"] == "JSD_beta_0.5",
                 "normalized_update": local["status"] == "PASS",
                 "strict_eight_same_task_hlocal_fixture": local["same_task_neighbors"] == 8
                 and not local["cross_task_fallback"],

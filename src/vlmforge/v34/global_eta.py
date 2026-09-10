@@ -28,9 +28,7 @@ def eta_statistics(frame: pd.DataFrame) -> list[dict[str, Any]]:
     prior_harmful_rate: float | None = None
     for eta in ETAS:
         selected = frame[frame.eta_requested == eta]
-        pivot = selected.pivot(
-            index="candidate_id", columns="state_id", values="utility_local"
-        )
+        pivot = selected.pivot(index="candidate_id", columns="state_id", values="utility_local")
         agreements = [
             float(np.mean(np.sign(pivot[left]) == np.sign(pivot[right])))
             for left, right in combinations(STATE_IDS, 2)
@@ -95,9 +93,7 @@ def main() -> None:
         "harmful_rate_tolerance": tolerance,
         "statistics": statistics,
         "development_transactions_sha256": sha256_file(raw),
-        "cp04_analysis_sha256": sha256_file(
-            ART / "analysis/CP04_MULTISCALE_TASKLOCAL.json"
-        ),
+        "cp04_analysis_sha256": sha256_file(ART / "analysis/CP04_MULTISCALE_TASKLOCAL.json"),
         "contract_sha256": sha256_file(contract_path),
         "protected_data_accessed": False,
         **storage(),

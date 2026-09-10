@@ -24,6 +24,7 @@ from vlmforge.v33_analysis.metrics import (
 from vlmforge.v33_analysis.reconstruct import EXPECTED, HISTORICAL_PATHS
 
 
+@pytest.mark.scientific_replay
 def test_archived_source_hash_and_record_count() -> None:
     raw = V33_HEAVY / "utility/direct_utility.jsonl"
     assert sha256_file(raw) == EXPECTED["raw"]
@@ -32,6 +33,7 @@ def test_archived_source_hash_and_record_count() -> None:
     assert len({record["candidate_id"] for record in records}) == 384
 
 
+@pytest.mark.scientific_replay
 def test_historical_immutability_and_protected_absence() -> None:
     assert git("rev-parse", "vlm-forge-v3.3.0^{}") == SOURCE_COMMIT
     assert git("diff", SOURCE_COMMIT, "--", *HISTORICAL_PATHS) == ""
@@ -124,6 +126,7 @@ def test_two_way_cluster_group_construction() -> None:
     assert neighbor.tolist() == [0, 1, 0, 2]
 
 
+@pytest.mark.scientific_replay
 def test_canonical_reconstruction_counts_aggregation_and_decomposition() -> None:
     candidate_path = HEAVY / "canonical/candidate.parquet"
     pair_path = HEAVY / "canonical/candidate_neighbor_scale.parquet"

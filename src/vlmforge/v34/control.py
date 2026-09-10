@@ -16,9 +16,10 @@ from vlmforge.io import (
     canonical_sha256,
     sha256_file,
 )
+from vlmforge.paths import heavy_root, repo_root
 
-ROOT = Path("/mnt/c/Users/bjw-0/Downloads/vlm-forge")
-HEAVY_ROOT = Path(os.environ.get("VLMFORGE_HEAVY_ROOT", "/home/bjw-0/vlm-forge-heavy"))
+ROOT = repo_root()
+HEAVY_ROOT = heavy_root()
 ART = ROOT / "artifacts/v3.4"
 REPORT = ROOT / "reports/v3.4"
 MASTER = ROOT / "VLMFORGE_CODEX_MASTER_V3_4.md"

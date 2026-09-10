@@ -89,7 +89,8 @@ def choose_local(
 ) -> tuple[list[dict[str, Any]], bool]:
     valid = [row for row in pool if eligible(candidate, row, signatures, same_task=True)]
     exact = deterministic_order(
-        seed, str(candidate["example_id"]),
+        seed,
+        str(candidate["example_id"]),
         [row for row in valid if row["difficulty"] == candidate["difficulty"]],
     )
     chosen = exact[:8]
@@ -251,9 +252,7 @@ def build() -> None:
     mappings: list[dict[str, Any]] = []
     fallback_count = 0
     for order_index, candidate in enumerate(cohort):
-        local, used_fallback = choose_local(
-            candidate, local_pool, signatures, int(config["seed"])
-        )
+        local, used_fallback = choose_local(candidate, local_pool, signatures, int(config["seed"]))
         cross = choose_cross(candidate, cross_pool, signatures, int(config["seed"]))
         fallback_count += int(used_fallback)
         local_ids = [str(row["example_id"]) for row in local]

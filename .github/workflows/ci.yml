@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  portable-software:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.10"
+          cache: pip
+
+      - name: Upgrade packaging tools
+        run: python -m pip install --upgrade pip build hatchling
+
+      - name: Install project and development dependencies
+        run: python -m pip install -e ".[dev]"
+
+      - name: Compile Python sources
+        run: python -m compileall -q src
+
+      - name: Check formatting
+        run: ruff format --check .
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Type-check V3.4 analysis
+        run: mypy --strict src/vlmforge/v34_analysis
+
+      - name: Run portable tests
+        run: >-
+          pytest -m "not scientific_replay"
+          --ignore=tests/v3_2/test_utility.py
+          --ignore=tests/v3_4/test_v34_protocol.py
+
+      - name: Build packages
+        run: python -m build
+
+      - name: Smoke-test import
+        run: python -c "import vlmforge; assert vlmforge.__version__ == '3.4.0'"

@@ -173,10 +173,7 @@ def main() -> None:
         "hash_set_sha256": canonical_sha256(hashes),
         "adapter_trees": adapter_trees,
         "candidate_order_sha256": canonical_sha256(
-            [
-                item["candidate_id"]
-                for item in read(data_dir / "NEIGHBORHOODS.json")["mappings"]
-            ]
+            [item["candidate_id"] for item in read(data_dir / "NEIGHBORHOODS.json")["mappings"]]
         ),
         "development_candidates": 192,
         "sealed_replication_candidates": 64,

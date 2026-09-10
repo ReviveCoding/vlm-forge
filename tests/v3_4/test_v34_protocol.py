@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import pandas as pd
+import pytest
 import yaml
 
 from vlmforge.v34.analysis import material, regime
@@ -35,6 +36,7 @@ def test_curve_materiality_and_regime_labels() -> None:
     assert regime([0.0] * 12, 10) == "UNCERTAIN_MIXED"
 
 
+@pytest.mark.scientific_replay
 def test_candidate_split_and_strict_same_task_neighborhoods() -> None:
     pointer = json.loads((ART / "data/FORGEMM_V34.json").read_text())
     directory = Path(pointer["path"])

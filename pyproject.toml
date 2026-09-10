@@ -36,10 +36,13 @@ ml = [
 dev = [
   "build>=1.2",
   "mypy>=1.14",
+  "networkx>=3.4",
   "pytest>=8.3",
   "pytest-cov>=6.0",
   "pandas-stubs>=2.2",
   "ruff>=0.9",
+  "statsmodels>=0.14",
+  "types-networkx>=3.4",
   "types-PyYAML>=6.0",
 ]
 
@@ -68,6 +71,13 @@ packages = ["vlmforge"]
 module = ["vlmforge.backend", "vlmforge.data"]
 ignore_errors = true
 
+[[tool.mypy.overrides]]
+module = ["statsmodels.*"]
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 addopts = "--strict-markers --cov=vlmforge --cov-report=term-missing"
 testpaths = ["tests"]
+markers = [
+  "scientific_replay: requires immutable evidence stored outside the portable repository",
+]

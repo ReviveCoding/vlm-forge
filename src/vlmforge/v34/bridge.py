@@ -240,9 +240,7 @@ def run_state(
         local_files_only=True,
         low_cpu_mem_usage=True,
     )
-    reloaded: Any = PeftModel.from_pretrained(
-        reload_base, adapter, is_trainable=True
-    )
+    reloaded: Any = PeftModel.from_pretrained(reload_base, adapter, is_trainable=True)
     after_reload = generation(reloaded, processor, validation_row)
     reload_hash = _trainable_hash(reloaded)
     result = {

@@ -58,14 +58,11 @@ def compute_summary() -> dict[str, Any]:
     return {
         "phases": records,
         "phase_count": len(records),
-        "recorded_phase_gpu_hours": sum(
-            float(item["elapsed_seconds"] or 0.0) for item in records
-        )
+        "recorded_phase_gpu_hours": sum(float(item["elapsed_seconds"] or 0.0) for item in records)
         / 3600,
         "all_phases_terminal": True,
         "all_success_or_explicitly_preserved": all(
-            item["status"]
-            in {"PASS", "COMPLETE", "PARTIAL_COMPLETE", "INTERRUPTED", "FAILED"}
+            item["status"] in {"PASS", "COMPLETE", "PARTIAL_COMPLETE", "INTERRUPTED", "FAILED"}
             for item in records
         ),
         "accounting_scope": (

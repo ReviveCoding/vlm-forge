@@ -2,10 +2,11 @@ from __future__ import annotations
 
 import hashlib
 import json
-from pathlib import Path
 
-ROOT = Path("/mnt/c/Users/bjw-0/Downloads/vlm-forge")
-HEAVY_ROOT = Path("/home/bjw-0/vlm-forge-heavy")
+from vlmforge.paths import heavy_root, repo_root
+
+ROOT = repo_root()
+HEAVY_ROOT = heavy_root()
 SOURCE_TAG = "vlm-forge-v3.4.0"
 SOURCE_COMMIT = "e5e006dcefa4ecf84038b2435b5ef01d5976d59c"
 SOURCE_PROTOCOL_ID = "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece"

@@ -146,10 +146,7 @@ def phase_evidence(cohort: str) -> list[Path]:
     evidence: list[Path] = []
     for phase in phases:
         start = read(phase / "START.json")
-        terminals = [
-            phase / name
-            for name in ("END.json", "FAILURE.json", "INTERRUPTED.json")
-        ]
+        terminals = [phase / name for name in ("END.json", "FAILURE.json", "INTERRUPTED.json")]
         present = [path for path in terminals if path.exists()]
         if len(present) != 1:
             raise RuntimeError(f"Utility phase terminal-record failure: {phase}")
