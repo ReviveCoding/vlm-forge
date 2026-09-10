@@ -1,0 +1,128 @@
+{
+  "artifact_schema": "vlmforge.github-publication.v1",
+  "evidence_class": "MEASURED",
+  "generated_at_utc": "2026-09-10T02:03:19Z",
+  "repository": {
+    "url": "https://github.com/ReviveCoding/vlm-forge",
+    "owner": "ReviveCoding",
+    "name": "vlm-forge",
+    "visibility": "PRIVATE",
+    "private": true,
+    "default_branch": "main",
+    "issues_enabled": true,
+    "wiki_enabled": false,
+    "topics": [
+      "distillation",
+      "evaluation",
+      "machine-learning",
+      "multimodal",
+      "reliability",
+      "research",
+      "vlm"
+    ],
+    "releases_created": 0,
+    "secret_scanning": {
+      "status": "UNAVAILABLE",
+      "detail": "GitHub returned HTTP 422: secret scanning is not available for this private repository. No paid-plan or visibility change was attempted."
+    }
+  },
+  "publication": {
+    "local_branch": "github-publish",
+    "remote_branch": "main",
+    "baseline_commit_with_green_ci": "7fcd4d633059d1a0904b23a8207c0c4938759fb3",
+    "history_rewritten": false,
+    "force_push_used": false,
+    "unintended_remote_branches": [],
+    "workflow_path": ".github/workflows/ci.yml",
+    "readme_path": "README.md"
+  },
+  "scientific_lineage": {
+    "final_tag": "vlm-forge-v3.4-analysis-supplement-v1",
+    "final_commit": "fdf5788ea4fb0b4f93d1a2122b61ee38c38ccdcc",
+    "unchanged": true,
+    "pushed_tags": {
+      "vlm-forge-v3.1.0": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+      "vlm-forge-v3.2.0": "0e5c1d794c9e4dc0792e0e80bc7e1ac6c8969fb4",
+      "vlm-forge-v3.3.0": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+      "vlm-forge-v3.3-analysis-supplement-v1": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+      "vlm-forge-v3.4.0": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+      "vlm-forge-v3.4-analysis-supplement-v1": "fdf5788ea4fb0b4f93d1a2122b61ee38c38ccdcc"
+    }
+  },
+  "safety_audit": {
+    "scope": "All Git history reachable from the final supplement tag plus every publication-only commit and the publication tree",
+    "sensitive_path_matches": 0,
+    "credential_pattern_matches": 0,
+    "gitleaks": "NOT_INSTALLED",
+    "fallback_scan": "PASS: blob/snapshot text scan for GitHub/OpenAI/AWS token forms, private-key headers, and credential assignments; matches were inspected without printing values",
+    "current_tree_prohibited_heavy_artifacts": 0,
+    "raw_or_protected_dataset_payloads": 0,
+    "model_weights": 0,
+    "full_saved_logits": 0,
+    "credential_or_session_files": 0,
+    "heavy_root_contents": 0,
+    "largest_blob_count_reviewed": 100,
+    "largest_blobs_top_10": [
+      {"bytes": 20812886, "oid": "d92e417ac56cd9646f4e2a10a736290740a38ded", "path": "artifacts/v3.3-analysis-supplement/tables/NEIGHBOR_OVERLAP_PAIRS.csv", "classification": "derived neighbor-overlap analysis table"},
+      {"bytes": 6186943, "oid": "67384579df14b056e7aca4504aaaddbe27514a1e", "path": "artifacts/v3.4-analysis-supplement/tables/PAIR_CANONICAL.csv", "classification": "post-hoc derived analysis table"},
+      {"bytes": 3551367, "oid": "1d89cd73498cd29837de97b1b96d8428917ca6c1", "path": "artifacts/v3.4-analysis-supplement/tables/CELL_CANONICAL.csv", "classification": "post-hoc derived analysis table"},
+      {"bytes": 898904, "oid": "9a4fb345ea9095dfaf4dfa58c26f9aea24d77f27", "path": "artifacts/v3.4-analysis-supplement/tables/CELL_CANONICAL.parquet", "classification": "post-hoc derived analysis table"},
+      {"bytes": 890418, "oid": "b4627af223abd56a40138ddcdd68cc5b2ff636ae", "path": "artifacts/v3.4-analysis-supplement/tables/EXPLANATORY_MODEL_REPLICATION_PREDICTIONS.csv", "classification": "post-hoc explanatory predictions table"},
+      {"bytes": 571523, "oid": "1607692945cddef2ae1351a028b4d752cf6e383f", "path": "dist/vlmforge-3.1.0.tar.gz", "classification": "authorized immutable historical source distribution"},
+      {"bytes": 537602, "oid": "e9eee25d747d45ccef6b3a5732edf11fa1ab6b0b", "path": "reports/analysis/text_near_duplicates.csv", "classification": "derived audit report"},
+      {"bytes": 454165, "oid": "8fa04c5923378ebf91bb1bc1a3506ca2e1f1d8c0", "path": "artifacts/v3.4-analysis-supplement/tables/PAIR_CANONICAL.parquet", "classification": "post-hoc derived analysis table"},
+      {"bytes": 355319, "oid": "6e6bb7688396949e55f94d7fb6129f901e7b2796", "path": "artifacts/v3.4-analysis-supplement/tables/TASK_STATE_ETA_METRICS.csv", "classification": "post-hoc derived metrics table"},
+      {"bytes": 267089, "oid": "d6b93df6150184b42237b767757e5b4625e203b6", "path": "reports/v3.4-analysis-supplement/figures/26_LAYERWISE_ADAPTER_DISTANCE.png", "classification": "derived report figure"}
+    ],
+    "historical_distribution_exception": {
+      "authorized_by_user": true,
+      "files": [
+        "dist/vlmforge-3.1.0.tar.gz",
+        "dist/vlmforge-3.1.0-py3-none-any.whl"
+      ],
+      "inspection": "PASS: no unsafe paths, symlinks, native binaries, credential-pattern matches, model weights, logits, databases, or caches"
+    },
+    "new_prohibited_artifacts_pushed": []
+  },
+  "local_ci": {
+    "result": "PASS",
+    "qualified_commit": "80f2c9b060f9979786666b961769774d7911a0a4",
+    "python": "3.10.12",
+    "clean_detached_worktree": true,
+    "fresh_virtual_environment": true,
+    "VLMFORGE_HEAVY_ROOT": "unset",
+    "portable_tests_passed": 73,
+    "scientific_replay_tests_deselected": 5,
+    "report": "artifacts/github-publication/LOCAL_CI_QUALIFICATION.md"
+  },
+  "github_actions": {
+    "workflow": "CI",
+    "run_id": 34427500495,
+    "job_id": 102716053759,
+    "url": "https://github.com/ReviveCoding/vlm-forge/actions/runs/34427500495",
+    "head_sha": "7fcd4d633059d1a0904b23a8207c0c4938759fb3",
+    "status": "completed",
+    "conclusion": "success",
+    "successful_steps": [
+      "Check out repository",
+      "Set up Python 3.10",
+      "Upgrade packaging tools",
+      "Install project and development dependencies",
+      "Compile Python sources",
+      "Check formatting",
+      "Lint",
+      "Type-check V3.4 analysis",
+      "Run portable tests",
+      "Build packages",
+      "Smoke-test import"
+    ],
+    "initial_attempt": "Failed because the workflow checkout began before lineage tags were pushed; the unchanged rerun succeeded after tags became available."
+  },
+  "local_preservation": {
+    "pre_existing_untracked_distributions_preserved": {
+      "dist/vlmforge-3.4.0-py3-none-any.whl": "0c72101c4498c901f964a9b4bf93a3f3fbd4a658ed24eb87df25ce4d56e59d52",
+      "dist/vlmforge-3.4.0.tar.gz": "88e2c271cd4e2cd23e1b830c5b21f62e71b117b159b943b8d550c71232e5897e"
+    },
+    "scientific_computation_performed": false
+  }
+}
