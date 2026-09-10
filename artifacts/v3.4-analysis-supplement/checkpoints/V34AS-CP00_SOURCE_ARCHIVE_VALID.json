@@ -1,0 +1,45 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP00_SOURCE_ARCHIVE_VALID",
+  "detail": {
+    "counts": {
+      "development_cells": 2304,
+      "development_pairs": 18432,
+      "sealed_replication_cells": 768,
+      "sealed_replication_pairs": 6144
+    },
+    "cp04_status": "PASS",
+    "cp05_status": "FAIL",
+    "freeze_paths_verified": 17,
+    "historical_invalid_cp01_attempt_retained": true,
+    "historical_tags": {
+      "vlm-forge-v3.1.0": "9b8f8b4cef07ce07deb9c8aa0a1d530f27bd6971",
+      "vlm-forge-v3.2.0": "0e5c1d794c9e4dc0792e0e80bc7e1ac6c8969fb4",
+      "vlm-forge-v3.3-analysis-supplement-v1": "26b6cc5071b303c35d280a7290f471b1c2146f15",
+      "vlm-forge-v3.3.0": "e893572f694e95c582606a1bc414bf38b4fb5f6a",
+      "vlm-forge-v3.4.0": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c"
+    },
+    "latest_checkpoint_bound_artifacts": 134,
+    "local_release_checksum_status": "PASS",
+    "new_scientific_gpu_work": false,
+    "protected_or_public_access": false,
+    "raw_hashes": {
+      "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/development/transactions.jsonl": "b1db84491d1a9076ca6fa90d5384f529561431647df0c865cea808d2e37b6a72",
+      "/home/bjw-0/vlm-forge-heavy/v3.4/7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece/evidence/sealed_replication/transactions.jsonl": "87307e0bdb8a9fa4092f464e670f11c624d1e7ab92134f45ad3038c1e1ee28f0"
+    },
+    "source_commit": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+    "source_tag": "vlm-forge-v3.4.0",
+    "status": "PASS",
+    "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL"
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/SOURCE_MANIFEST.json": "89ff4c18cc5212d265c1bf599e410ddf027bf060e6596ba3d6bd8f09c915adad",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/research/v3.4-analysis-supplement/FROZEN_ANALYSIS_DEFINITIONS.json": "22e8d6070dcf4b670989b6a5a0c1538f6189a32c21441e6ac85df1b64b570d4f"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:16:57.599321+00:00"
+}

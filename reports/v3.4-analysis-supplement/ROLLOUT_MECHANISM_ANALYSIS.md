@@ -1,0 +1,16 @@
+# Rollout Mechanism Analysis
+
+VLM-Forge 3.4 remains COMPLETE_ITERATE_NEW_PROTOCOL. V34-CP05 failed its frozen cross-state replication gate. This Advanced Analysis Supplement is post-hoc diagnostic work and does not revise, reopen, or re-authorize V3.4.
+
+## Conditional stability
+
+| cohort | rollout_relation | n_candidate_state_pairs | mean_absolute_utility_disagreement | median_ccc | mean_sign_agreement | mean_material_agreement | mean_ssi | pooled_spearman | pooled_kendall_tau_b | pooled_ccc | pooled_sign_agreement | pooled_material_agreement | evidence_class | same_minus_different_mae | same_minus_different_ci_low | same_minus_different_ci_high | candidate_block_bootstrap_iterations |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| development | DIFFERENT | 123 | 0.1261895758112511 | 0.0560558741203948 | 0.6097560975609756 | 0.5833333333333334 | 0.1530950592313429 | 0.1876180218785169 | 0.1307604357687121 | 0.2480834048175031 | 0.6097560975609756 | 0.5833333333333334 | POSTHOC_DERIVED | -0.0929682414644796 | -0.1263940127829663 | -0.0641226003270809 | 10000.0 |
+| development | EXACT_SAME_ROLLOUT | 440 | 0.0332213343467714 | 0.2353702746832938 | 0.7948863636363637 | 0.7034090909090909 | 0.0597133349157282 | 0.5688024793674757 | 0.4602455732195942 | 0.7098568859804321 | 0.7948863636363637 | 0.7034090909090909 | POSTHOC_DERIVED | -0.0929682414644796 | -0.1263940127829663 | -0.0641226003270809 | 10000.0 |
+| development | HIGHLY_SIMILAR | 13 | 0.0821853838931299 | 0.1985711059109309 | 0.903846153846154 | 0.903846153846154 | 0.1312394418142643 | 0.3674523870526944 | 0.2503793626707132 | 0.1656600698185849 | 0.903846153846154 | 0.903846153846154 | POSTHOC_DERIVED | -0.0929682414644796 | -0.1263940127829663 | -0.0641226003270809 | 10000.0 |
+| sealed_replication | DIFFERENT | 44 | 0.1101586986618175 | 0.0714250455489431 | 0.5568181818181818 | 0.5454545454545454 | 0.1342223821344739 | 0.1161384693617559 | 0.082280953698234 | 0.0062491635169101 | 0.5568181818181818 | 0.5454545454545454 | POSTHOC_DERIVED | -0.0693500384489872 | -0.1185602851591353 | -0.0277622764606027 | 10000.0 |
+| sealed_replication | EXACT_SAME_ROLLOUT | 146 | 0.0408086602128303 | 0.1903165938400793 | 0.7226027397260274 | 0.6455479452054794 | 0.070871354159319 | 0.400871295816428 | 0.3216982241561802 | 0.4939869673877865 | 0.7226027397260274 | 0.6455479452054794 | POSTHOC_DERIVED | -0.0693500384489872 | -0.1185602851591353 | -0.0277622764606027 | 10000.0 |
+| sealed_replication | HIGHLY_SIMILAR | 2 | 0.0527556902961805 | 0.1242581240520125 | 0.5 | 0.25 | 0.0564176240004599 | -0.6666666666666669 | -0.4285714285714285 | -0.3038567501858057 | 0.5 | 0.25 | POSTHOC_DERIVED | -0.0693500384489872 | -0.1185602851591353 | -0.0277622764606027 | 10000.0 |
+
+Exact-same rollout mean disagreement is 0.037015; different-rollout mean disagreement is 0.118174. Same-rollout association cannot establish a causal parameter-state effect; it only bounds rollout variation as a sufficient explanation.

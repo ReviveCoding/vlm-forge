@@ -1,0 +1,4 @@
+scope,status,converged,singular_or_boundary,candidate_random_intercept_variance,candidate_state_variance,candidate_eta_variance,residual_variance,warnings,evidence_class
+overall,CONVERGED,True,True,0.0038878983585594563,0.0029488628961534488,0.003982211712491272,0.0035220509102164422,The MLE may be on the boundary of the parameter space.,POSTHOC_SENSITIVITY
+development,CONVERGED,True,True,0.004505723044735411,0.0035574251046309965,0.0040092633990104504,0.0035516666323093114,The MLE may be on the boundary of the parameter space.,POSTHOC_SENSITIVITY
+sealed_replication,CONVERGED,True,True,0.0020544256866836604,0.0011262134099917537,0.0039079679297563145,0.0034334579397511432,The MLE may be on the boundary of the parameter space.,POSTHOC_SENSITIVITY

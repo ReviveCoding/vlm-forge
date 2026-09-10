@@ -1,0 +1,21 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP03_VARIANCE_CURVE_REGIME_COMPLETE",
+  "detail": {
+    "boundary_warnings_preserved": true,
+    "mixedlm_fail_closed": true,
+    "one_step_only": true
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/MIXED_MODEL_RESULTS.parquet": "1e517e3aee2a4799bda34308fa6d8eae458dedd99335ed96a539333879176c35",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/ONE_STEP_HEADROOM.parquet": "8894997ed738c2709ce42d65f3780f90985a0ff9bbfa01e9df5a6c665a89698a",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/REGIME_TRANSITIONS.parquet": "f4b317de103c4f6348c6667bb8b11383e7b24e87439ded198ebee60485d0d839",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/VARIANCE_DECOMPOSITION.parquet": "54982ec9cae397860e7494911c3e0faf54cf4a71187ce2b76761781c7c7d2125"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:20:03.959233+00:00"
+}

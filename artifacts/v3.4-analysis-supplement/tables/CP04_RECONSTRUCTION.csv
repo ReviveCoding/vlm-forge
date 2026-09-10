@@ -1,0 +1,2 @@
+archived_status,valid_measurement_fraction,complete_twelve_cell_candidate_fraction,median_nine_state_adjacent_spearman,median_nine_adjacent_sign_agreement,evidence_class
+PASS,1.0,1.0,0.875768046550742,0.890625,POSTHOC_DERIVED

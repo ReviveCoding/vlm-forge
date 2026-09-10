@@ -1,0 +1,18 @@
+{
+  "adapter_three_pair_inference_attempted": false,
+  "cp05_reinterpreted": false,
+  "explanatory_leakage_detected": false,
+  "mixedlm_convergence_overstated": false,
+  "multiple_testing_corrected": true,
+  "n64_overclaimed": false,
+  "new_model_or_gpu_science": false,
+  "one_step_headroom_called_long_horizon_oracle": false,
+  "permutation_importance_guarded": true,
+  "protected_public_access": false,
+  "pseudo_replication_called_confirmatory": false,
+  "replication_task_n8_overinterpreted": false,
+  "same_rollout_called_causal": false,
+  "status": "PASS",
+  "three_state_limitation_explicit": true,
+  "timestamp": "2026-09-10T00:13:18.784508+00:00"
+}

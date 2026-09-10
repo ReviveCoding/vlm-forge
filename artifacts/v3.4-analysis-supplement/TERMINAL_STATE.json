@@ -1,0 +1,21 @@
+{
+  "checkpoint_spine": {
+    "V34AS-CP00": "SOURCE_ARCHIVE_VALID",
+    "V34AS-CP01": "CANONICAL_RECONSTRUCTION_VALID",
+    "V34AS-CP02": "STATE_REPRODUCIBILITY_DECOMPOSED",
+    "V34AS-CP03": "VARIANCE_CURVE_REGIME_COMPLETE",
+    "V34AS-CP04": "ROLLOUT_PARAMETER_MECHANISM_COMPLETE",
+    "V34AS-CP05": "EXPLANATORY_REPLICATION_COMPLETE",
+    "V34AS-CP06": "SYNTHESIS_RELEASE_COMPLETE"
+  },
+  "local_only": true,
+  "model_inference_training_kd_opd": false,
+  "new_scientific_gpu_work": false,
+  "protected_public_access": false,
+  "protocol_id": "558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f",
+  "source_cp05": "FAIL",
+  "source_v34_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+  "terminal_supplement_state": "SYNTHESIS_RELEASE_COMPLETE",
+  "timestamp": "2026-09-10T00:20:34.494594+00:00",
+  "v3_5_started": false
+}

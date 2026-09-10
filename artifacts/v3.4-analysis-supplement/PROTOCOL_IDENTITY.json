@@ -1,0 +1,8 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "master_sha256": "55d1b2228c86c4924aad90cf53989f3a152d5aa93e5e97ff4fa71b5d63dc7e72",
+  "protocol_id": "558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f",
+  "source_commit": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "source_protocol_id": "7b0d39700c99d1c0f39b7a3d2111ab1abb7f04c0a780ca7bff90e6a7aed90ece",
+  "source_tag": "vlm-forge-v3.4.0"
+}

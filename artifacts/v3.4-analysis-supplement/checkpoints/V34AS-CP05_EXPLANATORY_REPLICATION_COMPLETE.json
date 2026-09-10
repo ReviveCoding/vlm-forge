@@ -1,0 +1,21 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP05_EXPLANATORY_REPLICATION_COMPLETE",
+  "detail": {
+    "candidate_group_separation": true,
+    "development_only_selection": true,
+    "maximum_configs_per_target": 6,
+    "replication_evaluations": 1
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/AUTOMATIC_SLICE_RESULTS.parquet": "e8f2eddbf52335fe7d4a41e7855133883c5328d73a72f33574a27bd09dfd7986",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/EXPLANATORY_MODEL_RESULTS.parquet": "fbee6d2a9ad8b73e551adf72ef9967f6cfa6c7d1856e31efa8bbd67541482757",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/LEAVE_ONE_STATE_OUT_RESULTS.parquet": "ede545616e4114a97968969f158f702d6ead096d7de92313fdf29d0aef57a63c"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-09T23:58:49.871836+00:00"
+}

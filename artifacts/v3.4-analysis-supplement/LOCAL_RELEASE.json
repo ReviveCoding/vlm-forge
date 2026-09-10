@@ -1,0 +1,13 @@
+{
+  "checksum_replay": "PASS",
+  "checksums_sha256": "a35ef4784ffc3d306239ad105bd7bd30254ae4e24f452c6546fc52163cfa460a",
+  "credential_raw_protected_weight_logit_cache_exclusion": "PASS",
+  "files": 113,
+  "local_only": true,
+  "new_scientific_gpu_work": false,
+  "path": "/home/bjw-0/vlm-forge-heavy/v3.4-analysis-supplement/558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f/releases/vlm-forge-v3.4-analysis-supplement-v1",
+  "protected_public_access": false,
+  "protocol_id": "558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f",
+  "remote_push": false,
+  "timestamp": "2026-09-10T00:23:58.123738+00:00"
+}

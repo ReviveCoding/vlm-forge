@@ -1,0 +1,8 @@
+{
+  "affected_field": "STATE_SENSITIVITY.rank_dispersion",
+  "model_or_scientific_measurement_rerun": false,
+  "reason": "The initial post-hoc rank-dispersion implementation ranked within one-candidate groups, producing zeros. The issue was found during adversarial table review. SSI mean/range, model targets, and sealed predictions were unaffected.",
+  "scientific_source_evidence_changed": false,
+  "status": "INVALID_DERIVED_FIELD_RETAINED_AND_CORRECTED",
+  "valid_outputs_retained": true
+}

@@ -1,0 +1,20 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP02_STATE_REPRODUCIBILITY_DECOMPOSED",
+  "detail": {
+    "pseudo_iterations": 10000,
+    "state_pair_eta_rows": 24,
+    "three_state_limitation": true
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/PSEUDO_REPLICATION_SUMMARY.parquet": "121eb8a7ae2c9ddf36f1a4c1b618171a66cba9a9341e7ca6d4328b20526844e5",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/STATE_PAIR_ETA_METRICS.parquet": "1b6e573cb342d6ee800d032d3ebf3bd00d9d2611d4c93aeaacdc2c83bfe119a0",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/STATE_SENSITIVITY.parquet": "da059931061b573ec6c5febde3f34fa8abe6b411a734b0f8a9a50807f903c1ab"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:18:04.829509+00:00"
+}

@@ -1,0 +1,67 @@
+{
+  "bootstrap": {
+    "global_iterations": 10000,
+    "major_slice_iterations": 5000,
+    "pseudo_replication_iterations": 10000,
+    "unit": "candidate block"
+  },
+  "curve_delta": 0.001,
+  "etas": [
+    0.005,
+    0.01,
+    0.02,
+    0.04
+  ],
+  "evidence_classes": [
+    "POSTHOC_DERIVED",
+    "POSTHOC_SENSITIVITY",
+    "POSTHOC_EXPLORATORY_MODEL"
+  ],
+  "frozen_at": "2026-09-10T00:16:57.480138+00:00",
+  "master_sha256": "55d1b2228c86c4924aad90cf53989f3a152d5aa93e5e97ff4fa71b5d63dc7e72",
+  "material_threshold": 0.001,
+  "models": {
+    "families": [
+      "ridge_or_logistic",
+      "gradient_boosting",
+      "random_forest"
+    ],
+    "fit": "development_only",
+    "maximum_configs_per_target": 12,
+    "replication_evaluation": "once"
+  },
+  "multiple_testing": {
+    "CORE": "Holm",
+    "EXPLORATORY": "BH-FDR"
+  },
+  "prohibitions": [
+    "new scientific GPU work",
+    "model forward or generation",
+    "teacher scoring",
+    "KD or OPD",
+    "Oracle or UC-OPD",
+    "new utility acquisition",
+    "protected/public evaluation",
+    "V3.5 execution",
+    "historical mutation"
+  ],
+  "rollout_classes": {
+    "DIFFERENT": "otherwise",
+    "EXACT_SAME_ROLLOUT": "identical token IDs",
+    "HIGHLY_SIMILAR": "edit similarity >=0.80"
+  },
+  "seeds": {
+    "global": 34034001,
+    "pseudo_replication": 34034002,
+    "slice": 34034003
+  },
+  "sensitivity_quartiles": "development-only cutpoints applied unchanged to replication",
+  "source_commit": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "source_tag": "vlm-forge-v3.4.0",
+  "states": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "supplement_protocol_id": "558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f"
+}

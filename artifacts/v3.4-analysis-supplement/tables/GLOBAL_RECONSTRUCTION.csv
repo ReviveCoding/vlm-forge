@@ -1,0 +1,2 @@
+cells,pairs,candidates,development_cells,replication_cells,cp04,cp05,terminal_state,evidence_class
+3072,24576,256,2304,768,PASS,FAIL,COMPLETE_ITERATE_NEW_PROTOCOL,POSTHOC_DERIVED

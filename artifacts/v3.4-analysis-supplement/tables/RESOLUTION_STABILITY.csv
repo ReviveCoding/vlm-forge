@@ -1,0 +1,15 @@
+cohort,resolution,target,metric,value,evidence_class
+development,1,raw binary sign,agreement,0.7578125000000001,POSTHOC_DERIVED
+development,2,3-class material sign,agreement,0.6822916666666666,POSTHOC_DERIVED
+development,3,four-eta material sign path,exact path agreement,0.4201388888888889,POSTHOC_DERIVED
+development,4,curve shape class,agreement,0.5121527777777778,POSTHOC_DERIVED
+development,5,best eta,exact agreement,0.6527777777777778,POSTHOC_DERIVED
+development,6,candidate rank,Spearman,0.4647176143196882,POSTHOC_DERIVED
+development,7,continuous magnitude,CCC,0.4756596100519392,POSTHOC_DERIVED
+sealed_replication,1,raw binary sign,agreement,0.6822916666666666,POSTHOC_DERIVED
+sealed_replication,2,3-class material sign,agreement,0.6184895833333334,POSTHOC_DERIVED
+sealed_replication,3,four-eta material sign path,exact path agreement,0.3229166666666667,POSTHOC_DERIVED
+sealed_replication,4,curve shape class,agreement,0.390625,POSTHOC_DERIVED
+sealed_replication,5,best eta,exact agreement,0.5520833333333334,POSTHOC_DERIVED
+sealed_replication,6,candidate rank,Spearman,0.2790064102564102,POSTHOC_DERIVED
+sealed_replication,7,continuous magnitude,CCC,0.3186460958149532,POSTHOC_DERIVED

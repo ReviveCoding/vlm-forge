@@ -1,0 +1,20 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP04_ROLLOUT_PARAMETER_MECHANISM_COMPLETE",
+  "detail": {
+    "adapter_read": "CPU-only immutable safetensors",
+    "causal_claim": false,
+    "parameter_pairs": 3
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/BRIDGE_PARAMETER_DISTANCE.parquet": "1eecc42ef3149485479b58dd3e0e2674dcbb98febe1861279bc3aef369c785ae",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/PREUPDATE_DIAGNOSTIC_ASSOCIATIONS.parquet": "1d68cc0041fa5a0fcd563ba4383ce70f0b0c32177d435a3d356883ba740f3641",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/ROLLOUT_CONDITIONED_STABILITY.parquet": "871fc71fdc2b3a2879fc4ba4bdb5494a60f4cccd56bfa38b0c737c3ea109a702"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:18:20.630158+00:00"
+}

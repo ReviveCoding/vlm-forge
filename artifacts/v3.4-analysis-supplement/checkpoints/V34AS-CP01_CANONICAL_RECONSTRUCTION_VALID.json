@@ -1,0 +1,22 @@
+{
+  "branch": "v3.4-analysis-supplement",
+  "checkpoint": "V34AS-CP01_CANONICAL_RECONSTRUCTION_VALID",
+  "detail": {
+    "cells": 3072,
+    "cp04": "PASS",
+    "cp05": "FAIL",
+    "pairs": 24576
+  },
+  "evidence_class": "POSTHOC_DERIVED",
+  "git_head_at_checkpoint": "e5e006dcefa4ecf84038b2435b5ef01d5976d59c",
+  "outputs": {
+    "/home/bjw-0/vlm-forge-heavy/v3.4-analysis-supplement/558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f/canonical/CELL_CANONICAL.parquet": "990f9c59047300918965723dc383d584782fa4e3d631da8be343be0fb08b71ba",
+    "/home/bjw-0/vlm-forge-heavy/v3.4-analysis-supplement/558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f/canonical/PAIR_CANONICAL.parquet": "564e130a2b735ccdc1b47cdcebfe3126835a52ab12a4037b076f30afc5858f8f",
+    "/home/bjw-0/vlm-forge-heavy/v3.4-analysis-supplement/558bbd20cecb387b93e3987d1342469feaa3ae9c8f58d077c3b82b76eacd834f/canonical/canonical.duckdb": "ea530890f60b37490c1b3bc81cbd90cdc4bac333093fa03157bbfb379a26ac64",
+    "/mnt/c/Users/bjw-0/Downloads/vlm-forge/artifacts/v3.4-analysis-supplement/tables/CP05_RECONSTRUCTION.parquet": "9c6648895012de4c13554ee68da2f07e8b7314ebdc2fca017fca40e4913b6145"
+  },
+  "protected_or_public_access": false,
+  "scientific_gpu_work": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:17:00.122855+00:00"
+}

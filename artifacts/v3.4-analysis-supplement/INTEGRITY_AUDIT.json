@@ -1,0 +1,28 @@
+{
+  "checkpoint_statuses": {
+    "V34AS-CP00_SOURCE_ARCHIVE_VALID": "PASS",
+    "V34AS-CP01_CANONICAL_RECONSTRUCTION_VALID": "PASS",
+    "V34AS-CP02_STATE_REPRODUCIBILITY_DECOMPOSED": "PASS",
+    "V34AS-CP03_VARIANCE_CURVE_REGIME_COMPLETE": "PASS",
+    "V34AS-CP04_ROLLOUT_PARAMETER_MECHANISM_COMPLETE": "PASS",
+    "V34AS-CP05_EXPLANATORY_REPLICATION_COMPLETE": "PASS",
+    "V34AS-CP06_SYNTHESIS_RELEASE_COMPLETE": "PASS"
+  },
+  "heavy_free_gib": 813.6133651733398,
+  "historical_tags": {
+    "vlm-forge-v3.1.0": true,
+    "vlm-forge-v3.2.0": true,
+    "vlm-forge-v3.3-analysis-supplement-v1": true,
+    "vlm-forge-v3.3.0": true,
+    "vlm-forge-v3.4.0": true
+  },
+  "historical_v34_diff_empty": true,
+  "model_inference_generation_training_teacher_scoring_kd_opd": false,
+  "new_scientific_gpu_work": false,
+  "protected_public_access": false,
+  "release_forbidden_files": [],
+  "remote_push": false,
+  "status": "PASS",
+  "timestamp": "2026-09-10T00:22:56.438963+00:00",
+  "windows_free_gib": 56.59212875366211
+}

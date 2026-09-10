@@ -1,0 +1,14 @@
+{
+  "analysis_replay": "PASS_AFTER_FINAL_CORRECTIONS",
+  "figures": 30,
+  "missing_required_reports": [],
+  "missing_required_tables": [],
+  "packaging": "PASS_SDIST_AND_WHEEL_IN_ISOLATED_HEAVY_TEMP",
+  "pytest": "PASS_87_TESTS_AND_15_SUPPLEMENT_TESTS",
+  "ruff_check": "PASS",
+  "ruff_format": "PASS",
+  "source_replay": "PASS",
+  "status": "PASS",
+  "strict_mypy": "PASS",
+  "timestamp": "2026-09-10T00:22:55.264138+00:00"
+}
