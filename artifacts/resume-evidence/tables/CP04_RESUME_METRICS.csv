@@ -1,0 +1,12 @@
+scope,metric,N_candidates,interventions,states,eta_values,tasks,estimate,ci_method,ci_low,ci_high,bootstrap_iterations,threshold_or_check,status
+overall,median nine adjacent-eta Spearman,192,2304,3,4,8,0.875768046550742,candidate-block percentile bootstrap,0.8283359715886378,0.9132295889910812,10000,>=0.45,PASS
+overall,minimum pooled adjacent-eta Spearman,192,2304,3,4,8,0.7724694195363323,candidate-block percentile bootstrap,0.7159101479336981,0.8222289181885751,10000,>=0.30,PASS
+overall,median adjacent-eta sign agreement,192,2304,3,4,8,0.890625,candidate-block percentile bootstrap,0.859375,0.9166666666666666,10000,>=0.75,PASS
+charts,task median adjacent-eta Spearman,24,288,3,4,1,0.6130434782608695,candidate-block percentile bootstrap,0.3900309747039918,0.8365039943280628,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+counting,task median adjacent-eta Spearman,24,288,3,4,1,0.917391304347826,candidate-block percentile bootstrap,0.8451348880532653,0.955033162962945,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+diagram_reasoning,task median adjacent-eta Spearman,24,288,3,4,1,0.917391304347826,candidate-block percentile bootstrap,0.7167086293157519,0.9917247780372448,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+geometry,task median adjacent-eta Spearman,24,288,3,4,1,0.8939130434782607,candidate-block percentile bootstrap,0.7655129737111641,0.9489479815540672,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+ocr,task median adjacent-eta Spearman,24,288,3,4,1,0.6069565217391303,candidate-block percentile bootstrap,0.4191226139060193,0.7934400409275455,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+spatial_relations,task median adjacent-eta Spearman,24,288,3,4,1,0.9860869565217388,candidate-block percentile bootstrap,0.9385801630452972,0.9947575360419396,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+tables,task median adjacent-eta Spearman,24,288,3,4,1,0.9321739130434782,candidate-block percentile bootstrap,0.8842881452070335,0.9600210564255852,10000,>=0.10; >=6/8 tasks >=0.45,PASS
+transformations,task median adjacent-eta Spearman,24,288,3,4,1,0.9608695652173912,candidate-block percentile bootstrap,0.8713398677629643,0.9798864492164766,10000,>=0.10; >=6/8 tasks >=0.45,PASS

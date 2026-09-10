@@ -1,5 +1,7 @@
 # VLM-Forge
 
+Resume/interview evidence validation: [reports/resume-evidence/EXECUTIVE_SUMMARY.md](reports/resume-evidence/EXECUTIVE_SUMMARY.md)
+
 [![CI](https://github.com/ReviveCoding/vlm-forge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ReviveCoding/vlm-forge/actions/workflows/ci.yml)
 
 VLM-Forge is reliability-first multimodal distillation research. It studies whether

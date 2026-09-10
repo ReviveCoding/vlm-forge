@@ -1,0 +1,40 @@
+{
+  "terminal_state": "RE-CP05_LOCAL_CI_PASS",
+  "completed_checkpoints": [
+    "RE-CP00_SOURCE_AND_CLAIMS_VALID",
+    "RE-CP01_UNCERTAINTY_COMPLETE",
+    "RE-CP02_BASELINE_CALIBRATION_COMPLETE",
+    "RE-CP03_CLAIM_AUDIT_COMPLETE",
+    "RE-CP04_RESUME_PACK_COMPLETE",
+    "RE-CP05_LOCAL_CI_PASS"
+  ],
+  "seed": 34050001,
+  "global_bootstrap_iterations": 10000,
+  "predictive_bootstrap_iterations": 20000,
+  "scientific_state": {
+    "scientific_tag": "vlm-forge-v3.4-analysis-supplement-v1",
+    "scientific_commit": "fdf5788ea4fb0b4f93d1a2122b61ee38c38ccdcc",
+    "tag_audit": "PASS",
+    "frozen_evidence_paths_diff": "CLEAN",
+    "post_tag_software_only_changes": true,
+    "cp04_status": "PASS",
+    "cp05_status": "FAIL",
+    "terminal_state": "COMPLETE_ITERATE_NEW_PROTOCOL",
+    "cp04_sha256": "666d7eaf9ea56bcb49eada2b32f38662324956747e80dba4837efdf66a789f1c",
+    "cp05_sha256": "cbf9e2861e310cde185b6afe5775137d8c9f3440144e51d38f8298f0ae9aca19",
+    "new_vlm_or_gpu_work": false,
+    "protected_or_public_evaluation": false
+  },
+  "new_vlm_gpu_or_protected_work": false,
+  "local_ci": {
+    "python": "3.10.12",
+    "format": "PASS",
+    "lint": "PASS",
+    "strict_mypy_v34_analysis": "PASS",
+    "strict_mypy_resume_evidence": "PASS",
+    "portable_tests": "86 passed, 5 deselected",
+    "resume_evidence_tests": "13 passed",
+    "package_build": "PASS",
+    "import_smoke": "PASS"
+  }
+}

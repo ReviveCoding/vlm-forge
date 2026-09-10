@@ -1,0 +1,12 @@
+role_requirement,support,evidence_or_gap
+multimodal/VLM adaptation,STRONGLY_SUPPORTED,Qwen3-VL 2B/4B teacher-student study
+post-training/distillation methodology,STRONGLY_SUPPORTED,Measured adapter updates and sequence-level KD workflow
+experimental design and reliability,STRONGLY_SUPPORTED,"Preregistered gates, replay, block uncertainty"
+evaluation pipelines and failure analysis,STRONGLY_SUPPORTED,CP04 PASS retained alongside CP05 FAIL
+Python/PyTorch implementation,STRONGLY_SUPPORTED,Repository implementation and tests
+alignment-like reliability,PARTIALLY_SUPPORTED,Reliability methods transfer conceptually; no RL alignment result
+pretraining or true mid-training,NOT_SUPPORTED,No measured VLM-Forge evidence
+reward-model training or large-scale RL,NOT_SUPPORTED,No measured VLM-Forge evidence
+Apple-silicon optimization,NOT_SUPPORTED,No measured VLM-Forge evidence
+image/video generation training,NOT_SUPPORTED,No measured VLM-Forge evidence
+product deployment,NOT_SUPPORTED,No measured VLM-Forge evidence

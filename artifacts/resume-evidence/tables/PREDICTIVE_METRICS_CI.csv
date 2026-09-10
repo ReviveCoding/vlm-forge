@@ -1,0 +1,21 @@
+target,metric,estimate,ci_method,ci_low,ci_high,valid_resamples,N_candidates,N_rows,cohort
+A_cell_utility,r2,0.3404417744951219,candidate-block percentile bootstrap,-0.02338021351084098,0.526609070376761,10000,64,768,archived/retrospective replication cohort
+A_cell_utility,spearman,0.30790292481299697,candidate-block percentile bootstrap,0.12629877239776824,0.47450494169872065,10000,64,768,archived/retrospective replication cohort
+A_cell_utility,mae,0.04481590726713103,candidate-block percentile bootstrap,0.03500701477109018,0.055490454959561855,10000,64,768,archived/retrospective replication cohort
+A_cell_utility,rmse,0.08315095381840831,candidate-block percentile bootstrap,0.06560580274543419,0.09917160656859811,10000,64,768,archived/retrospective replication cohort
+B_candidate_SSI,r2,0.4817943044725993,candidate-block percentile bootstrap,0.24422308983792507,0.639010023159279,10000,64,64,archived/retrospective replication cohort
+B_candidate_SSI,spearman,0.7644264345087138,candidate-block percentile bootstrap,0.6385663260611272,0.8454116772685735,10000,64,64,archived/retrospective replication cohort
+B_candidate_SSI,mae,0.04787169316580273,candidate-block percentile bootstrap,0.03601106925243363,0.06130249934694731,10000,64,64,archived/retrospective replication cohort
+B_candidate_SSI,rmse,0.07084895871804732,candidate-block percentile bootstrap,0.052719731973392504,0.08824860914012235,10000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,auroc,0.8253253253253253,stratified candidate percentile bootstrap,0.7087087087087087,0.9209209209209209,20000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,auprc,0.8460557016031911,stratified candidate percentile bootstrap,0.7428738496149356,0.9420757946176814,20000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,balanced_accuracy,0.7452452452452452,stratified candidate percentile bootstrap,0.6356356356356356,0.8463463463463463,20000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,precision,0.8333333333333334,stratified candidate percentile bootstrap,0.71875,0.9565217391304348,20000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,recall,0.6756756756756757,stratified candidate percentile bootstrap,0.5135135135135135,0.8108108108108109,20000,64,64,archived/retrospective replication cohort
+E_best_eta_instability,f1,0.746268656716418,stratified candidate percentile bootstrap,0.6229508196721312,0.8529411764705882,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,auroc,0.8690058479532163,stratified candidate percentile bootstrap,0.7719298245614036,0.9461988304093567,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,auprc,0.7404944747465521,stratified candidate percentile bootstrap,0.5916741796169082,0.8851112232080924,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,balanced_accuracy,0.8169590643274853,stratified candidate percentile bootstrap,0.7046783625730995,0.9140350877192982,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,precision,0.6818181818181818,stratified candidate percentile bootstrap,0.5384615384615384,0.85,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,recall,0.7894736842105263,stratified candidate percentile bootstrap,0.5789473684210527,0.9473684210526315,20000,64,64,archived/retrospective replication cohort
+F_high_state_sensitivity,f1,0.7317073170731707,stratified candidate percentile bootstrap,0.5853658536585366,0.8636363636363636,20000,64,64,archived/retrospective replication cohort

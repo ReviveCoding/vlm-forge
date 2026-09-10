@@ -1,0 +1,2 @@
+cohort,exact_same_rollout_mae,different_rollout_mae,same_minus_different_mae,ci_method,ci_low,ci_high,bootstrap_iterations
+archived/retrospective replication cohort,0.04080866021283031,0.11015869866181753,-0.06935003844898721,candidate-block percentile bootstrap,-0.1194430777696736,-0.02725456122722405,10000

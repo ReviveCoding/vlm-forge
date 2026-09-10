@@ -1,0 +1,4 @@
+term,estimate,ci_method,ci_low,ci_high,N_candidates,bootstrap_iterations
+candidate_x_state,0.22269300870722816,candidate-block percentile bootstrap,0.1692892102035599,0.2852838904790541,256,10000
+state,0.003694212905653404,candidate-block percentile bootstrap,0.0009101436073352953,0.009881687615034798,256,10000
+candidate_x_state_to_state_ratio,60.28158484488861,candidate-block percentile bootstrap (unstable ratio sensitivity),22.101537811956398,239.97911244526662,256,10000
