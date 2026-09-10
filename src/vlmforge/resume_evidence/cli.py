@@ -797,6 +797,22 @@ def _claims(
             "delta_ci_high": high_delta["ci_high"],
         }
     )
+    scale_claim = next(claim for claim in claims if claim["claim_id"] == "A1")
+    scale_claim.update(
+        {
+            "cohort": "development + archived/retrospective replication cohorts",
+            "N_candidates": 256,
+            "N_cells": 3072,
+        }
+    )
+    variance_claim = next(claim for claim in claims if claim["claim_id"] == "B1")
+    variance_claim.update(
+        {
+            "cohort": "development + archived/retrospective replication cohorts",
+            "N_candidates": 256,
+            "N_cells": 3072,
+        }
+    )
     validate_claims(claims)
     return claims
 

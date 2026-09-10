@@ -72,6 +72,11 @@ def test_claim_tiers_sources_and_prohibited_wording() -> None:
     claims = pd.read_json(root / "artifacts/resume-evidence/RESUME_CLAIM_AUDIT.json")
     validate_claims(claims.to_dict(orient="records"))
     assert claims["source_paths"].str.len().gt(0).all()
+    indexed = claims.set_index("claim_id")
+    assert indexed.loc["A1", "N_candidates"] == 256
+    assert indexed.loc["A1", "N_cells"] == 3072
+    assert indexed.loc["B1", "N_candidates"] == 256
+    assert indexed.loc["B1", "N_cells"] == 3072
     assert set(claims["claim_status"]) <= {
         "RESUME_STRONG",
         "RESUME_WITH_QUALIFIER",
