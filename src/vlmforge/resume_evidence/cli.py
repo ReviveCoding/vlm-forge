@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import io
 import json
 import math
 from pathlib import Path
@@ -325,12 +327,17 @@ def _rollout_ci(rollout: pd.DataFrame) -> pd.DataFrame:
     same = rep[rep["rollout_relation"] == "EXACT_SAME_ROLLOUT"]["curve_utility_mae"]
     different = rep[rep["rollout_relation"] == "DIFFERENT"]["curve_utility_mae"]
 
+    values = rep["curve_utility_mae"].to_numpy(dtype=float, na_value=np.nan)
+    same_mask = rep["rollout_relation"].eq("EXACT_SAME_ROLLOUT").fillna(False).to_numpy(dtype=bool)
+    different_mask = rep["rollout_relation"].eq("DIFFERENT").fillna(False).to_numpy(dtype=bool)
+
     def statistic(index: np.ndarray) -> float:
-        frame = rep.iloc[index]
-        return float(
-            frame.loc[frame["rollout_relation"] == "EXACT_SAME_ROLLOUT", "curve_utility_mae"].mean()
-            - frame.loc[frame["rollout_relation"] == "DIFFERENT", "curve_utility_mae"].mean()
-        )
+        sampled = values[index]
+        first = sampled[same_mask[index]]
+        second = sampled[different_mask[index]]
+        if not len(first) or not len(second):
+            return float("nan")
+        return float(np.nanmean(first) - np.nanmean(second))
 
     draws = candidate_bootstrap(
         rep["candidate_id"].to_numpy(dtype=str), statistic, iterations=ITERATIONS
@@ -940,6 +947,37 @@ def _figures(
     save("09_RESUME_CLAIM_STRENGTH_MATRIX.png")
 
 
+def _cp04_cache_key(cell: pd.DataFrame, frozen: dict[str, Any]) -> str:
+    identity = hashlib.sha256()
+    identity.update(cell.to_csv(index=True, lineterminator="\n").encode("utf-8"))
+    identity.update(json.dumps(frozen, sort_keys=True).encode("utf-8"))
+    identity.update(f"{SEED}/{ITERATIONS}/{np.__version__}/{pd.__version__}".encode())
+    for module in ("cli.py", "bootstrap.py", "metrics.py"):
+        identity.update(Path(__file__).with_name(module).read_bytes())
+    return identity.hexdigest()
+
+
+def _resume_cp04(path: Path, cell: pd.DataFrame, frozen: dict[str, Any]) -> pd.DataFrame:
+    key = _cp04_cache_key(cell, frozen)
+    receipt = path.with_suffix(".cache.json")
+    if path.is_file() and receipt.is_file():
+        try:
+            metadata = json.loads(receipt.read_bytes())
+            raw = path.read_bytes()
+            if metadata == {"input": key, "output": hashlib.sha256(raw).hexdigest()}:
+                return pd.read_csv(io.BytesIO(raw), float_precision="round_trip")
+        except (ValueError, OSError):
+            pass
+    table = _cp04(cell, frozen)
+    raw = table.to_csv(index=False, lineterminator="\n").encode("utf-8")
+    path.write_bytes(raw)
+    receipt.write_text(
+        json.dumps({"input": key, "output": hashlib.sha256(raw).hexdigest()}, sort_keys=True),
+        encoding="utf-8",
+    )
+    return table
+
+
 def run() -> None:
     table_dir, figure_dir, report_dir = _paths()
     audit = verify_frozen_science()
@@ -953,28 +991,7 @@ def run() -> None:
         repository_root() / "artifacts/v3.4/analysis/CP05_CROSS_STATE_REPLICATION.json"
     )
     cp04_path = table_dir / "CP04_RESUME_METRICS.csv"
-    if cp04_path.exists():
-        cp04 = pd.read_csv(cp04_path)
-        expected = cp04_json["metrics"]
-        observed = cp04[cp04["scope"] == "overall"].set_index("metric")["estimate"]
-        if not (
-            np.isclose(
-                observed["median nine adjacent-eta Spearman"],
-                expected["median_nine_state_adjacent_spearman"],
-            )
-            and np.isclose(
-                observed["minimum pooled adjacent-eta Spearman"],
-                expected["minimum_pooled_adjacent_spearman"],
-            )
-            and np.isclose(
-                observed["median adjacent-eta sign agreement"],
-                expected["median_nine_adjacent_sign_agreement"],
-            )
-            and bool((cp04["bootstrap_iterations"] == ITERATIONS).all())
-        ):
-            raise RuntimeError("Existing CP04 resume table failed restart validation")
-    else:
-        cp04 = _cp04(tables["cell"], cp04_json)
+    cp04 = _resume_cp04(cp04_path, tables["cell"], cp04_json)
     cp05 = _cp05(cp05_json)
     variance = _variance_ci(tables["cell"])
     rollout = _rollout_ci(tables["rollout"])
@@ -1046,7 +1063,8 @@ def run() -> None:
         "APPLE_EVIDENCE_MAP_DATA.csv": apple_data,
     }
     for name, frame in outputs.items():
-        _write_csv(frame, table_dir / name)
+        if name != cp04_path.name:
+            _write_csv(frame, table_dir / name)
     artifact_root = repository_root() / "artifacts/resume-evidence"
     (artifact_root / "RESUME_CLAIM_AUDIT.json").write_text(
         json.dumps(claims.where(pd.notna(claims), None).to_dict(orient="records"), indent=2),
