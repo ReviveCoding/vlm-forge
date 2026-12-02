@@ -61,7 +61,9 @@ PROXIES = [
 def _binary_metrics(y: pd.Series, score: npt.NDArray[np.float64]) -> dict[str, Any]:
     yv = y.astype(int).to_numpy()
     if len(np.unique(yv)) < 2:
-        return dict.fromkeys(["auroc", "auprc", "balanced_accuracy", "precision", "recall", "f1"])
+        return {
+            x: None for x in ["auroc", "auprc", "balanced_accuracy", "precision", "recall", "f1"]
+        }
     auc = float(roc_auc_score(yv, score))
     oriented = score if auc >= 0.5 else -score
     prediction = oriented >= np.median(oriented)
@@ -150,7 +152,9 @@ def _classification_metrics(
 ) -> dict[str, float | None]:
     prediction = probability >= 0.5
     if y.nunique() < 2:
-        return dict.fromkeys(["auroc", "auprc", "balanced_accuracy", "precision", "recall", "f1"])
+        return {
+            x: None for x in ["auroc", "auprc", "balanced_accuracy", "precision", "recall", "f1"]
+        }
     return {
         "auroc": float(roc_auc_score(y, probability)),
         "auprc": float(average_precision_score(y, probability)),
