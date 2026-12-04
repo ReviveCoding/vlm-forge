@@ -49,9 +49,6 @@ jobs:
           mypy --strict src/vlmforge/v34_analysis
           mypy --strict src/vlmforge/resume_evidence
 
-      - name: Run portable resume-evidence tests
-        run: pytest tests/resume_evidence --no-cov
-
       - name: Run portable tests
         run: >-
           pytest -m "not scientific_replay"
