@@ -17,4 +17,10 @@ From a WSL checkout, run `bash bootstrap/start_vlmforge_wsl.sh`. It checks for 1
 - Add `--gpu` to inspect WSL device visibility. A visible device still requires the usual model and runtime qualification.
 - The older launch and resume scripts now call this check. They leave login state, system packages, Git configuration and study files alone. Select the checkpoint separately before starting any workload.
 
+## Historical replay
+
+`bootstrap/vlmforge-v33-run.sh` runs Python from `$VLMFORGE_HEAVY_ROOT/venvs/vlmforge` and resolves the checkout from the script location. Unlike the workspace check, it executes the supplied Python arguments. Run approved GPU commands through the GPU wrapper.
+
+The storage override selects the workspace. Archived code and manifests can still refer to absolute model, dataset and telemetry paths. Verify these against the original environment before replay. Stop if paths or checksums differ. The V3.3 supplement checks the archived V3.2 and V3.3 source trees against the release commit.
+
 The [earlier bootstrap revision](https://github.com/ReviveCoding/vlm-forge/tree/9e19012497ad8bef072618d4bdc4f917062e4c91/bootstrap) and `bootstrap/final_execution_mode.txt` document the historical setup. Keep the recorded execution environment with its original study.

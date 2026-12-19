@@ -57,3 +57,50 @@ def test_low_space_stops_before_writes(tmp_path: Path, free: int, limit: int) ->
 def test_unknown_option_fails_closed(tmp_path: Path) -> None:
     assert preflight(tmp_path, "--prepare", "--unknown").returncode == 2
     assert not (tmp_path / "study data").exists()
+
+
+@pytest.mark.parametrize("override", [False, True])
+def test_v33_launcher_resolves_paths_and_preserves_arguments(
+    tmp_path: Path, override: bool
+) -> None:
+    env = {"HOME": str(tmp_path), "PATH": "/usr/bin:/bin"}
+    heavy = tmp_path / ("study data" if override else "vlm-forge-heavy")
+    if override:
+        env["VLMFORGE_HEAVY_ROOT"] = str(heavy)
+    interpreter = heavy / "venvs/vlmforge/bin/python"
+    interpreter.parent.mkdir(parents=True)
+    interpreter.write_text(
+        "#!/bin/sh\n"
+        'printf "%s\\n" "$PWD" "$VLMFORGE_REPO" "$VLMFORGE_HEAVY_ROOT" "$PYTHONPATH" "$@"\n'
+    )
+    interpreter.chmod(0o700)
+    result = subprocess.run(
+        ["bash", str(ROOT / "bootstrap/vlmforge-v33-run.sh"), "sample job.py", "--flag"],
+        cwd=tmp_path,
+        env=env,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert result.stdout.splitlines() == [
+        str(ROOT),
+        str(ROOT),
+        str(heavy),
+        str(ROOT / "src"),
+        "-u",
+        "sample job.py",
+        "--flag",
+    ]
+
+
+def test_v33_launcher_rejects_storage_inside_checkout(tmp_path: Path) -> None:
+    result = subprocess.run(
+        ["bash", str(ROOT / "bootstrap/vlmforge-v33-run.sh"), "--version"],
+        cwd=tmp_path,
+        env={"PATH": "/usr/bin:/bin", "VLMFORGE_HEAVY_ROOT": str(ROOT / "data")},
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 1
+    assert "outside the checkout" in result.stderr
