@@ -12,4 +12,5 @@ def repo_root() -> Path:
 
 
 def heavy_root() -> Path:
-    return Path(os.environ.get("VLMFORGE_HEAVY_ROOT", "/home/bjw-0/vlm-forge-heavy"))
+    override = os.environ.get("VLMFORGE_HEAVY_ROOT")
+    return Path(override) if override else Path.home() / "vlm-forge-heavy"
