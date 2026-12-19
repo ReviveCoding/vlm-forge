@@ -52,13 +52,17 @@ The `scientific_replay` tests validate immutable evidence held outside the repos
 them only in the qualified local evidence environment:
 
 ```bash
-export VLMFORGE_HEAVY_ROOT=/home/bjw-0/vlm-forge-heavy
+export VLMFORGE_HEAVY_ROOT="$HOME/vlm-forge-heavy"
 pytest -m scientific_replay
 ```
 
 Hosted CI validates portable software only. GitHub runners do not contain model caches,
 adapters, logits, raw rows, or the frozen heavy evidence, and CI does not replay or retrain the
 scientific experiment.
+
+## Recovering an interrupted run
+
+Use the [recovery guide](docs/RECOVERY.md) to identify a valid checkpoint, review the version-specific gates and preserve incomplete attempts.
 
 ## Reports and evidence
 

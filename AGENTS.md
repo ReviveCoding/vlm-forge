@@ -1,7 +1,7 @@
 # VLM-Forge durable execution rules
 
-- Authoritative repository: `/mnt/c/Users/bjw-0/Downloads/vlm-forge`.
-- Heavy root: `/home/bjw-0/vlm-forge-heavy`; set `VLMFORGE_HEAVY_ROOT` to this path.
+- Resolve the checkout with `git rev-parse --show-toplevel`.
+- Set `VLMFORGE_HEAVY_ROOT` to the WSL storage directory, normally `$HOME/vlm-forge-heavy`.
 - Keep models, caches, raw/canonical row data, checkpoints, logits, rollouts, and large intermediates in the heavy root. Keep the Windows filesystem at or above 15 GiB free and the heavy filesystem at or above 100 GiB free.
 - Preserve historical bootstrap and sandbox evidence. Never use destructive Git cleanup/reset operations or discard pre-existing edits.
 - Scientific integrity is fail-closed: never fabricate results, silently substitute models/data/revisions, relabel stale rollouts as strict on-policy, omit valid negative seeds, or tune on protected outcomes.
